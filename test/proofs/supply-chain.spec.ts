@@ -1,13 +1,17 @@
 import { randomBytes } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { auditProblems } from '../../scripts/checks/audit.mjs';
 import { checkSecrets } from '../../scripts/checks/secrets.mjs';
+import { jobBlock, stepsOf } from '../support/workflow.js';
 
 // The proofs need no network: the audit reports are written here, and the
 // secret is planted in a temporary tree.
+const ROOT = resolve(import.meta.dirname, '../..');
+const CI = readFileSync(resolve(ROOT, '.github/workflows/ci.yml'), 'utf8');
 
 function report(severity: string, fixAvailable: boolean | object): string {
   return JSON.stringify({
@@ -15,6 +19,12 @@ function report(severity: string, fixAvailable: boolean | object): string {
     vulnerabilities: { 'some-package': { name: 'some-package', severity, fixAvailable } },
     metadata: {},
   });
+}
+
+// Whether the checks job of a workflow runs `npm run audit` in a step with no continue-on-error.
+function runsAuditBlocking(workflow: string): boolean {
+  const step = stepsOf(jobBlock(workflow, 'checks')).find((text) => text.includes('npm run audit'));
+  return step !== undefined && !step.includes('continue-on-error');
 }
 
 describe('the secrets check', () => {
@@ -47,7 +57,7 @@ describe('the secrets check', () => {
   }, 120_000);
 });
 
-describe('the dependencies check', () => {
+describe('the audit, which runs in CI', () => {
   it('fails a high hole that has a fixed version', () => {
     expect(auditProblems(report('high', true))).toHaveLength(1);
   });
@@ -69,5 +79,30 @@ describe('the dependencies check', () => {
   it('fails when npm gives no answer', () => {
     expect(auditProblems('')).toHaveLength(1);
     expect(auditProblems('{"error":{"code":"ENOTFOUND","summary":"no network"}}')).toHaveLength(1);
+  });
+
+  it('names the error npm gives when it gives no report', () => {
+    expect(auditProblems('', 'npm ERR! network request failed')[0]).toContain(
+      'npm ERR! network request failed',
+    );
+    expect(auditProblems('{"error":{"code":"ENOTFOUND","summary":"no network"}}')[0]).toContain(
+      'no network',
+    );
+  });
+
+  it('runs npm run audit in the checks job with no continue-on-error', () => {
+    expect(runsAuditBlocking(CI)).toBe(true);
+  });
+
+  it('refuses a checks job that runs no audit', () => {
+    expect(runsAuditBlocking(CI.replaceAll('npm run audit', 'npm run secrets'))).toBe(false);
+  });
+
+  it('refuses an audit step that continues on error', () => {
+    const soft = CI.replace(
+      '- name: Audit the dependencies on a copy of the checkout',
+      '- name: Audit the dependencies on a copy of the checkout\n        continue-on-error: true',
+    );
+    expect(runsAuditBlocking(soft)).toBe(false);
   });
 });

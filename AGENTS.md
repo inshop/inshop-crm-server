@@ -65,4 +65,16 @@ module's shape: its `index.ts`, `entry.ts`, `service.ts` and `storage.ts`.
 ## Checks to run before a change is handed over
 
 The commands are in `package.json` and listed in `.swarmloop.json`. `node scripts/checks/all.mjs`
-runs them all, as CI does.
+runs them all that need no services, as CI does. The checks named `legacy-*` need the old API's
+services up (`docker compose --profile legacy up --wait`): run them with
+`node scripts/checks/legacy-smoke.mjs`, as the CI `legacy` job does. This is a temporary exception:
+the check runs the script directly, because `package.json` stays as main has it until a later
+change adds an npm script for it. The dependency audit
+(`npm run audit`) runs in CI only, as a blocking step of the `checks` job, since the checks step
+of a run has no network.
+
+The parity harness is in `test/parity/`. `PARITY_TARGET` picks the target (`legacy`, the default,
+or `new`) and `PARITY_URL` overrides its address. `send` reaches the HTTP address of the target,
+`runIn` runs a command in a legacy service through the services call, or `docker compose exec` in CI,
+`restoreSnapshot` loads `test/parity/snapshot.sql` before each parity test file, `clockNow` reads the
+fixed time in `test/parity/legacy/clock/now`, and `areas.json` lists the seven modules.

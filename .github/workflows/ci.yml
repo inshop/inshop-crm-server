@@ -20,6 +20,13 @@ jobs:
             -v "$PWD:/source:ro" \
             inshop-checks \
             sh -c 'cp -r /source /home/node/work && cd /home/node/work && npm ci && node scripts/checks/all.mjs'
+      - name: Audit the dependencies on a copy of the checkout
+        run: |
+          docker run --rm --user node \
+            -e npm_config_cache=/home/node/.npm \
+            -v "$PWD:/source:ro" \
+            inshop-checks \
+            sh -c 'cp -r /source /home/node/work && cd /home/node/work && npm run audit'
 
   compose:
     runs-on: ubuntu-latest
@@ -88,11 +95,19 @@ jobs:
           persist-credentials: false
       - name: Start the legacy services from clean
         run: docker compose --profile legacy up --wait
+      - name: Set up Node.js for the smoke check
+        uses: actions/setup-node@v4
+        with:
+          node-version: 26
       - name: Check the fixed clock and the bundle assets
         run: sh test/parity/legacy/check.sh
+      - name: Run the legacy smoke check
+        run: node scripts/checks/legacy-smoke.mjs
       - name: Remove them with their volumes
         run: docker compose --profile legacy down -v
       - name: Start them again from clean
         run: docker compose --profile legacy up --wait
       - name: Check the fixed clock and the bundle assets again
         run: sh test/parity/legacy/check.sh
+      - name: Run the legacy smoke check again
+        run: node scripts/checks/legacy-smoke.mjs
