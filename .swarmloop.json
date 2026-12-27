@@ -2,5 +2,45 @@
   "version": 1,
   "dockerfile": ".swarmloop/Dockerfile",
   "cache": ["/home/sandbox/.cache/npm"],
-  "setup": "if [ -f package-lock.json ]; then npm ci; elif [ -f package.json ]; then npm install; fi"
+  "setup": "if [ -f package-lock.json ]; then npm ci; elif [ -f package.json ]; then npm install; fi",
+  "checks": [
+    { "name": "format", "run": "npm run format" },
+    { "name": "lint", "run": "npm run lint" },
+    { "name": "typecheck", "run": "npm run typecheck" },
+    { "name": "test", "run": "npm test" },
+    { "name": "build", "run": "npm run build" },
+    { "name": "boundaries", "run": "npm run boundaries" },
+    { "name": "modules", "run": "npm run modules" },
+    { "name": "unused", "run": "npm run unused" },
+    { "name": "secrets", "run": "npm run secrets" },
+    {
+      "name": "dependencies",
+      "run": "npm run audit",
+      "paths": ["package.json", "package-lock.json", "Dockerfile", ".swarmloop/Dockerfile"]
+    },
+    { "name": "contract", "run": "npm run build && npm run contract" },
+    { "name": "smoke", "run": "npm run build && npm run smoke" },
+    { "name": "errors", "run": "npm run build && npm run errors" }
+  ],
+  "architecture": {
+    "version": 1,
+    "has": ["api"],
+    "rules": {
+      "modules": { "check": "modules", "proof": "test/proofs/shape.spec.ts" },
+      "boundaries": { "check": "boundaries", "proof": "test/proofs/shape.spec.ts" },
+      "shared-once": { "check": "lint", "proof": "test/proofs/shape.spec.ts" },
+      "dangerous-uses": { "check": "lint", "proof": "test/proofs/lint.spec.ts" },
+      "supply-chain": {
+        "check": ["secrets", "dependencies"],
+        "proof": "test/proofs/supply-chain.spec.ts"
+      },
+      "errors-and-traces": { "check": "errors", "proof": "test/proofs/running.spec.ts" },
+      "contract": { "check": "contract", "proof": "test/proofs/contract.spec.ts" },
+      "repeats": { "check": "contract", "proof": "test/proofs/contract.spec.ts" },
+      "runs-alone": { "check": "smoke", "proof": "test/proofs/running.spec.ts" },
+      "input": {
+        "changed": "Unknown request fields and filters are ignored without an error; every outside value is still checked and its size limited."
+      }
+    }
+  }
 }

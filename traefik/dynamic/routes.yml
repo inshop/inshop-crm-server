@@ -1,0 +1,25 @@
+# The routes of the public address. DOMAIN is read by Traefik's Go templates, so the
+# address follows the setting. /api is stripped before the app sees the path.
+http:
+  routers:
+    api:
+      rule: 'Host(`{{ env "DOMAIN" }}`) && PathPrefix(`/api`)'
+      entryPoints:
+        - websecure
+      service: app
+      middlewares:
+        - strip-api
+      tls:
+        certResolver: letsencrypt
+
+  middlewares:
+    strip-api:
+      stripPrefix:
+        prefixes:
+          - /api
+
+  services:
+    app:
+      loadBalancer:
+        servers:
+          - url: http://app:3000

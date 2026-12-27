@@ -10,35 +10,35 @@ PostgreSQL through TypeORM. See [ARCHITECTURE.md](../ARCHITECTURE.md), rule 12.
 
 ## Tables and their owners
 
-| Table | Owner (Part 2) |
-|---|---|
-| country | dictionaries |
-| label | dictionaries |
-| contact_type | dictionaries |
-| project_type | dictionaries |
-| project_status | dictionaries |
-| task_status | dictionaries |
-| language | dictionaries |
-| user | accounts |
-| group | accounts |
-| role | accounts |
-| module | accounts |
-| client | clients |
-| contact | clients |
-| address | clients |
-| document | documents |
-| file | documents |
-| project | work |
-| task | work |
-| history | activity (entity in src/shared/history) |
-| refresh_tokens | portal |
+| Table          | Owner (Part 2)                          |
+| -------------- | --------------------------------------- |
+| country        | dictionaries                            |
+| label          | dictionaries                            |
+| contact_type   | dictionaries                            |
+| project_type   | dictionaries                            |
+| project_status | dictionaries                            |
+| task_status    | dictionaries                            |
+| language       | dictionaries                            |
+| user           | accounts                                |
+| group          | accounts                                |
+| role           | accounts                                |
+| module         | accounts                                |
+| client         | clients                                 |
+| contact        | clients                                 |
+| address        | clients                                 |
+| document       | documents                               |
+| file           | documents                               |
+| project        | work                                    |
+| task           | work                                    |
+| history        | activity (entity in src/shared/history) |
+| refresh_tokens | portal                                  |
 
 Join tables:
 
-| Join table | Owner (Part 2) |
-|---|---|
-| client-label | clients |
-| group-role | accounts |
-| user-group | accounts |
-| document-file | documents |
-| project-document | work |
+| Join table       | Owner (Part 2) |
+| ---------------- | -------------- |
+| client-label     | clients        |
+| group-role       | accounts       |
+| user-group       | accounts       |
+| document-file    | documents      |
+| project-document | work           |

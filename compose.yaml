@@ -1,0 +1,92 @@
+# The server with its database. Start it with `docker compose up --wait`; add the
+# domain profile with `docker compose --profile domain up` to serve it over HTTPS.
+services:
+  postgres:
+    image: postgres:19
+    environment:
+      POSTGRES_USER: ${DATABASE_USER:-inshop}
+      POSTGRES_DB: ${DATABASE_NAME:-inshop}
+      POSTGRES_PASSWORD_FILE: /run/secrets/database/password
+    volumes:
+      - postgres-data:/var/lib/postgresql
+      - database-secret:/run/secrets/database:ro
+    depends_on:
+      database-secret:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # Writes a random database password on the first start only. The file is kept in
+  # the volume, so later starts keep the same password.
+  database-secret:
+    image: node:26-bookworm-slim
+    user: root
+    command:
+      - node
+      - -e
+      - |
+        const fs = require('node:fs');
+        const crypto = require('node:crypto');
+        const file = '/run/secrets/database/password';
+        if (!fs.existsSync(file)) {
+          fs.writeFileSync(file, crypto.randomBytes(32).toString('base64url'));
+        }
+        fs.chmodSync(file, 0o644);
+    volumes:
+      - database-secret:/run/secrets/database
+    restart: 'no'
+
+  app:
+    build: .
+    environment:
+      DATABASE_HOST: postgres
+      DATABASE_PORT: 5432
+      DATABASE_NAME: ${DATABASE_NAME:-inshop}
+      DATABASE_USER: ${DATABASE_USER:-inshop}
+      DATABASE_PASSWORD_FILE: /run/secrets/database/password
+    volumes:
+      - database-secret:/run/secrets/database:ro
+    ports:
+      - '${APP_PORT:-3000}:3000'
+    depends_on:
+      postgres:
+        condition: service_healthy
+      database-secret:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://localhost:3000/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  # Serves the app over HTTPS under DOMAIN, with certificates from Let's Encrypt.
+  # It reads its routes from a file and never gets the Docker socket.
+  traefik:
+    image: traefik:v3
+    profiles: ['domain']
+    command: ['--configFile=/etc/traefik/traefik.yml']
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+    ports:
+      - '80:80'
+      - '443:443'
+    volumes:
+      - ./traefik/traefik.yml:/etc/traefik/traefik.yml:ro
+      - ./traefik/dynamic/routes.yml:/etc/traefik/dynamic/routes.yml:ro
+      - letsencrypt:/letsencrypt
+    depends_on:
+      app:
+        condition: service_healthy
+
+volumes:
+  postgres-data:
+  database-secret:
+  letsencrypt:

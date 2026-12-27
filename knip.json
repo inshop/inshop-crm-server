@@ -1,0 +1,12 @@
+{
+  "entry": [
+    "src/main.ts",
+    "scripts/checks/*.mjs",
+    "test/**/*.spec.ts",
+    "vitest.config.ts",
+    "eslint.config.mjs",
+    ".dependency-cruiser.cjs"
+  ],
+  "project": ["src/**/*.ts", "test/**/*.ts", "scripts/**/*.mjs", "*.{ts,mjs,cjs}"],
+  "ignoreDependencies": ["@nestjs/platform-express", "pg", "rxjs", "secretlint", "typescript7"]
+}

@@ -1,0 +1,7 @@
+# CI only: serves the domain profile with a self-signed certificate for a test
+# domain. Run with DOMAIN set to that test domain and ./test-certs made by CI.
+services:
+  traefik:
+    volumes:
+      - ./test-certs:/etc/traefik/test-certs:ro
+      - ./.github/traefik-test-tls.yml:/etc/traefik/dynamic/test-tls.yml:ro
