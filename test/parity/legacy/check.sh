@@ -17,7 +17,16 @@ fpm=$(compose exec -T legacy-php sh -c \
 fpm_now=$(printf '%s\n' "$fpm" | tail -n 1 | tr -d '\r')
 test "$fpm_now" = 2026-01-15 || { echo "the FPM pool clock reads $fpm_now"; exit 1; }
 
-docs=$(curl --fail --silent -H 'Accept: text/html' http://127.0.0.1:8080/docs)
+# The status is written after the body, on the last line. A status of 400 or more fails the check,
+# and the failure names the status and prints the whole application dev log, where the
+# exception of that request is written.
+docs=$(curl --silent --show-error -H 'Accept: text/html' -w '\n%{http_code}' http://127.0.0.1:8080/docs)
+status=$(printf '%s\n' "$docs" | tail -n 1)
+test "$status" -lt 400 || {
+  echo "/docs answers $status"
+  compose exec -T legacy-php cat /var/www/var/log/dev.log || true
+  exit 1
+}
 asset=$(printf '%s\n' "$docs" | grep -o '/bundles/[^"?]*\.css' | head -n 1)
 test -n "$asset" || { echo "/docs links no bundle stylesheet"; exit 1; }
 curl --fail --silent --output /dev/null "http://127.0.0.1:8080$asset"
