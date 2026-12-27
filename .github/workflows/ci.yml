@@ -25,6 +25,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check that a plain up starts no legacy service
+        run: |
+          services=$(docker compose config --services)
+          if grep -q '^legacy-' <<< "$services"; then
+            echo "a legacy service is in the plain config:"
+            grep '^legacy-' <<< "$services"
+            exit 1
+          fi
       - name: Start the server with its database
         run: docker compose up --wait
       - name: Check the health answer
@@ -55,3 +63,14 @@ jobs:
             https://test.inshop.test/api/health) ;;
             *) echo "no redirect to HTTPS: $redirect"; exit 1 ;;
           esac
+
+  legacy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start the legacy services from clean
+        run: docker compose --profile legacy up --wait
+      - name: Remove them with their volumes
+        run: docker compose --profile legacy down -v
+      - name: Start them again from clean
+        run: docker compose --profile legacy up --wait
