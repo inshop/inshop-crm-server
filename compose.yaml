@@ -138,8 +138,13 @@ services:
     depends_on:
       legacy-php:
         condition: service_healthy
+    # A path no route matches: the app answers 404 with its own Cache-Control header, which
+    # the web server's 404 lacks. curl prints the headers whatever the status, so both the
+    # status line and the header are read.
     healthcheck:
-      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1/docs']
+      test:
+        - CMD-SHELL
+        - 'out=$$(curl -s -D - -o /dev/null http://127.0.0.1/__health); echo "$$out" | grep -q "HTTP/1.1 404" && echo "$$out" | grep -q "Cache-Control: no-cache, private"'
       interval: 5s
       timeout: 5s
       retries: 20
