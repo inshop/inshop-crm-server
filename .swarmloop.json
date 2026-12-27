@@ -7,7 +7,7 @@
     "compose": "compose.yaml",
     "use": {
       "legacy-db": {},
-      "legacy-php": { "code": "/var/www" },
+      "legacy-php": { "code": "/srv" },
       "legacy-web": {},
       "legacy-mail": {}
     }
