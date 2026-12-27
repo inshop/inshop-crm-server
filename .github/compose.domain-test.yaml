@@ -2,6 +2,11 @@
 # domain. Run with DOMAIN set to that test domain and ./test-certs made by CI.
 services:
   traefik:
+    # The runner can hold host port 443 (and 80) for a process outside this project, so CI
+    # takes free loopback ports instead. !override replaces the base ports of compose.yaml.
+    ports: !override
+      - '127.0.0.1::80'
+      - '127.0.0.1::443'
     volumes:
       - ./test-certs:/etc/traefik/test-certs:ro
       - ./.github/traefik-test-tls.yml:/etc/traefik/dynamic/test-tls.yml:ro

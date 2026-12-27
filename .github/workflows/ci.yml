@@ -43,6 +43,7 @@ jobs:
           docker compose up --wait
           curl --fail --silent http://localhost:3000/health
       - name: Start the domain profile with a self-signed certificate
+        id: domain
         run: |
           docker compose down
           mkdir test-certs
@@ -51,13 +52,21 @@ jobs:
             -keyout test-certs/key.pem -out test-certs/cert.pem
           DOMAIN=test.inshop.test docker compose -f compose.yaml -f .github/compose.domain-test.yaml \
             --profile domain up --wait
+      - name: Print the listeners on 80 and 443 after a failed domain start
+        if: failure() && steps.domain.outcome == 'failure'
+        run: sudo ss -ltnp '( sport = :80 or sport = :443 )'
       - name: Check each route of the domain profile
         run: |
+          traefik_port() {
+            docker compose -f compose.yaml -f .github/compose.domain-test.yaml --profile domain port traefik "$1"
+          }
+          https_port=$(traefik_port 443)
+          http_port=$(traefik_port 80)
           curl --fail --silent --insecure \
-            --resolve test.inshop.test:443:127.0.0.1 \
+            --connect-to "test.inshop.test:443:$https_port" \
             https://test.inshop.test/api/health
           redirect=$(curl --silent --output /dev/null --write-out '%{redirect_url}' \
-            --resolve test.inshop.test:80:127.0.0.1 \
+            --connect-to "test.inshop.test:80:$http_port" \
             http://test.inshop.test/api/health)
           case "$redirect" in
             https://test.inshop.test/api/health) ;;
