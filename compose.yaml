@@ -143,7 +143,7 @@ services:
     healthcheck:
       test:
         - CMD-SHELL
-        - 'out=$$(curl -s -D - -o /dev/null http://127.0.0.1/__health); echo "$$out" | grep -q "HTTP/1.1 404" && echo "$$out" | grep -q "Cache-Control: no-cache, private"'
+        - 'curl -s -D - -o /dev/null http://127.0.0.1/__health | tr -d ''\r\n'' | grep -q ''HTTP/1.1 404.*Cache-Control: no-cache, private'''
       interval: 5s
       timeout: 5s
       retries: 20
