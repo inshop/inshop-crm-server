@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "dockerfile": ".swarmloop/Dockerfile",
+  "cache": ["/home/sandbox/.cache/npm"],
+  "setup": "if [ -f package-lock.json ]; then npm ci; elif [ -f package.json ]; then npm install; fi"
+}
