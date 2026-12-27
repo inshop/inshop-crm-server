@@ -12,6 +12,8 @@ The image `.swarmloop/Dockerfile` supplies the Node.js LTS toolchain (Node.js 26
 
 `.swarmloop.json` builds that image through `dockerfile` and declares the setup and the cache. Setup runs `npm ci` when `package-lock.json` exists, `npm install` when only `package.json` exists, and nothing when neither exists. The npm cache is kept at `/home/sandbox/.cache/npm`. The file also declares the checks, each with its command, and the `architecture` section that names each rule's check and proof. CI runs the same checks: `.github/workflows/ci.yml` runs `scripts/checks/all.mjs`, which reads that list.
 
+`compose.yaml` runs the old API, inshop-crm-api, as the `legacy` profile services: `legacy-db`, `legacy-php`, `legacy-web` and `legacy-mail`. Their build source defaults to the commit pinned in `legacy-pins.json`, which the CI `legacy` job checks out itself and passes as `LEGACY_SOURCE`; `test/proofs/legacy-pin.spec.ts` keeps the pin, the compose default and the CI checkout equal. A plain `docker compose up` starts only the product. The CI `legacy` job starts the profile twice from clean, and the CI `compose` job checks that no `legacy-*` service is in the plain config. `.swarmloop.json` does not name the old API.
+
 ## Part 1 - Core
 
 ### Concepts
@@ -83,9 +85,9 @@ Paths are the old API's paths. The public address puts `/api` in front of them (
 - `src/main.ts` and `src/app.module.ts`: the entry point and the root module.
 - `src/modules/<area>/`: one folder per business area, the seven modules below; it appears with its first file.
 - `src/shared/<job>/`: one folder per shared job, below; it appears with its first file.
-- `test/`: the tests of the server. `test/proofs/` holds the proofs of the checks, and `test/support/` the throwaway cluster and the app helper. `test/parity/` holds the recorded records of the old API and the parity suite that writes the report (appears with the recording).
+- `test/`: the tests of the server. `test/proofs/` holds the proofs of the checks, and `test/support/` the throwaway cluster and the app helper. `test/parity/` holds the recorded records of the old API and the parity suite that writes the report (appears with the recording). `test/parity/legacy/` holds the old API's image (`Dockerfile.php-fpm`, `Dockerfile.nginx`), its start script `start.sh`, its web server config `nginx.conf` and its clock file `clock/now`.
 - `docs/`: `docs/PARITY.md`, the coverage list (appears with the recording).
-- `legacy-pins.json`: the address and the pinned commit of each legacy repository, the old API (`inshop-crm-api`) first; checked by `test/legacy-pins.spec.ts`.
+- `legacy-pins.json`: the address and the pinned commit of each legacy repository, the old API (`inshop-crm-api`) first; checked against the compose default and the CI `legacy` checkout by `test/proofs/legacy-pin.spec.ts`; `test/legacy-pins.spec.ts` checks the file itself.
 - `architecture/`: one process file per process of Part 3 (written with this map).
 
 ### Modules

@@ -194,50 +194,48 @@ describe('the boundaries check refuses a bad tree', () => {
   });
 });
 
+// The snippets are linted as the text of src/app.module.ts, a real file of src. They are
+// linted once at load, with top-level await, so no test or hook limit races the lint.
+const PROBE = resolve(ROOT, 'src/app.module.ts');
+const SNIPPETS = {
+  processEnv: 'export const port = process.env.PORT;\n',
+  console: "export const hello = (): void => console.log('hello');\n",
+  typeorm: "import { DataSource } from 'typeorm';\nexport const d = DataSource;\n",
+  clock: 'export const now = Date.now();\n',
+  newDate: 'export const now = new Date();\n',
+  logger: "import { Logger } from '@nestjs/common';\nexport const log = new Logger('app');\n",
+};
+type Snippet = keyof typeof SNIPPETS;
+const ruleIds = {} as Record<Snippet, string[]>;
+const eslint = new ESLint({ cwd: ROOT });
+for (const name of Object.keys(SNIPPETS) as Snippet[]) {
+  const results = await eslint.lintText(SNIPPETS[name], { filePath: PROBE });
+  ruleIds[name] = results.flatMap((result) => result.messages).map((m) => m.ruleId ?? '');
+}
+
 describe('the shared-once lint bans refuse a bad snippet', () => {
-  // The snippet is linted as the text of src/app.module.ts, a real file of src.
-  const PROBE = resolve(ROOT, 'src/app.module.ts');
-  let eslint: ESLint;
-
-  beforeAll(() => {
-    eslint = new ESLint({ cwd: ROOT });
+  it('refuses process.env outside the settings place', () => {
+    expect(ruleIds.processEnv).toContain('no-restricted-properties');
   });
 
-  async function ruleIdsOf(code: string): Promise<string[]> {
-    const results = await eslint.lintText(code, { filePath: PROBE });
-    return results.flatMap((result) => result.messages).map((message) => message.ruleId ?? '');
-  }
-
-  it('refuses process.env outside the settings place', async () => {
-    expect(await ruleIdsOf('export const port = process.env.PORT;\n')).toContain(
-      'no-restricted-properties',
-    );
+  it('refuses a console call outside the logs place', () => {
+    expect(ruleIds.console).toContain('no-console');
   });
 
-  it('refuses a console call outside the logs place', async () => {
-    expect(await ruleIdsOf("export const hello = (): void => console.log('hello');\n")).toContain(
-      'no-console',
-    );
+  it('refuses a typeorm import outside its places', () => {
+    expect(ruleIds.typeorm).toContain('no-restricted-imports');
   });
 
-  it('refuses a typeorm import outside its places', async () => {
-    expect(
-      await ruleIdsOf("import { DataSource } from 'typeorm';\nexport const d = DataSource;\n"),
-    ).toContain('no-restricted-imports');
+  it('refuses reading the clock outside the clock place', () => {
+    expect(ruleIds.clock).toContain('no-restricted-syntax');
   });
 
-  it('refuses reading the clock outside the clock place', async () => {
-    expect(await ruleIdsOf('export const now = Date.now();\n')).toContain('no-restricted-syntax');
+  it('refuses a new Date outside the clock place', () => {
+    expect(ruleIds.newDate).toContain('no-restricted-syntax');
   });
 
-  it('refuses a new Date outside the clock place', async () => {
-    expect(await ruleIdsOf('export const now = new Date();\n')).toContain('no-restricted-syntax');
-  });
-
-  it('refuses a logger built outside the logs place', async () => {
-    const code =
-      "import { Logger } from '@nestjs/common';\nexport const log = new Logger('app');\n";
-    expect(await ruleIdsOf(code)).toContain('no-restricted-syntax');
+  it('refuses a logger built outside the logs place', () => {
+    expect(ruleIds.logger).toContain('no-restricted-syntax');
   });
 });
 

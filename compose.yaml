@@ -86,6 +86,78 @@ services:
       app:
         condition: service_healthy
 
+  # The old API at the commit pinned in legacy-pins.json. Started only
+  # with `docker compose --profile legacy up --wait`; a plain up leaves them out.
+  legacy-db:
+    image: postgres:13
+    profiles: ['legacy']
+    environment:
+      POSTGRES_USER: api
+      POSTGRES_DB: api
+      POSTGRES_HOST_AUTH_METHOD: trust
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U api -d api']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  legacy-php:
+    build:
+      context: test/parity/legacy
+      dockerfile: Dockerfile.php-fpm
+      additional_contexts:
+        legacy: ${LEGACY_SOURCE:-https://github.com/inshopgroup/inshop-crm-api.git#052966f5f2fdb89024fcdb857c9e3ed46d5cab68}
+    profiles: ['legacy']
+    volumes:
+      - ./test/parity/legacy/clock:/swarmloop/clock:ro
+    depends_on:
+      legacy-db:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - php
+        - -r
+        - 'exit(@fsockopen("127.0.0.1", 9000) ? 0 : 1);'
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+
+  legacy-web:
+    build:
+      context: test/parity/legacy
+      dockerfile: Dockerfile.nginx
+      additional_contexts:
+        legacy: ${LEGACY_SOURCE:-https://github.com/inshopgroup/inshop-crm-api.git#052966f5f2fdb89024fcdb857c9e3ed46d5cab68}
+    profiles: ['legacy']
+    volumes:
+      - ./test/parity/legacy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - '127.0.0.1:8080:80'
+    depends_on:
+      legacy-php:
+        condition: service_healthy
+    # A path no route matches: the app answers 404 with its own Cache-Control header, which
+    # the web server's 404 lacks. curl prints the headers whatever the status, so both the
+    # status line and the header are read.
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - 'out=$$(curl -s -D - -o /dev/null http://127.0.0.1/__health); echo "$$out" | grep -q "HTTP/1.1 404" && echo "$$out" | grep -q "Cache-Control: no-cache, private"'
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  legacy-mail:
+    image: axllent/mailpit:v1.22.3
+    profiles: ['legacy']
+    healthcheck:
+      test: ['CMD', '/mailpit', 'readyz']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
 volumes:
   postgres-data:
   database-secret:

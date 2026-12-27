@@ -14,6 +14,7 @@ How sameness with the old API is kept and proven. The old API is inshop-crm-api;
 
 - `test/parity/`: the recorded records of the old API and the parity suite that writes the report (planned, not created by this change). The report is written to the check's artifacts as `index.html`, not kept as a file of the repository.
 - `docs/PARITY.md`: the coverage list (planned, not created by this change).
-- `legacy-pins.json`: the address and the pinned commit of each legacy repository, the old API (`inshop-crm-api`) first; checked by `test/legacy-pins.spec.ts`.
+- `legacy-pins.json`: the address and the pinned commit of each legacy repository, the old API (`inshop-crm-api`) first; checked against the compose default and the CI `legacy` checkout by `test/proofs/legacy-pin.spec.ts`; `test/legacy-pins.spec.ts` checks the file itself.
+- `test/parity/legacy/`: the old API as four compose services under the profile `legacy` (`legacy-db` PostgreSQL 13, `legacy-php` PHP 8.1 FPM, `legacy-web` nginx, `legacy-mail` Mailpit). Its `Dockerfile.php-fpm` and `Dockerfile.nginx` build from the pinned commit through the `legacy` build context; `start.sh` makes the JWT keys and settings at each start. `clock/now` holds the fixed time `@2026-01-15 12:00:00`, which `legacy-php` reads through libfaketime at `/swarmloop/clock/now`. Their health checks pass on an empty database. The recorded records and the parity suite stay planned.
 - `README.md`: exists; its first line says it was rewritten from the old one by swarmloop (https://github.com/swarmloop/swarmloop), with every change in the pull requests. It links inshop-crm-dashboard, and it links the parity report once the report exists.
 - `LICENSE`: MIT, Copyright (c) 2019 Inshop Group.
