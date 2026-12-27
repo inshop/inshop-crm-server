@@ -1,6 +1,7 @@
 #!/bin/sh
 # Checks the legacy services running under the profile `legacy`: the fixed clock as the PHP CLI
-# and as an FPM pool answers it, and one bundle stylesheet that /docs links, through legacy-web.
+# and as an FPM pool answers it; the anonymous /docs answer through legacy-web (401 with a Basic
+# challenge, the old API's sign-in); and the Swagger UI stylesheet that assets:install wrote.
 set -eu
 
 compose() {
@@ -17,16 +18,14 @@ fpm=$(compose exec -T legacy-php sh -c \
 fpm_now=$(printf '%s\n' "$fpm" | tail -n 1 | tr -d '\r')
 test "$fpm_now" = 2026-01-15 || { echo "the FPM pool clock reads $fpm_now"; exit 1; }
 
-# The status is written after the body, on the last line. A status of 400 or more fails the check,
-# and the failure names the status and prints the whole application dev log, where the
-# exception of that request is written.
-docs=$(curl --silent --show-error -H 'Accept: text/html' -w '\n%{http_code}' http://127.0.0.1:8080/docs)
-status=$(printf '%s\n' "$docs" | tail -n 1)
-test "$status" -lt 400 || {
-  echo "/docs answers $status"
-  compose exec -T legacy-php cat /var/www/var/log/dev.log || true
-  exit 1
-}
-asset=$(printf '%s\n' "$docs" | grep -o '/bundles/[^"?]*\.css' | head -n 1)
-test -n "$asset" || { echo "/docs links no bundle stylesheet"; exit 1; }
-curl --fail --silent --output /dev/null "http://127.0.0.1:8080$asset"
+# /docs sits behind the old API's HTTP basic sign-in. An anonymous request must get 401 with a
+# Basic challenge; the check sends no credentials. The headers are printed on a failure.
+docs_headers=$(curl --silent --show-error -D - -o /dev/null http://127.0.0.1:8080/docs)
+docs_status=$(printf '%s\n' "$docs_headers" | head -n 1 | cut -d ' ' -f 2)
+test "$docs_status" = 401 || { echo "/docs answers $docs_status, not 401"; printf '%s\n' "$docs_headers"; exit 1; }
+printf '%s\n' "$docs_headers" | grep -q -i '^www-authenticate: basic' \
+  || { echo "/docs sends no Basic challenge"; printf '%s\n' "$docs_headers"; exit 1; }
+
+# The Swagger UI stylesheet that assets:install wrote into public/bundles, served by legacy-web
+# from the shared volume.
+curl --fail --silent --output /dev/null http://127.0.0.1:8080/bundles/apiplatform/swagger-ui/swagger-ui.css
