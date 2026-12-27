@@ -85,6 +85,7 @@ Paths are the old API's paths. The public address puts `/api` in front of them (
 - `src/shared/<job>/`: one folder per shared job, below; it appears with its first file.
 - `test/`: the tests of the server. `test/proofs/` holds the proofs of the checks, and `test/support/` the throwaway cluster and the app helper. `test/parity/` holds the recorded records of the old API and the parity suite that writes the report (appears with the recording).
 - `docs/`: `docs/PARITY.md`, the coverage list (appears with the recording).
+- `legacy-pins.json`: the address and the pinned commit of each legacy repository, the old API (`inshop-crm-api`) first; checked by `test/legacy-pins.spec.ts`.
 - `architecture/`: one process file per process of Part 3 (written with this map).
 
 ### Modules
