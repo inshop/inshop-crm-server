@@ -66,8 +66,17 @@ jobs:
 
   legacy:
     runs-on: ubuntu-latest
+    env:
+      LEGACY_SOURCE: ${{ github.workspace }}/inshop-crm-api
     steps:
       - uses: actions/checkout@v4
+      - name: Check out the old API at the pinned commit
+        uses: actions/checkout@v4
+        with:
+          repository: inshopgroup/inshop-crm-api
+          ref: 052966f5f2fdb89024fcdb857c9e3ed46d5cab68
+          path: inshop-crm-api
+          persist-credentials: false
       - name: Start the legacy services from clean
         run: docker compose --profile legacy up --wait
       - name: Remove them with their volumes

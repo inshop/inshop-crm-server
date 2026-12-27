@@ -1,0 +1,5 @@
+# The web server of the old API. Its public files come from the `legacy` build context, the
+# same commit as the PHP image.
+FROM nginx:1.27-alpine
+
+COPY --from=legacy public /var/www/public
