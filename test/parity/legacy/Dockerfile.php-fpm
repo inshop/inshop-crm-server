@@ -1,6 +1,8 @@
-# The old API (inshop-crm-api) on PHP 8.1 FPM. Its source comes from the `legacy` build
-# context: the commit pinned in legacy-pins.json, by default, or the checkout of CI.
-FROM inshopgroup/docker-inshop-crm-api-php-fpm-prod:php8.1@sha256:0c12830c8c3024272b96b631e89a71db8c29bcf2ba2ceb1ae301b5eb047bb130
+# The old API (inshop-crm-api) on PHP 8.1 FPM. Its source is the `legacy` stage, which fetches the
+# commit pinned in legacy-pins.json. Compose and CI replace that stage with their `legacy` build
+# context (the same commit by default, or the CI checkout through LEGACY_SOURCE), so the stage
+# serves only a build without that context, such as the run's docker build, which passes none.
+FROM inshopgroup/docker-inshop-crm-api-php-fpm-prod:php8.1@sha256:0c12830c8c3024272b96b631e89a71db8c29bcf2ba2ceb1ae301b5eb047bb130 AS base
 
 # apt reads a dated snapshot of bullseye, not the live mirror: the live index listed libfcgi
 # packages that its pool answered with 404. Signature checks stay on.
@@ -15,10 +17,22 @@ RUN rm -f /etc/apt/sources.list.d/* \
       "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian-security/${DEBIAN_SNAPSHOT} bullseye-security main" \
       > /etc/apt/sources.list \
  && apt-get update \
- && apt-get install -y --no-install-recommends faketime libfcgi-bin \
+ && apt-get install -y --no-install-recommends ca-certificates faketime git libfcgi-bin \
  && rm -rf /var/lib/apt/lists/* \
  && ln -s "$(find /usr/lib -name libfaketime.so.1 | head -n 1)" /usr/local/lib/libfaketime.so.1
 
+# Fetches the pinned commit and drops its git data, so the source needs no git from the build context.
+FROM base AS fetch
+WORKDIR /src
+RUN git init --quiet . \
+ && git fetch --depth 1 https://github.com/inshopgroup/inshop-crm-api.git 052966f5f2fdb89024fcdb857c9e3ed46d5cab68 \
+ && git checkout --quiet FETCH_HEAD \
+ && rm -rf .git
+
+FROM scratch AS legacy
+COPY --from=fetch /src /
+
+FROM base
 COPY --from=legacy . /var/www
 WORKDIR /var/www
 

@@ -3,6 +3,15 @@
   "dockerfile": ".swarmloop/Dockerfile",
   "cache": ["/home/sandbox/.cache/npm"],
   "setup": "if [ -f package-lock.json ]; then npm ci; elif [ -f package.json ]; then npm install; fi",
+  "services": {
+    "compose": "compose.yaml",
+    "use": {
+      "legacy-db": {},
+      "legacy-php": { "code": "/var/www" },
+      "legacy-web": {},
+      "legacy-mail": {}
+    }
+  },
   "checks": [
     { "name": "format", "run": "npm run format" },
     { "name": "lint", "run": "npm run lint" },
