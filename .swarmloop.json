@@ -13,23 +13,24 @@
     }
   },
   "checks": [
-    { "name": "format", "run": "npm run format" },
-    { "name": "lint", "run": "npm run lint" },
-    { "name": "typecheck", "run": "npm run typecheck" },
-    { "name": "test", "run": "npm test" },
-    { "name": "build", "run": "npm run build" },
-    { "name": "boundaries", "run": "npm run boundaries" },
-    { "name": "modules", "run": "npm run modules" },
-    { "name": "unused", "run": "npm run unused" },
-    { "name": "secrets", "run": "npm run secrets" },
+    { "name": "format", "run": "npm run format", "cores": 1 },
+    { "name": "lint", "run": "npm run lint", "cores": 2 },
+    { "name": "typecheck", "run": "npm run typecheck", "cores": 2 },
+    { "name": "test", "run": "npm test", "cores": 4 },
+    { "name": "build", "run": "npm run build", "cores": 2 },
+    { "name": "boundaries", "run": "npm run boundaries", "cores": 1 },
+    { "name": "modules", "run": "npm run modules", "cores": 1 },
+    { "name": "unused", "run": "npm run unused", "cores": 1 },
+    { "name": "secrets", "run": "npm run secrets", "cores": 1 },
     {
       "name": "dependencies",
       "run": "npm run audit",
-      "paths": ["package.json", "package-lock.json", "Dockerfile", ".swarmloop/Dockerfile"]
+      "paths": ["package.json", "package-lock.json", "Dockerfile", ".swarmloop/Dockerfile"],
+      "cores": 1
     },
-    { "name": "contract", "run": "npm run build && npm run contract" },
-    { "name": "smoke", "run": "npm run build && npm run smoke" },
-    { "name": "errors", "run": "npm run build && npm run errors" }
+    { "name": "contract", "run": "npm run build && npm run contract", "cores": 2 },
+    { "name": "smoke", "run": "npm run build && npm run smoke", "cores": 2 },
+    { "name": "errors", "run": "npm run build && npm run errors", "cores": 2 }
   ],
   "architecture": {
     "version": 1,
