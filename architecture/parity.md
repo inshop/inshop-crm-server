@@ -14,5 +14,5 @@ How sameness with the old API is kept and proven. The old API is inshop-crm-api;
 
 - `test/parity/`: the recorded records of the old API and the parity suite that writes the report (planned, not created by this change). The report is written to the check's artifacts as `index.html`, not kept as a file of the repository.
 - `docs/PARITY.md`: the coverage list (planned, not created by this change).
-- `README.md`: exists; its text (planned, not written by this change) opens by saying it was rewritten from the old one by swarmloop (https://github.com/swarmloop/swarmloop), with every change in the pull requests. It links inshop-crm-dashboard and the parity report.
-- `LICENSE`: MIT with the old copyright line (planned, not created by this change).
+- `README.md`: exists; its first line says it was rewritten from the old one by swarmloop (https://github.com/swarmloop/swarmloop), with every change in the pull requests. It links inshop-crm-dashboard, and it links the parity report once the report exists.
+- `LICENSE`: MIT, Copyright (c) 2019 Inshop Group.

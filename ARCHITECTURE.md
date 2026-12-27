@@ -1,40 +1,40 @@
 # inshop-crm-server
 
-This repository is the server of the inshop CRM. It holds no product code yet.
+This repository is the server of the inshop CRM. It holds the base now: the settings, the database connection, the health answer, the logs and errors, the checks and their CI. A folder appears with its first file.
 
 inshop-crm-server is the new API of Inshop CRM, written in NestJS and TypeScript on PostgreSQL, each on the current stable major. It is rewritten from inshop-crm-api (PHP 8.1, Symfony 6.2, API Platform), which is only read. The new API answers as the old one does, with no new features. This map states the mechanisms and their owners, not every answer; the recording milestone proves exact behaviour.
 
-The page has four parts. Part 1 is the core: the concepts, the states, the request flow and one rule per mechanism. Part 2 maps the code by folder and module. Part 3 links one process file per process under `architecture/`. Part 4 records the decisions with their dates and reasons. The Environment section describes the build. The places named here are planned until code exists; a folder or file marked planned is not in the tree yet.
+The page has four parts. Part 1 is the core: the concepts, the states, the request flow and one rule per mechanism. Part 2 maps the code by folder and module. Part 3 links one process file per process under `architecture/`. Part 4 records the decisions with their dates and reasons. The Environment section describes the build. A place named here with no folder under `src/` is not in the tree yet; a folder appears with its first file.
 
 ## Environment
 
 The image `.swarmloop/Dockerfile` supplies the Node.js LTS toolchain (Node.js 26, with npm and git) and the PostgreSQL 19 server and client that the tests need. It starts no service and creates no database cluster. Its build fails unless Node.js is an LTS release and PostgreSQL is a final release.
 
-`.swarmloop.json` builds that image through `dockerfile` and declares the setup and the cache. Setup runs `npm ci` when `package-lock.json` exists, `npm install` when only `package.json` exists, and nothing when neither exists. The npm cache is kept at `/home/sandbox/.cache/npm`. The file declares no checks yet.
+`.swarmloop.json` builds that image through `dockerfile` and declares the setup and the cache. Setup runs `npm ci` when `package-lock.json` exists, `npm install` when only `package.json` exists, and nothing when neither exists. The npm cache is kept at `/home/sandbox/.cache/npm`. The file also declares the checks, each with its command, and the `architecture` section that names each rule's check and proof. CI runs the same checks: `.github/workflows/ci.yml` runs `scripts/checks/all.mjs`, which reads that list.
 
 ## Part 1 - Core
 
 ### Concepts
 
-| Concept | Meaning | Owning module |
-|---|---|---|
-| Admin user | a person who signs in to the admin with a login and password | accounts |
-| Group | a set of roles that admin users get together | accounts |
-| Role | a named set of rights | accounts |
-| Module | a record of accounts for one admin area; not a code module | accounts |
-| Right | one permission `ROLE_<RESOURCE>_<ACTION>`, given through groups and checked by src/shared/access | accounts |
-| Client | a customer who signs up in the portal | clients |
-| Contact | a person linked to a client | clients |
-| Address | a postal address of a client | clients |
-| Dictionaries | the lists that other records point to: countries, labels, contact types, project types, project and task statuses, languages | dictionaries |
-| Language | one row of the dictionaries | dictionaries |
-| Project | a unit of client work, with a status | work |
-| Task | an item of a project, with a status and a deadline | work |
-| Document | a record that holds files and can be linked to projects | documents |
-| File | the stored content of an upload, kept on local disk, with its row | documents |
-| History row | the record of one create, change or delete, or of one admin sign-in | activity |
-| Token | the access JWT that signs a user or a client in | none: src/shared/access |
-| Refresh token | a stored token that renews a client's access token | portal |
+| Concept       | Meaning                                                                                                                      | Owning module           |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| Admin user    | a person who signs in to the admin with a login and password                                                                 | accounts                |
+| Group         | a set of roles that admin users get together                                                                                 | accounts                |
+| Role          | a named set of rights                                                                                                        | accounts                |
+| Module        | a record of accounts for one admin area; not a code module                                                                   | accounts                |
+| Right         | one permission `ROLE_<RESOURCE>_<ACTION>`, given through groups and checked by src/shared/access                             | accounts                |
+| Client        | a customer who signs up in the portal                                                                                        | clients                 |
+| Contact       | a person linked to a client                                                                                                  | clients                 |
+| Address       | a postal address of a client                                                                                                 | clients                 |
+| Dictionaries  | the lists that other records point to: countries, labels, contact types, project types, project and task statuses, languages | dictionaries            |
+| Language      | one row of the dictionaries                                                                                                  | dictionaries            |
+| Project       | a unit of client work, with a status                                                                                         | work                    |
+| Task          | an item of a project, with a status and a deadline                                                                           | work                    |
+| Document      | a record that holds files and can be linked to projects                                                                      | documents               |
+| File          | the stored content of an upload, kept on local disk, with its row                                                            | documents               |
+| History row   | the record of one create, change or delete, or of one admin sign-in                                                          | activity                |
+| Token         | the access JWT that signs a user or a client in                                                                              | none: src/shared/access |
+| Refresh token | a stored token that renews a client's access token                                                                           | portal                  |
 
 ### States
 
@@ -50,10 +50,10 @@ Any refusal on the way goes through errors and violations (rule 4).
 
 ### Rules
 
-1. **Build environment.** The image is `.swarmloop/Dockerfile`; `.swarmloop.json` declares the setup and the cache. No checks are declared yet. Place: `.swarmloop/` and `.swarmloop.json`, described in [Environment](#environment).
+1. **Build environment.** The image is `.swarmloop/Dockerfile`; `.swarmloop.json` declares the setup, the cache and the checks, and CI runs the same checks (`.github/workflows/ci.yml`). Place: `.swarmloop/`, `.swarmloop.json` and `.github/`, described in [Environment](#environment).
 2. **Auth and rights.** src/shared/access signs admin users and clients in, issues RS256 tokens that live 8 hours, and checks `ROLE_<RESOURCE>_<ACTION>` rights that users get through groups. Old password hashes keep working. Process: [access](architecture/access.md).
 3. **Input validation.** Every body, query and route parameter is a class made by class-transformer and checked by class-validator, in src/shared/input. Unknown fields and filters are ignored without an error. Process: [requests](architecture/requests.md).
-4. **Errors and violations.** src/shared/errors answers a wrong request with the old status, texts and violations, never the NestJS default, a stack or a query. Process: [requests](architecture/requests.md).
+4. **Errors and violations.** src/shared/errors answers a wrong request with the old status, texts and violations, never the NestJS default, a stack, a query or a path. Where no old answer is recorded yet, the base answers `{id, statusCode, message}`: the request id, the status and a fixed text per status. Process: [requests](architecture/requests.md).
 5. **Response serialization.** Every answer goes through a response class with `@Expose` and the old groups, in src/shared/responses, never a raw entity. Process: [requests](architecture/requests.md).
 6. **Lists.** src/shared/lists does paging, filtering and ordering, with the old page sizes. Process: [requests](architecture/requests.md).
 7. **History.** Every create, change and delete writes a history row, and so does an admin sign-in. src/shared/history is the only writer. Process: [history](architecture/history.md).
@@ -63,6 +63,8 @@ Any refusal on the way goes through errors and violations (rule 4).
 11. **Clock.** src/shared/clock is the one place that gives the current time, for token life, record dates and task deadlines.
 12. **Database schema and migrations.** src/shared/database changes the database only through TypeORM migrations; synchronize is off everywhere. Process: [database](architecture/database.md).
 13. **API documentation.** src/shared/docs serves `/docs`, generated from the @nestjs/swagger description of every request and answer, with no `any`, unknown or empty type. Its HTTP basic sign-in is checked by src/shared/access (rule 2). Process: [requests](architecture/requests.md).
+14. **Health answer.** GET `/health` (no `/api`, no sign-in) is served by src/shared/health. It asks src/shared/database `reachable` (one `SELECT 1` per request) and answers 200 `{"status":"ok"}`, or 503 when the database is unreachable. The answer is a response class in src/shared/responses, sent through the class serializer.
+15. **Logs and request ids.** src/shared/logs writes JSON log lines through the Nest logger. Each request gets a new id, held in AsyncLocalStorage, sent in the `x-request-id` header and written on each of its log lines; the id is set before the body parser, so a refused body has one too. One line is written per finished request with the method, the matched route pattern (never the raw URL), the status and the id. Debug lines are written only when NODE_ENV is development. A failed start is reported as one JSON line with the message only, never a stack; a bad setting names the setting and never its value. A failure is logged under the id.
 
 ## Part 2 - Code by folder
 
@@ -70,55 +72,67 @@ Paths are the old API's paths. The public address puts `/api` in front of them (
 
 ### Folders
 
-- `.swarmloop/` and `.swarmloop.json`: the environment (exists).
-- `ARCHITECTURE.md`: this map (exists).
-- `README.md`: exists; its text is planned (see parity).
-- `LICENSE`: planned.
-- `src/modules/<area>/`: one folder per business area, the seven modules below (planned).
-- `src/shared/<job>/`: one folder per shared job, below (planned).
-- `test/`: the tests of the server (planned). `test/parity/` holds the recorded records of the old API and the parity suite that writes the report (planned).
-- `docs/`: `docs/PARITY.md`, the coverage list (planned).
+- `.swarmloop/` and `.swarmloop.json`: the environment.
+- `.github/`: the CI workflow, and the CI-only compose override and test certificate of the domain profile.
+- `scripts/checks/`: the check scripts; `all.mjs` runs every check of `.swarmloop.json`.
+- `Dockerfile`, `compose.yaml`, `.env.example`: the production image, the server with its database and the domain profile, and the settings to copy.
+- `traefik/`: the Traefik configuration of the domain profile: the static file and the routes.
+- `ARCHITECTURE.md`: this map.
+- `README.md`: its first line says it was rewritten from the old API by swarmloop.
+- `LICENSE`: MIT, Copyright (c) 2019 Inshop Group.
+- `src/main.ts` and `src/app.module.ts`: the entry point and the root module.
+- `src/modules/<area>/`: one folder per business area, the seven modules below; it appears with its first file.
+- `src/shared/<job>/`: one folder per shared job, below; it appears with its first file.
+- `test/`: the tests of the server. `test/proofs/` holds the proofs of the checks, and `test/support/` the throwaway cluster and the app helper. `test/parity/` holds the recorded records of the old API and the parity suite that writes the report (appears with the recording).
+- `docs/`: `docs/PARITY.md`, the coverage list (appears with the recording).
 - `architecture/`: one process file per process of Part 3 (written with this map).
 
 ### Modules
 
-**dictionaries**, `src/modules/dictionaries/` (planned)
+**dictionaries**, `src/modules/dictionaries/`
+
 - Job: the lists that other records point to.
 - Tables: country, label, contact_type, project_type, project_status, task_status, language.
 - Operations: CRUD `/countries`, `/labels`, `/contact_types`, `/project_types`, `/project_statuses`, `/task_statuses`, `/languages`.
 - Depends on: no module.
 
-**accounts**, `src/modules/accounts/` (planned)
+**accounts**, `src/modules/accounts/`
+
 - Job: admin users, groups, roles and modules, and the admin lookup that sign-in uses.
 - Tables: user, group, role, module, group-role, user-group.
 - Operations: CRUD `/users`, `/groups`, `/roles`, `/modules`; the admin lookup for sign-in (called by access, no path).
 - Depends on: no module.
 
-**clients**, `src/modules/clients/` (planned)
+**clients**, `src/modules/clients/`
+
 - Job: clients with their contacts and addresses; the client read, create and update that portal calls.
 - Tables: client, contact, address, client-label.
 - Operations: CRUD `/clients`, `/contacts`, `/addresses`.
 - Depends on: dictionaries.
 
-**portal**, `src/modules/portal/` (planned)
+**portal**, `src/modules/portal/`
+
 - Job: the client routes under `/frontend`: sign-up, sign-in, the confirmation link, password reminder, profile and token renewal. It triggers the two mails.
 - Tables: refresh_tokens.
 - Operations: POST `/frontend/signup`, POST `/frontend/login`, GET `/frontend/login/{token}`, POST `/frontend/remind/password`, GET and PUT `/frontend/profile/me`, `/frontend/token/refresh`; `/api/token/refresh` is unconfirmed (named in the old configuration, no handler); the client lookup for sign-in (called by access, no path).
 - Depends on: clients.
 
-**documents**, `src/modules/documents/` (planned)
+**documents**, `src/modules/documents/`
+
 - Job: documents and their files, and the rows of the files; the bytes go through src/shared/uploads.
 - Tables: document, file, document-file.
 - Operations: CRUD `/documents`, `/files` (POST is multipart, field `file`); GET `/files/download/{id}` is unconfirmed (written in the old code, seems not routed).
 - Depends on: no module.
 
-**work**, `src/modules/work/` (planned)
+**work**, `src/modules/work/`
+
 - Job: projects and tasks, with their statuses and deadlines.
 - Tables: project, task, project-document.
 - Operations: CRUD `/projects`, `/tasks`; GET `/tasks/deadline`.
 - Depends on: dictionaries, accounts, clients, documents (assumed).
 
-**activity**, `src/modules/activity/` (planned)
+**activity**, `src/modules/activity/`
+
 - Job: reads the history rows for the admin: lists, one row, the rows of one record, and the dashboard.
 - Tables: history (its entity and its only writer are in src/shared/history).
 - Operations: GET `/histories`, GET `/histories/{id}`, GET `/histories/{entity}/{entityId}`, GET `/users/dashboard`.
@@ -128,7 +142,7 @@ Paths are the old API's paths. The public address puts `/api` in front of them (
 
 ### Shared places
 
-One place per job, each planned under `src/shared/`.
+One place per job, each under `src/shared/`; a place appears with its first file.
 
 - `access`: auth and rights; sign-in for admins (`POST /login`) and for clients; declares the lookup of who signs in, which accounts and portal provide; checks the HTTP basic sign-in of `/docs`.
 - `input`: validation of every body, query and route parameter.
@@ -142,6 +156,8 @@ One place per job, each planned under `src/shared/`.
 - `clock`: the one source of the current time.
 - `database`: TypeORM setup, migrations, the refusal to delete a record that still has related items (one check that reads the schema relations), and the demo data seed, kept apart from the migrations so that no migration carries demo records.
 - `docs`: the `/docs` page, generated from the Swagger description.
+- `health`: the answer that the server is up, GET `/health`, which asks the database place whether it answers.
+- `logs`: the JSON log lines, the request id of each request, and the one line written per finished request.
 
 ### Module rules
 

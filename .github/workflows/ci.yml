@@ -1,0 +1,57 @@
+name: ci
+
+# Every push to every branch, with no branch or path filter.
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the environment image
+        run: docker build -f .swarmloop/Dockerfile -t inshop-checks .
+      - name: Run every check as the node user on a copy of the checkout
+        run: |
+          docker run --rm --user node \
+            -e npm_config_cache=/home/node/.npm \
+            -v "$PWD:/source:ro" \
+            inshop-checks \
+            sh -c 'cp -r /source /home/node/work && cd /home/node/work && npm ci && node scripts/checks/all.mjs'
+
+  compose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start the server with its database
+        run: docker compose up --wait
+      - name: Check the health answer
+        run: curl --fail --silent http://localhost:3000/health
+      - name: Restart on the kept volumes and check again
+        run: |
+          docker compose down
+          docker compose up --wait
+          curl --fail --silent http://localhost:3000/health
+      - name: Start the domain profile with a self-signed certificate
+        run: |
+          docker compose down
+          mkdir test-certs
+          openssl req -x509 -newkey rsa:2048 -nodes -days 1 \
+            -subj "/CN=test.inshop.test" -addext "subjectAltName=DNS:test.inshop.test" \
+            -keyout test-certs/key.pem -out test-certs/cert.pem
+          DOMAIN=test.inshop.test docker compose -f compose.yaml -f .github/compose.domain-test.yaml \
+            --profile domain up --wait
+      - name: Check each route of the domain profile
+        run: |
+          curl --fail --silent --insecure \
+            --resolve test.inshop.test:443:127.0.0.1 \
+            https://test.inshop.test/api/health
+          redirect=$(curl --silent --output /dev/null --write-out '%{redirect_url}' \
+            --resolve test.inshop.test:80:127.0.0.1 \
+            http://test.inshop.test/api/health)
+          case "$redirect" in
+            https://test.inshop.test/api/health) ;;
+            *) echo "no redirect to HTTPS: $redirect"; exit 1 ;;
+          esac

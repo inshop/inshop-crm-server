@@ -1,0 +1,5 @@
+# CI only: the self-signed certificate of the test domain, read by Traefik's file provider.
+tls:
+  certificates:
+    - certFile: /etc/traefik/test-certs/cert.pem
+      keyFile: /etc/traefik/test-certs/key.pem
