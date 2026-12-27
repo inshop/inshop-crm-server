@@ -1,0 +1,42 @@
+# The old API (inshop-crm-api) on PHP 8.1 FPM. Its source comes from the `legacy` build
+# context: the commit pinned in legacy-pins.json, by default, or the checkout of CI.
+FROM inshopgroup/docker-inshop-crm-api-php-fpm-prod:php8.1@sha256:0c12830c8c3024272b96b631e89a71db8c29bcf2ba2ceb1ae301b5eb047bb130
+
+# apt reads a dated snapshot of bullseye, not the live mirror: the live index listed libfcgi
+# packages that its pool answered with 404. Signature checks stay on.
+ARG DEBIAN_SNAPSHOT=20260901T000000Z
+
+COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
+
+RUN rm -f /etc/apt/sources.list.d/* \
+ && printf '%s\n' \
+      "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian/${DEBIAN_SNAPSHOT} bullseye main" \
+      "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian/${DEBIAN_SNAPSHOT} bullseye-updates main" \
+      "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian-security/${DEBIAN_SNAPSHOT} bullseye-security main" \
+      > /etc/apt/sources.list \
+ && apt-get update \
+ && apt-get install -y --no-install-recommends faketime libfcgi-bin \
+ && rm -rf /var/lib/apt/lists/* \
+ && ln -s "$(find /usr/lib -name libfaketime.so.1 | head -n 1)" /usr/local/lib/libfaketime.so.1
+
+COPY --from=legacy . /var/www
+WORKDIR /var/www
+
+# The scripts of the install are left out: they boot the app, and its settings come at start.
+RUN COMPOSER_ALLOW_SUPERUSER=1 composer update --no-scripts --no-interaction --no-progress \
+ && mkdir -p /opt/legacy-deps \
+ && cp -a vendor composer.lock /opt/legacy-deps/
+
+# FPM keeps the environment, so the clock and the library reach the workers.
+RUN echo 'clear_env = no' >> /usr/local/etc/php-fpm.d/www.conf
+
+ENV LD_PRELOAD=/usr/local/lib/libfaketime.so.1 \
+    FAKETIME_TIMESTAMP_FILE=/swarmloop/clock/now \
+    FAKETIME_NO_CACHE=1
+
+COPY start.sh /opt/legacy/start.sh
+
+# Prints the date as an FPM worker sees it; the clock check requests it through FastCGI.
+COPY clock-probe.php /opt/legacy/clock-probe.php
+
+CMD ["sh", "/opt/legacy/start.sh"]

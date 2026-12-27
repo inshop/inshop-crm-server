@@ -1,15 +1,14 @@
-import { execFile } from 'node:child_process';
 import { copyFile, mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
-import { promisify } from 'node:util';
 import { ESLint } from 'eslint';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { checkStructure } from '../../scripts/checks/structure.mjs';
+import { runCommand } from '../support/command.js';
 
 // Each bad tree or snippet is given to the project's own checks and must be refused.
 const ROOT = resolve(import.meta.dirname, '../..');
-const run = promisify(execFile);
+const BIN = join(ROOT, 'node_modules/.bin');
 
 // A small tree of the project's map: the map and the rules it names, with the
 // files the case puts in it.
@@ -21,21 +20,6 @@ async function treeWith(files: Record<string, string>): Promise<string> {
     await writeFile(join(root, path), content);
   }
   return root;
-}
-
-// Runs a check binary in a tree and returns its exit code and output.
-async function runCheck(
-  command: string,
-  args: string[],
-  cwd: string,
-): Promise<{ code: number; output: string }> {
-  try {
-    const { stdout, stderr } = await run(join(ROOT, 'node_modules/.bin', command), args, { cwd });
-    return { code: 0, output: stdout + stderr };
-  } catch (error) {
-    const failure = error as { code?: number; stdout?: string; stderr?: string };
-    return { code: failure.code ?? 1, output: `${failure.stdout ?? ''}${failure.stderr ?? ''}` };
-  }
 }
 
 describe('the structure check refuses a bad tree', () => {
@@ -121,7 +105,7 @@ describe('the boundaries check refuses a bad tree', () => {
       'src/shared/beta/beta.ts': "import { a } from '../alpha/alpha.js';\nexport const b = a;\n",
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('no-circular');
     await rm(root, { recursive: true, force: true });
@@ -140,7 +124,7 @@ describe('the boundaries check refuses a bad tree', () => {
       'src/modules/work/storage.ts': 'export const v = 1;\n',
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('accounts-reached-through-index');
     await rm(root, { recursive: true, force: true });
@@ -159,7 +143,7 @@ describe('the boundaries check refuses a bad tree', () => {
       'src/modules/work/storage.ts': 'export const v = 1;\n',
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('accounts-reached-through-index');
     await rm(root, { recursive: true, force: true });
@@ -172,7 +156,7 @@ describe('the boundaries check refuses a bad tree', () => {
         "import { x } from '../../modules/accounts/index.js';\nexport const y = x;\n",
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('shared-never-imports-a-module');
     await rm(root, { recursive: true, force: true });
@@ -185,7 +169,11 @@ describe('the boundaries check refuses a bad tree', () => {
       'test/fixture.ts': 'export const t = 1;\n',
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src', 'test'], root);
+    const result = await runCommand(
+      join(BIN, 'depcruise'),
+      ['--config', config, 'src', 'test'],
+      root,
+    );
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('product-never-imports-tests');
     await rm(root, { recursive: true, force: true });
@@ -199,57 +187,55 @@ describe('the boundaries check refuses a bad tree', () => {
         "import { q } from '../work/index.js';\nexport const w = q;\n",
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('accounts-imports-only-listed-modules');
     await rm(root, { recursive: true, force: true });
   });
 });
 
+// The snippets are linted as the text of src/app.module.ts, a real file of src. They are
+// linted once at load, with top-level await, so no test or hook limit races the lint.
+const PROBE = resolve(ROOT, 'src/app.module.ts');
+const SNIPPETS = {
+  processEnv: 'export const port = process.env.PORT;\n',
+  console: "export const hello = (): void => console.log('hello');\n",
+  typeorm: "import { DataSource } from 'typeorm';\nexport const d = DataSource;\n",
+  clock: 'export const now = Date.now();\n',
+  newDate: 'export const now = new Date();\n',
+  logger: "import { Logger } from '@nestjs/common';\nexport const log = new Logger('app');\n",
+};
+type Snippet = keyof typeof SNIPPETS;
+const ruleIds = {} as Record<Snippet, string[]>;
+const eslint = new ESLint({ cwd: ROOT });
+for (const name of Object.keys(SNIPPETS) as Snippet[]) {
+  const results = await eslint.lintText(SNIPPETS[name], { filePath: PROBE });
+  ruleIds[name] = results.flatMap((result) => result.messages).map((m) => m.ruleId ?? '');
+}
+
 describe('the shared-once lint bans refuse a bad snippet', () => {
-  // The snippet is linted as the text of src/app.module.ts, a real file of src.
-  const PROBE = resolve(ROOT, 'src/app.module.ts');
-  let eslint: ESLint;
-
-  beforeAll(() => {
-    eslint = new ESLint({ cwd: ROOT });
+  it('refuses process.env outside the settings place', () => {
+    expect(ruleIds.processEnv).toContain('no-restricted-properties');
   });
 
-  async function ruleIdsOf(code: string): Promise<string[]> {
-    const results = await eslint.lintText(code, { filePath: PROBE });
-    return results.flatMap((result) => result.messages).map((message) => message.ruleId ?? '');
-  }
-
-  it('refuses process.env outside the settings place', async () => {
-    expect(await ruleIdsOf('export const port = process.env.PORT;\n')).toContain(
-      'no-restricted-properties',
-    );
+  it('refuses a console call outside the logs place', () => {
+    expect(ruleIds.console).toContain('no-console');
   });
 
-  it('refuses a console call outside the logs place', async () => {
-    expect(await ruleIdsOf("export const hello = (): void => console.log('hello');\n")).toContain(
-      'no-console',
-    );
+  it('refuses a typeorm import outside its places', () => {
+    expect(ruleIds.typeorm).toContain('no-restricted-imports');
   });
 
-  it('refuses a typeorm import outside its places', async () => {
-    expect(
-      await ruleIdsOf("import { DataSource } from 'typeorm';\nexport const d = DataSource;\n"),
-    ).toContain('no-restricted-imports');
+  it('refuses reading the clock outside the clock place', () => {
+    expect(ruleIds.clock).toContain('no-restricted-syntax');
   });
 
-  it('refuses reading the clock outside the clock place', async () => {
-    expect(await ruleIdsOf('export const now = Date.now();\n')).toContain('no-restricted-syntax');
+  it('refuses a new Date outside the clock place', () => {
+    expect(ruleIds.newDate).toContain('no-restricted-syntax');
   });
 
-  it('refuses a new Date outside the clock place', async () => {
-    expect(await ruleIdsOf('export const now = new Date();\n')).toContain('no-restricted-syntax');
-  });
-
-  it('refuses a logger built outside the logs place', async () => {
-    const code =
-      "import { Logger } from '@nestjs/common';\nexport const log = new Logger('app');\n";
-    expect(await ruleIdsOf(code)).toContain('no-restricted-syntax');
+  it('refuses a logger built outside the logs place', () => {
+    expect(ruleIds.logger).toContain('no-restricted-syntax');
   });
 });
 
@@ -270,7 +256,7 @@ describe('the unused check refuses an unused export', () => {
   });
 
   it('refuses an export nothing uses', async () => {
-    const result = await runCheck('knip', [], root);
+    const result = await runCommand(join(BIN, 'knip'), [], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('unused');
   }, 120_000);
