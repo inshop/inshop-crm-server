@@ -3,10 +3,18 @@
     "src/main.ts",
     "scripts/checks/*.mjs",
     "test/**/*.spec.ts",
+    "test/parity/vitest.config.mjs",
+    "test/parity/setup.mjs",
     "vitest.config.ts",
     "eslint.config.mjs",
     ".dependency-cruiser.cjs"
   ],
-  "project": ["src/**/*.ts", "test/**/*.ts", "scripts/**/*.mjs", "*.{ts,mjs,cjs}"],
+  "project": [
+    "src/**/*.ts",
+    "test/**/*.ts",
+    "test/parity/**/*.mjs",
+    "scripts/**/*.mjs",
+    "*.{ts,mjs,cjs}"
+  ],
   "ignoreDependencies": ["@nestjs/platform-express", "pg", "rxjs", "secretlint", "typescript7"]
 }

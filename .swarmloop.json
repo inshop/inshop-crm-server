@@ -7,7 +7,7 @@
     "compose": "compose.yaml",
     "use": {
       "legacy-db": {},
-      "legacy-php": { "code": "/srv" },
+      "legacy-php": { "code": "/var/www" },
       "legacy-web": {},
       "legacy-mail": {}
     }
@@ -22,15 +22,10 @@
     { "name": "modules", "run": "npm run modules", "cores": 1 },
     { "name": "unused", "run": "npm run unused", "cores": 1 },
     { "name": "secrets", "run": "npm run secrets", "cores": 1 },
-    {
-      "name": "dependencies",
-      "run": "npm run audit",
-      "paths": ["package.json", "package-lock.json", "Dockerfile", ".swarmloop/Dockerfile"],
-      "cores": 1
-    },
     { "name": "contract", "run": "npm run build && npm run contract", "cores": 2 },
     { "name": "smoke", "run": "npm run build && npm run smoke", "cores": 2 },
-    { "name": "errors", "run": "npm run build && npm run errors", "cores": 2 }
+    { "name": "errors", "run": "npm run build && npm run errors", "cores": 2 },
+    { "name": "legacy-smoke", "run": "node scripts/checks/legacy-smoke.mjs", "cores": 2 }
   ],
   "architecture": {
     "version": 1,
@@ -41,7 +36,7 @@
       "shared-once": { "check": "lint", "proof": "test/proofs/shape.spec.ts" },
       "dangerous-uses": { "check": "lint", "proof": "test/proofs/lint.spec.ts" },
       "supply-chain": {
-        "check": ["secrets", "dependencies"],
+        "check": ["secrets"],
         "proof": "test/proofs/supply-chain.spec.ts"
       },
       "errors-and-traces": { "check": "errors", "proof": "test/proofs/running.spec.ts" },

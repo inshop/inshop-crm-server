@@ -37,10 +37,20 @@ npm run boundaries  # import rules of the architecture map
 npm run modules     # folder and module shape
 npm run unused      # unused files and exports
 npm run secrets     # secretlint, and the lockfile
-npm run audit       # high and critical holes that have a fix
+npm run audit       # high and critical holes that have a fix; CI only
 npm run contract    # the OpenAPI document against openapi.json
 npm run smoke       # the built app started as a user starts it
 npm run errors      # refusals carry no stack, query or password
 ```
 
-`node scripts/checks/all.mjs` runs every check listed in `.swarmloop.json`, as CI does.
+`node scripts/checks/all.mjs` runs every check listed in `.swarmloop.json` that needs no services, as CI does.
+The checks named `legacy-*` need the old API's services up:
+
+```sh
+docker compose --profile legacy up --wait
+node scripts/checks/legacy-smoke.mjs   # the old API's sign-in, a list, a command's mail and Mailpit
+```
+
+The `legacy-smoke` check runs this script directly, not through an npm script: that is a temporary exception, so that `package.json` stays as main has it until a later change adds an npm script for it.
+
+The parity harness is in `test/parity/`. `PARITY_TARGET` picks the target (`legacy`, the default, or `new`) and `PARITY_URL` overrides its address. `send` reaches the HTTP address of the target, `runIn` runs a command in a legacy service through the services call, or `docker compose exec` in CI, `restoreSnapshot` loads `test/parity/snapshot.sql` before each parity test file, `clockNow` reads the fixed time in `test/parity/legacy/clock/now`, and `areas.json` lists the seven modules.

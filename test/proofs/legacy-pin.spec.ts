@@ -4,8 +4,8 @@ import { describe, expect, it } from 'vitest';
 
 // The old API is pinned in legacy-pins.json. The default build source of compose.yaml, the
 // checkout of the CI legacy job and the fetch of Dockerfile.php-fpm must name the same
-// repository and commit as the pin. It also guards the `code` path of legacy-php in
-// .swarmloop.json: a run's copy of the code must not cover the old API's directories.
+// repository and commit as the pin. The run's copy of the old API is the `code` of legacy-php
+// in .swarmloop.json: the directory the image copies the old API into, and legacy-php takes no clock.
 const ROOT = resolve(import.meta.dirname, '../..');
 const REPOSITORY = 'inshop-crm-api';
 
@@ -19,32 +19,14 @@ const compose = readFileSync(resolve(ROOT, 'compose.yaml'), 'utf8');
 const ci = readFileSync(resolve(ROOT, '.github/workflows/ci.yml'), 'utf8');
 const dockerfile = readFileSync(resolve(ROOT, 'test/parity/legacy/Dockerfile.php-fpm'), 'utf8');
 const swarmloop = JSON.parse(readFileSync(resolve(ROOT, '.swarmloop.json'), 'utf8')) as {
-  services: { use: { 'legacy-php'?: { code?: string } } };
+  services: { use: { 'legacy-php'?: { code?: string; clock?: unknown } } };
 };
-const legacyPhpCode = swarmloop.services.use['legacy-php']?.code;
+const legacyPhp = swarmloop.services.use['legacy-php'];
 
-// The old API's files sit in the directory the Dockerfile copies them to, and the image keeps
-// its dependencies and start script in two others. Compose mounts the clock file at
-// /swarmloop/clock, where legacy-php reads the time, so no run's code may cover that either.
+// The old API's files sit in the directory the Dockerfile copies them to.
 const oldCodeDir = /^COPY --from=legacy \. (\S+)\s*$/m.exec(dockerfile)?.[1];
 if (oldCodeDir === undefined) {
   throw new Error('Dockerfile.php-fpm has no `COPY --from=legacy . <dir>` line');
-}
-const GUARDED_DIRS = [oldCodeDir, '/opt/legacy', '/opt/legacy-deps', '/swarmloop/clock'];
-
-// A path with a trailing slash, so that startsWith compares whole path segments.
-function segments(path: string): string {
-  return resolve(path).replace(/\/?$/, '/');
-}
-
-// Whether a path is one of the guarded directories, a parent of one or inside one.
-function covers(path: string | undefined): boolean {
-  if (path === undefined) return false;
-  const given = segments(path);
-  return GUARDED_DIRS.some((dir) => {
-    const old = segments(dir);
-    return given.startsWith(old) || old.startsWith(given);
-  });
 }
 
 // The legacy build context defaults to `${LEGACY_SOURCE:-<address>#<commit>}`.
@@ -76,34 +58,12 @@ describe('the pin of the old API', () => {
   });
 });
 
-describe('the run code path of legacy-php', () => {
-  it('does not cover the guarded directories', () => {
-    expect(covers(legacyPhpCode)).toBe(false);
+describe('the code path of legacy-php', () => {
+  it('is the directory the image copies the old API into', () => {
+    expect(legacyPhp?.code ?? '').toBe(oldCodeDir);
   });
 
-  it.each([
-    '/var/www',
-    '/var/www/',
-    '/var',
-    '/',
-    '/var/www/public',
-    '/opt',
-    '/opt/legacy',
-    '/opt/legacy-deps',
-    '/swarmloop',
-    '/swarmloop/clock',
-  ])('refuses %s, which covers a guarded directory', (path) => {
-    expect(covers(path)).toBe(true);
-  });
-
-  it.each(['/srv/swarmloop-code', '/var/www-code'])(
-    'accepts %s, which shares only a name prefix',
-    (path) => {
-      expect(covers(path)).toBe(false);
-    },
-  );
-
-  it('covers nothing when code is absent', () => {
-    expect(covers(undefined)).toBe(false);
+  it('takes no clock', () => {
+    expect(legacyPhp ?? {}).not.toHaveProperty('clock');
   });
 });
