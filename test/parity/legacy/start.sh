@@ -1,7 +1,7 @@
 #!/bin/sh
 # Starts the old API's PHP-FPM. Puts the dependencies back into the code path, makes this
-# start's secrets and JWT keys, writes the settings and then runs php-fpm. Secrets are never
-# logged.
+# start's secrets and JWT keys, writes the settings, installs the bundle assets into the public
+# files that legacy-web serves, and then runs php-fpm. Secrets are never logged.
 set -eu
 
 APP=/var/www
@@ -38,6 +38,10 @@ CLIENT_URL=http://localhost:8080
 CORS_ALLOW_ORIGIN='^https?://localhost(:[0-9]+)?$'
 MAILER_DSN=smtp://legacy-mail:1025
 EOF
+
+# The bundle assets (Swagger UI and the rest) are installed here, not at build: the install boots
+# the app, and its settings exist only from this point.
+php bin/console assets:install public
 
 chown -R www-data:www-data "$APP/var" "$KEYS" "$APP/.env"
 chown www-data:www-data "$KEYS/private.pem" "$KEYS/public.pem"

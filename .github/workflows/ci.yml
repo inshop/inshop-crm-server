@@ -79,7 +79,11 @@ jobs:
           persist-credentials: false
       - name: Start the legacy services from clean
         run: docker compose --profile legacy up --wait
+      - name: Check the fixed clock and the bundle assets
+        run: sh test/parity/legacy/check.sh
       - name: Remove them with their volumes
         run: docker compose --profile legacy down -v
       - name: Start them again from clean
         run: docker compose --profile legacy up --wait
+      - name: Check the fixed clock and the bundle assets again
+        run: sh test/parity/legacy/check.sh

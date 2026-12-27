@@ -16,14 +16,14 @@ const pin = pins[REPOSITORY];
 const compose = readFileSync(resolve(ROOT, 'compose.yaml'), 'utf8');
 const ci = readFileSync(resolve(ROOT, '.github/workflows/ci.yml'), 'utf8');
 
-// Each legacy build context defaults to `${LEGACY_SOURCE:-<address>#<commit>}`.
+// The legacy build context defaults to `${LEGACY_SOURCE:-<address>#<commit>}`.
 const defaults = [...compose.matchAll(/LEGACY_SOURCE:-([^}\s]+)#([0-9a-f]{40})\}/g)].map(
   (match) => ({ address: match[1], commit: match[2] }),
 );
 
 describe('the pin of the old API', () => {
-  it('gives each legacy build context the pinned address and commit by default', () => {
-    expect(defaults).toHaveLength(2);
+  it('gives the legacy build context the pinned address and commit by default', () => {
+    expect(defaults).toHaveLength(1);
     for (const source of defaults) {
       expect(source).toEqual({ address: pin.address, commit: pin.commit });
     }

@@ -110,6 +110,8 @@ services:
     profiles: ['legacy']
     volumes:
       - ./test/parity/legacy/clock:/swarmloop/clock:ro
+      # The public files, with the bundle assets that start.sh installs, shared with legacy-web.
+      - legacy-public:/var/www/public
     depends_on:
       legacy-db:
         condition: service_healthy
@@ -125,22 +127,19 @@ services:
       start_period: 30s
 
   legacy-web:
-    build:
-      context: test/parity/legacy
-      dockerfile: Dockerfile.nginx
-      additional_contexts:
-        legacy: ${LEGACY_SOURCE:-https://github.com/inshopgroup/inshop-crm-api.git#052966f5f2fdb89024fcdb857c9e3ed46d5cab68}
+    image: nginx:1.27-alpine
     profiles: ['legacy']
     volumes:
       - ./test/parity/legacy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - legacy-public:/var/www/public:ro
     ports:
       - '127.0.0.1:8080:80'
     depends_on:
       legacy-php:
         condition: service_healthy
     # A path no route matches: the app answers 404 with its own Cache-Control header, which
-    # the web server's 404 lacks. curl prints the headers whatever the status, so both the
-    # status line and the header are read.
+    # the web server's 404 lacks. curl -D - prints the response headers whatever the status,
+    # so both the status line and the header are read.
     healthcheck:
       test:
         - CMD-SHELL
@@ -162,3 +161,4 @@ volumes:
   postgres-data:
   database-secret:
   letsencrypt:
+  legacy-public:
