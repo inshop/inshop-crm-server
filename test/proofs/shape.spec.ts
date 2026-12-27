@@ -1,15 +1,14 @@
-import { execFile } from 'node:child_process';
 import { copyFile, mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
-import { promisify } from 'node:util';
 import { ESLint } from 'eslint';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { checkStructure } from '../../scripts/checks/structure.mjs';
+import { runCommand } from '../support/command.js';
 
 // Each bad tree or snippet is given to the project's own checks and must be refused.
 const ROOT = resolve(import.meta.dirname, '../..');
-const run = promisify(execFile);
+const BIN = join(ROOT, 'node_modules/.bin');
 
 // A small tree of the project's map: the map and the rules it names, with the
 // files the case puts in it.
@@ -21,21 +20,6 @@ async function treeWith(files: Record<string, string>): Promise<string> {
     await writeFile(join(root, path), content);
   }
   return root;
-}
-
-// Runs a check binary in a tree and returns its exit code and output.
-async function runCheck(
-  command: string,
-  args: string[],
-  cwd: string,
-): Promise<{ code: number; output: string }> {
-  try {
-    const { stdout, stderr } = await run(join(ROOT, 'node_modules/.bin', command), args, { cwd });
-    return { code: 0, output: stdout + stderr };
-  } catch (error) {
-    const failure = error as { code?: number; stdout?: string; stderr?: string };
-    return { code: failure.code ?? 1, output: `${failure.stdout ?? ''}${failure.stderr ?? ''}` };
-  }
 }
 
 describe('the structure check refuses a bad tree', () => {
@@ -121,7 +105,7 @@ describe('the boundaries check refuses a bad tree', () => {
       'src/shared/beta/beta.ts': "import { a } from '../alpha/alpha.js';\nexport const b = a;\n",
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('no-circular');
     await rm(root, { recursive: true, force: true });
@@ -140,7 +124,7 @@ describe('the boundaries check refuses a bad tree', () => {
       'src/modules/work/storage.ts': 'export const v = 1;\n',
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('accounts-reached-through-index');
     await rm(root, { recursive: true, force: true });
@@ -159,7 +143,7 @@ describe('the boundaries check refuses a bad tree', () => {
       'src/modules/work/storage.ts': 'export const v = 1;\n',
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('accounts-reached-through-index');
     await rm(root, { recursive: true, force: true });
@@ -172,7 +156,7 @@ describe('the boundaries check refuses a bad tree', () => {
         "import { x } from '../../modules/accounts/index.js';\nexport const y = x;\n",
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('shared-never-imports-a-module');
     await rm(root, { recursive: true, force: true });
@@ -185,7 +169,11 @@ describe('the boundaries check refuses a bad tree', () => {
       'test/fixture.ts': 'export const t = 1;\n',
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src', 'test'], root);
+    const result = await runCommand(
+      join(BIN, 'depcruise'),
+      ['--config', config, 'src', 'test'],
+      root,
+    );
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('product-never-imports-tests');
     await rm(root, { recursive: true, force: true });
@@ -199,7 +187,7 @@ describe('the boundaries check refuses a bad tree', () => {
         "import { q } from '../work/index.js';\nexport const w = q;\n",
     });
     const config = join(ROOT, '.dependency-cruiser.cjs');
-    const result = await runCheck('depcruise', ['--config', config, 'src'], root);
+    const result = await runCommand(join(BIN, 'depcruise'), ['--config', config, 'src'], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('accounts-imports-only-listed-modules');
     await rm(root, { recursive: true, force: true });
@@ -270,7 +258,7 @@ describe('the unused check refuses an unused export', () => {
   });
 
   it('refuses an export nothing uses', async () => {
-    const result = await runCheck('knip', [], root);
+    const result = await runCommand(join(BIN, 'knip'), [], root);
     expect(result.code).not.toBe(0);
     expect(result.output).toContain('unused');
   }, 120_000);
