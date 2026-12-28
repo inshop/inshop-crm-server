@@ -34,6 +34,7 @@
     {
       "name": "parity-dictionaries",
       "run": "npm run parity -- --dir test/parity/dictionaries",
+      "artifacts": "coverage/parity-report/",
       "cores": 2,
       "services": ["legacy-db", "legacy-php", "legacy-web", "legacy-mail"],
       "paths": [
@@ -57,6 +58,7 @@
     {
       "name": "parity-accounts",
       "run": "npm run parity -- --dir test/parity/accounts",
+      "artifacts": "coverage/parity-report/",
       "cores": 2,
       "services": ["legacy-db", "legacy-php", "legacy-web", "legacy-mail"],
       "paths": [
@@ -80,6 +82,7 @@
     {
       "name": "parity-clients",
       "run": "npm run parity -- --dir test/parity/clients",
+      "artifacts": "coverage/parity-report/",
       "cores": 2,
       "services": ["legacy-db", "legacy-php", "legacy-web", "legacy-mail"],
       "paths": [
@@ -103,6 +106,7 @@
     {
       "name": "parity-portal",
       "run": "npm run parity -- --dir test/parity/portal",
+      "artifacts": "coverage/parity-report/",
       "cores": 2,
       "services": ["legacy-db", "legacy-php", "legacy-web", "legacy-mail"],
       "paths": [
@@ -126,6 +130,7 @@
     {
       "name": "parity-work",
       "run": "npm run parity -- --dir test/parity/work",
+      "artifacts": "coverage/parity-report/",
       "cores": 2,
       "services": ["legacy-db", "legacy-php", "legacy-web", "legacy-mail"],
       "paths": [
@@ -149,6 +154,7 @@
     {
       "name": "parity-documents",
       "run": "npm run parity -- --dir test/parity/documents",
+      "artifacts": "coverage/parity-report/",
       "cores": 2,
       "services": ["legacy-db", "legacy-php", "legacy-web", "legacy-mail"],
       "paths": [
@@ -172,6 +178,7 @@
     {
       "name": "parity-activity",
       "run": "npm run parity -- --dir test/parity/activity",
+      "artifacts": "coverage/parity-report/",
       "cores": 2,
       "services": ["legacy-db", "legacy-php", "legacy-web", "legacy-mail"],
       "paths": [
@@ -195,6 +202,7 @@
     {
       "name": "parity-platform",
       "run": "npm run parity -- --dir test/parity/platform",
+      "artifacts": "coverage/parity-report/",
       "cores": 2,
       "services": ["legacy-db", "legacy-php", "legacy-web", "legacy-mail"],
       "paths": [

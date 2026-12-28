@@ -139,6 +139,7 @@ describe('the parity checks', () => {
         run: `npm run parity -- --dir test/parity/${area}`,
         cores: 2,
         services: SERVICES,
+        artifacts: 'coverage/parity-report/',
       });
     }
   });
