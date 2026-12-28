@@ -102,7 +102,7 @@ jobs:
       - name: Check the fixed clock and the bundle assets
         run: sh test/parity/legacy/check.sh
       - name: Run the legacy smoke check
-        run: node scripts/checks/legacy-smoke.mjs
+        run: npm run legacy-smoke
       - name: Remove them with their volumes
         run: docker compose --profile legacy down -v
       - name: Start them again from clean
@@ -110,4 +110,39 @@ jobs:
       - name: Check the fixed clock and the bundle assets again
         run: sh test/parity/legacy/check.sh
       - name: Run the legacy smoke check again
-        run: node scripts/checks/legacy-smoke.mjs
+        run: npm run legacy-smoke
+
+  parity:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        area: [dictionaries, accounts, clients, portal, work, documents, activity, platform]
+    env:
+      LEGACY_SOURCE: ${{ github.workspace }}/inshop-crm-api
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the old API at the pinned commit
+        uses: actions/checkout@v4
+        with:
+          repository: inshopgroup/inshop-crm-api
+          ref: 052966f5f2fdb89024fcdb857c9e3ed46d5cab68
+          path: inshop-crm-api
+          persist-credentials: false
+      - name: Set up Node.js for the parity suite
+        uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - name: Install the dependencies
+        run: npm ci
+      - name: Start the legacy services from clean
+        run: docker compose --profile legacy up --wait
+      - name: Run the parity area
+        run: npm run parity -- --dir test/parity/${{ matrix.area }}
+      - name: Upload the parity report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: parity-report-${{ matrix.area }}
+          path: coverage/parity-report/
+          if-no-files-found: ignore

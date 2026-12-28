@@ -7,6 +7,7 @@ import { clockNow } from '../parity/clock.mjs';
 import { send } from '../parity/http.mjs';
 import { runIn } from '../parity/services.mjs';
 import { baseUrl, targetOf } from '../parity/settings.mjs';
+import { inheritedEnvironment } from '../support/child-env.js';
 import { type Answer, type Exchange, type Fake, startFake } from '../support/legacy.js';
 import { runCommand } from '../support/command.js';
 
@@ -45,17 +46,29 @@ function commandOf(exchange: Exchange): string {
 }
 
 // Runs the parity suite on the fixtures, with its services call at servicesUrl. The outer
-// run's VITEST variables are left out, so the child run starts as its own run.
+// run's variables are left out (inheritedEnvironment), so the child run starts as its own run.
 function runParitySuite(servicesUrl: string) {
-  const env = Object.fromEntries(
-    Object.entries(process.env).filter(([key]) => !key.startsWith('VITEST')),
-  );
   return runCommand(
     join(BIN, 'vitest'),
     ['run', '--config', PARITY_CONFIG, '--dir', FIXTURES],
     ROOT,
-    { ...env, SWARMLOOP_SERVICES_URL: servicesUrl },
+    { ...inheritedEnvironment(), SWARMLOOP_SERVICES_URL: servicesUrl },
   );
+}
+
+// Puts a fake docker first on PATH while the body runs, and restores PATH afterwards. The body
+// gets the fake's directory, where the fake can keep a log.
+async function withFakeDocker(script: string, body: (dir: string) => Promise<void>): Promise<void> {
+  const bin = mkdtempSync(join(tmpdir(), 'fake-docker-'));
+  writeFileSync(join(bin, 'docker'), script, { mode: 0o755 });
+  const path = process.env.PATH ?? '';
+  process.env.PATH = `${bin}:${path}`;
+  try {
+    await body(bin);
+  } finally {
+    process.env.PATH = path;
+    rmSync(bin, { recursive: true, force: true });
+  }
 }
 
 beforeEach(() => {
@@ -139,20 +152,55 @@ describe('runIn', () => {
   it(
     'reports the exit code and stderr of a command that exits before it reads its input',
     async () => {
-      const bin = mkdtempSync(join(tmpdir(), 'fake-docker-'));
-      writeFileSync(join(bin, 'docker'), '#!/bin/sh\necho "no such service" >&2\nexit 3\n', {
-        mode: 0o755,
-      });
-      const path = process.env.PATH ?? '';
-      process.env.PATH = `${bin}:${path}`;
-      try {
+      await withFakeDocker('#!/bin/sh\necho "no such service" >&2\nexit 3\n', async () => {
         const result = await runIn('legacy-db', ['psql'], { input: 'x'.repeat(10_000_000) });
         expect(result.exitCode).toBe(3);
         expect(result.stderr).toContain('no such service');
-      } finally {
-        process.env.PATH = path;
-        rmSync(bin, { recursive: true, force: true });
-      }
+      });
+    },
+    TEST_TIMEOUT_MS,
+  );
+
+  it(
+    'restarts the service of a timed-out command and answers 124 with timedOut true',
+    async () => {
+      const script = [
+        '#!/bin/sh',
+        'echo "$@" >> "$(dirname "$0")/log"',
+        'case "$*" in',
+        '  *" exec "*) exec sleep 30 ;;',
+        '  *" restart "*) sleep 1; echo restarted >> "$(dirname "$0")/log" ;;',
+        'esac',
+        '',
+      ].join('\n');
+      await withFakeDocker(script, async (bin) => {
+        const result = await runIn('legacy-db', ['psql'], { timeoutMs: 1000 });
+        expect(result).toMatchObject({ exitCode: 124, timedOut: true });
+        expect(readFileSync(join(bin, 'log'), 'utf8').trim().split('\n').slice(-2)).toStrictEqual([
+          'compose --profile legacy restart legacy-db',
+          'restarted',
+        ]);
+      });
+    },
+    TEST_TIMEOUT_MS,
+  );
+
+  it(
+    'rejects with the error output of a failed restart',
+    async () => {
+      const script = [
+        '#!/bin/sh',
+        'case "$*" in',
+        '  *" exec "*) exec sleep 30 ;;',
+        '  *" restart "*) echo "cannot restart" >&2; exit 1 ;;',
+        'esac',
+        '',
+      ].join('\n');
+      await withFakeDocker(script, async () => {
+        await expect(runIn('legacy-db', ['psql'], { timeoutMs: 1000 })).rejects.toThrow(
+          'cannot restart',
+        );
+      });
     },
     TEST_TIMEOUT_MS,
   );

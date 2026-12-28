@@ -23,7 +23,9 @@
     "audit": "node scripts/checks/audit.mjs",
     "contract": "node scripts/checks/contract.mjs",
     "smoke": "node scripts/checks/smoke.mjs",
-    "errors": "node scripts/checks/errors.mjs"
+    "errors": "node scripts/checks/errors.mjs",
+    "legacy-smoke": "node scripts/checks/legacy-smoke.mjs",
+    "parity": "vitest run --config test/parity/vitest.config.mjs"
   },
   "dependencies": {
     "@nestjs/common": "^12.7.6",

@@ -1,0 +1,27 @@
+# The old database at the fixed time: PostgreSQL 13 on bookworm (glibc 2.36), with libfaketime
+# reading the clock file. apt reads a dated snapshot of bookworm, as Dockerfile.php-fpm does.
+FROM postgres:13-bookworm
+
+ARG DEBIAN_SNAPSHOT=20260901T000000Z
+
+RUN rm -f /etc/apt/sources.list.d/* \
+ && printf '%s\n' \
+      "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian/${DEBIAN_SNAPSHOT} bookworm main" \
+      "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian/${DEBIAN_SNAPSHOT} bookworm-updates main" \
+      "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian-security/${DEBIAN_SNAPSHOT} bookworm-security main" \
+      > /etc/apt/sources.list \
+ && apt-get update \
+ && apt-get install -y --no-install-recommends faketime \
+ && rm -rf /var/lib/apt/lists/* \
+ && ln -s "$(find /usr/lib -name libfaketime.so.1 | head -n 1)" /usr/local/lib/libfaketime.so.1
+
+# The monotonic clock stays real, so PostgreSQL's waits and timeouts run.
+ENV LD_PRELOAD=/usr/local/lib/libfaketime.so.1 \
+    FAKETIME_TIMESTAMP_FILE=/parity/clock/now \
+    FAKETIME_NO_CACHE=1 \
+    FAKETIME_DONT_FAKE_MONOTONIC=1
+
+# libfaketime keeps a named semaphore shared by every process that preloads it. The image's
+# entrypoint starts as root and then runs as postgres, so the root process creates the semaphore
+# and postgres cannot open it. Starting as postgres from the first process avoids that.
+USER postgres

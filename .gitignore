@@ -1,4 +1,6 @@
 node_modules
 dist
 coverage
+!test/proofs/fixtures/replay/coverage/
+!test/proofs/fixtures/report/coverage/
 .env

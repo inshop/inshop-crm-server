@@ -4,24 +4,24 @@ import { resolve } from 'node:path';
 import { runIfMain } from './cli.mjs';
 
 // Runs every check declared in .swarmloop.json, in order, and fails when one fails.
-// CI runs it, so the list of checks is written only once. A check that needs the services
-// is left out: the checks of the legacy services are named `legacy-*`, and CI runs them in the
-// job that has the services up.
+// CI runs it, so the list of checks is written only once. A check needs the services unless its
+// entry says `"services": []`; those checks are left out, and CI runs them in the jobs that have
+// the services up.
 const ROOT = resolve(import.meta.dirname, '../..');
 
-// Whether a check needs the services, by its name.
+// Whether a check needs the services: an entry needs them unless it says `"services": []`.
 /**
- * @param {{ name: string }} check
+ * @param {{ name: string, services?: string[] }} check
  * @returns {boolean}
  */
 export function needsServices(check) {
-  return check.name.startsWith('legacy-');
+  return check.services?.length !== 0;
 }
 
 // The checks this script runs: those that need no services.
 /**
- * @param {{ name: string, run: string }[]} checks
- * @returns {{ name: string, run: string }[]}
+ * @param {{ name: string, run: string, services?: string[] }[]} checks
+ * @returns {{ name: string, run: string, services?: string[] }[]}
  */
 export function checksToRun(checks) {
   return checks.filter((check) => !needsServices(check));

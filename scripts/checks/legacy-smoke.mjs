@@ -1,5 +1,6 @@
 import { randomBytes } from 'node:crypto';
 import { clockNow } from '../../test/parity/clock.mjs';
+import { listMail } from '../../test/parity/harness/mail.mjs';
 import { send } from '../../test/parity/http.mjs';
 import { runIn } from '../../test/parity/services.mjs';
 import { restoreSnapshot } from '../../test/parity/snapshot.mjs';
@@ -11,7 +12,8 @@ import { sleep } from './server.mjs';
 // service it reaches.
 const MAIL_POLLS = 5;
 const MAIL_POLL_MS = 1000;
-const MAILPIT_MESSAGES = 'http://127.0.0.1:8025/api/v1/messages';
+const ANSWER_LIMIT_MS = 30000;
+const TIMED_OUT = 124;
 
 async function smokeProblems() {
   const state = {};
@@ -59,6 +61,16 @@ function stepsOf(state) {
       service: 'legacy-mail',
       run: () => waitForMail(state.address),
     },
+    {
+      name: 'check the last day of the statistics',
+      service: 'legacy-db',
+      run: () => checkStatistics(state.token),
+    },
+    {
+      name: 'time out a command and restart its service',
+      service: 'legacy-mail',
+      run: timeOutAndRestart,
+    },
   ];
 }
 
@@ -104,9 +116,8 @@ async function sendMail(address) {
 
 async function waitForMail(address) {
   for (let poll = 1; poll <= MAIL_POLLS; poll += 1) {
-    const result = await runIn('legacy-mail', ['wget', '-qO-', MAILPIT_MESSAGES]);
-    ensure(result.exitCode === 0, `wget exited ${String(result.exitCode)}: ${result.stderr}`);
-    if (recipientsOf(result.stdout).includes(address)) {
+    const messages = await listMail();
+    if (messages.some((message) => message.recipients.includes(address))) {
       return;
     }
     await sleep(MAIL_POLL_MS);
@@ -114,10 +125,54 @@ async function waitForMail(address) {
   throw new Error(`no mail to ${address} after ${String(MAIL_POLLS)} polls`);
 }
 
-// The addresses that the messages of a Mailpit list are sent to.
-function recipientsOf(text) {
-  const { messages = [] } = JSON.parse(text);
-  return messages.flatMap((message) => (message.To ?? []).map((to) => to.Address));
+// The dashboard counts the last 30 days from the database's current date, so the last day of its
+// clients series is the clock day. The day is compared as the answer gives it.
+async function checkStatistics(token) {
+  const answer = await send('/users/dashboard', { token });
+  ensure(answer.status === 200, `GET /users/dashboard answered ${String(answer.status)}`);
+  const series = answer.body?.['hydra:member']?.[0]?.clients_30;
+  ensure(Array.isArray(series) && series.length > 0, 'the statistics hold no clients_30 series');
+  const lastDay = series.at(-1)?.name;
+  const clockDay = clockNow().toISOString().slice(0, 10);
+  ensure(
+    lastDay === clockDay,
+    `the last day of clients_30 is ${String(lastDay)}, not the clock day ${clockDay}`,
+  );
+}
+
+// The sleep outlasts the limit, so the answer comes at the limit with exit code 124, and the
+// service has restarted: the start time of its first process changes.
+async function timeOutAndRestart() {
+  const before = await startTimeOfFirstProcess();
+  const started = performance.now();
+  const result = await runIn('legacy-mail', ['sleep', '60'], { timeoutMs: 2000 });
+  const elapsed = performance.now() - started;
+  ensure(result.exitCode === TIMED_OUT, `the command exited ${String(result.exitCode)}, not 124`);
+  ensure(result.timedOut === true, 'the answer does not say that the command timed out');
+  ensure(
+    elapsed < ANSWER_LIMIT_MS,
+    `the answer took ${String(Math.round(elapsed))} ms, not under ${String(ANSWER_LIMIT_MS)} ms`,
+  );
+  const after = await startTimeOfFirstProcess();
+  ensure(
+    after !== before,
+    'the service was not restarted: its first process started at the same time',
+  );
+}
+
+// The start time is field 22 of the stat line of process 1. The command name in field 2 is in
+// brackets and may hold spaces, so the fields are counted from after its closing bracket.
+async function startTimeOfFirstProcess() {
+  const result = await runIn('legacy-mail', ['cat', '/proc/1/stat']);
+  ensure(
+    result.exitCode === 0,
+    `cat /proc/1/stat exited ${String(result.exitCode)}: ${result.stderr}`,
+  );
+  const fields = result.stdout
+    .slice(result.stdout.lastIndexOf(')') + 2)
+    .trim()
+    .split(' ');
+  return fields[19];
 }
 
 function ensure(condition, message) {
