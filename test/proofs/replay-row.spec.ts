@@ -2,6 +2,7 @@ import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } 
 import { join, relative, resolve } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { commits } from '../parity/settings.mjs';
+import { inheritedEnvironment } from '../support/child-env.js';
 import { runCommand } from '../support/command.js';
 import { type Fake, startFake } from '../support/legacy.js';
 import { jwt } from '../support/token.js';
@@ -14,8 +15,6 @@ const BIN = join(ROOT, 'node_modules/.bin');
 const FIXTURES = resolve(import.meta.dirname, 'fixtures');
 const PARITY_CONFIG = 'test/parity/vitest.config.mjs';
 const TEST_TIMEOUT_MS = 120_000;
-// The variables a child run must not inherit from this run: its own variables are set per run.
-const PARITY_VARIABLE = /^(VITEST|PARITY_)|^(GITHUB_SHA|SWARMLOOP_SERVICES_URL)$/;
 
 interface Difference {
   path: string;
@@ -111,9 +110,7 @@ function copyFixture(): string {
 
 // Runs the sample spec of the copy in its own vitest run, with the fake as target and services.
 async function runRow(root: string, fake: Fake, env: Record<string, string> = {}): Promise<Run> {
-  const inherited = Object.fromEntries(
-    Object.entries(process.env).filter(([key]) => !PARITY_VARIABLE.test(key)),
-  );
+  const inherited = inheritedEnvironment();
   const result = join(root, 'result.json');
   const run = await runCommand(
     join(BIN, 'vitest'),
