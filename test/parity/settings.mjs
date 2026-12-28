@@ -5,9 +5,10 @@ import { dirname, join, resolve } from 'node:path';
 // their settings from here.
 const ROOT = resolve(import.meta.dirname, '../..');
 const TARGETS = ['legacy', 'new'];
-const MARKER = 'target';
+export const MARKER = 'target';
 const PINS = resolve(ROOT, 'legacy-pins.json');
 const COVERAGE = resolve(ROOT, 'docs/parity');
+const REPORT = resolve(ROOT, 'coverage/parity-report');
 
 // The target that the marker file beside the spec sets, or undefined when there is none.
 let markerTarget;
@@ -77,6 +78,16 @@ export function recordMode(env = process.env) {
  */
 export function coverageFolder(env = process.env) {
   return env.PARITY_COVERAGE || COVERAGE;
+}
+
+// The folder of the parity report: PARITY_REPORT_DIR when it is set (the proofs use it), else the
+// default folder, which git ignores and a check keeps as its artifacts.
+/**
+ * @param {NodeJS.ProcessEnv} [env]
+ * @returns {string}
+ */
+export function reportFolder(env = process.env) {
+  return env.PARITY_REPORT_DIR ? resolve(env.PARITY_REPORT_DIR) : REPORT;
 }
 
 // The commit of each side: the old API's pinned commit, and the commit under test of the new

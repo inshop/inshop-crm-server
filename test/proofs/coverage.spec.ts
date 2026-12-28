@@ -112,7 +112,12 @@ function runSpec(fake: Fake, folder: string) {
     join(BIN, 'vitest'),
     ['run', '--config', PARITY_CONFIG, '--dir', SPEC_DIR, 'coverage'],
     ROOT,
-    { ...inheritedEnvironment(), SWARMLOOP_SERVICES_URL: fake.url, PARITY_COVERAGE: folder },
+    {
+      ...inheritedEnvironment(),
+      SWARMLOOP_SERVICES_URL: fake.url,
+      PARITY_COVERAGE: folder,
+      PARITY_REPORT_DIR: join(folder, 'report'),
+    },
   );
 }
 

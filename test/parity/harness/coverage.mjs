@@ -20,7 +20,7 @@ const GROUPS = [
   'settings',
   'speed',
 ];
-const STATUSES = [
+export const STATUSES = [
   'holds',
   'differs',
   'named difference',
@@ -29,7 +29,7 @@ const STATUSES = [
   'not provable',
   'pending',
 ];
-const BREAK_KINDS = ['condition', 'value', 'effect'];
+export const BREAK_KINDS = ['condition', 'value', 'effect'];
 const NEEDS_REASON = ['named difference', 'absent', 'not provable'];
 
 /**
