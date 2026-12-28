@@ -3,13 +3,15 @@ import { isRecord, joinPath, matchesField } from './values.mjs';
 
 // The one normaliser of the parity harness, for both targets. It makes what a capture saw plain
 // data, and replaces the values that cannot be fixed (a token, a salted hash, the address of the
-// target) by numbered placeholders, so both targets compare the same way.
-const FORMS = ['token', 'hash', 'address'];
+// target, an opaque random token) by numbered placeholders, so both targets compare the same way.
+const FORMS = ['token', 'hash', 'address', 'random'];
 const HASH = /^\$(?:2[aby]|argon2[a-z]*)\$/;
 const JWT = /^[\w-]+\.[\w-]+\.[\w-]+$/;
 
 /**
- * @typedef {{ field: string, form: 'token' | 'hash' | 'address' }} Rule
+ * A rule names one field. A `random` rule also names its `pattern`, a regular expression that
+ * matches the token itself, so a lookbehind can pick it out of a link or a mail body.
+ * @typedef {{ field: string, form: 'token' | 'hash' | 'address' | 'random', pattern?: string }} Rule
  * @typedef {{ rules?: Rule[], unordered?: string[] }} Options
  */
 
@@ -25,6 +27,9 @@ export function normalise(seen, { rules = [], unordered = [] }, address) {
   for (const rule of rules) {
     if (!FORMS.includes(rule.form)) {
       throw new Error(`the rule of ${rule.field} names no form: ${rule.form}`);
+    }
+    if (rule.form === 'random' && typeof rule.pattern !== 'string') {
+      throw new Error(`the rule of ${rule.field} is random and names no pattern`);
     }
   }
   const plain = plainAt(seen, '');
@@ -97,10 +102,6 @@ function sortItems(items, path, ctx) {
 // with number 0. A link keeps its path, and a token keeps its claims and lifetime; only which
 // hash or token string it is does not count.
 function sortKeyAt(value, path, ctx) {
-  const hit = ruleFor(ctx, path, value);
-  if (hit !== undefined) {
-    return hit.found.render(0);
-  }
   if (Array.isArray(value)) {
     return value.map((item, index) => sortKeyAt(item, joinPath(path, String(index)), ctx));
   }
@@ -109,7 +110,9 @@ function sortKeyAt(value, path, ctx) {
       Object.keys(value).map((key) => [key, sortKeyAt(value[key], joinPath(path, key), ctx)]),
     );
   }
-  return value;
+  const text = randomAt(value, path, ctx, () => 0);
+  const hit = ruleFor(ctx, path, text);
+  return hit === undefined ? text : hit.found.render(0);
 }
 
 // Replaces each value that a rule matches by its placeholder, numbered per form.
@@ -122,18 +125,42 @@ function replaceAt(value, path, ctx) {
       Object.keys(value).map((key) => [key, replaceAt(value[key], joinPath(path, key), ctx)]),
     );
   }
-  const hit = ruleFor(ctx, path, value);
+  const text = randomAt(value, path, ctx, (rule, token) => {
+    ctx.state.replaced[keyOf(rule)] += 1;
+    return numberFor(ctx.state, 'random', token);
+  });
+  const hit = ruleFor(ctx, path, text);
   if (hit === undefined) {
-    return value;
+    return text;
   }
   ctx.state.replaced[keyOf(hit.rule)] += 1;
   return hit.found.render(numberFor(ctx.state, hit.rule.form, hit.found.key));
 }
 
-// The first rule whose field is this path and whose form the value has.
+// Replaces each token that a random rule of this path matches inside the string, by
+// `<random:n>`, where numberOf gives its number. The token is the match itself, so a link or a
+// mail body keeps its other text. A value that is not a string, or holds no match, stays.
+function randomAt(value, path, ctx, numberOf) {
+  if (typeof value !== 'string') {
+    return value;
+  }
+  return ctx.rules
+    .filter((rule) => rule.form === 'random' && matchesField(rule.field, path))
+    .reduce(
+      (text, rule) =>
+        text.replace(
+          new RegExp(rule.pattern, 'g'),
+          (token) => `<random:${String(numberOf(rule, token))}>`,
+        ),
+      value,
+    );
+}
+
+// The first rule whose field is this path and whose form the value has. A random rule is applied
+// inside the string by randomAt, so it has no whole-value form.
 function ruleFor({ rules, address }, path, value) {
   for (const rule of rules) {
-    if (!matchesField(rule.field, path)) {
+    if (!matchesField(rule.field, path) || rule.form === 'random') {
       continue;
     }
     const found = formOf(rule.form, value, address);

@@ -39,6 +39,7 @@ const ROW = /<details class="row" data-id="([^"]+)"[^>]*data-status="([^"]+)"/g;
 
 interface Message {
   ID: string;
+  From: { Address: string };
   To: { Address: string }[];
   Subject: string;
   Text: string;
@@ -113,6 +114,7 @@ function execAnswer({ args }: { args: string[] }) {
 function messageOf(): Message {
   return {
     ID: `m-${String(state.mail.length + 1)}`,
+    From: { Address: 'noreply@test.pl' },
     To: [{ Address: state.recipient }],
     Subject: 'Invoice created',
     Text: 'invoice created',
@@ -266,6 +268,19 @@ describe('the report of a run', () => {
       const run = await runParity(root, 'area');
       expect(run.code).not.toBe(0);
       expect(run.output).toContain('noticed by no record and has no reason');
+      expect(problemsOf(run.html)).toStrictEqual([]);
+    },
+    TEST_TIMEOUT_MS,
+  );
+
+  it(
+    'turns red on a record that names no row of the coverage list, and names the record',
+    async () => {
+      const root = copyOf(recorded);
+      writeFileSync(join(root, 'area/records/area-ghost.json'), '{}\n');
+      const run = await runParity(root, 'area');
+      expect(run.code).not.toBe(0);
+      expect(run.output).toContain('records/area-ghost.json in area names no row');
       expect(problemsOf(run.html)).toStrictEqual([]);
     },
     TEST_TIMEOUT_MS,

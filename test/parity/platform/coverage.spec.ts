@@ -1,16 +1,14 @@
-import { existsSync, readdirSync } from 'node:fs';
-import { join, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { coverage } from '../harness/coverage.mjs';
 import { rows } from '../harness/database.mjs';
 import { runIn } from '../services.mjs';
+import { suiteAreas } from '../settings.mjs';
 
 // The coverage list against the old API: every route, command and table of the old system is
 // named by the entry of some row. It reads the old system only and records nothing. The reads
 // run once each, at the top of the file, so runIn's own time limit bounds them.
 process.env.PARITY_TARGET = 'legacy';
 
-const PARITY = resolve(import.meta.dirname, '..');
 const TABLES_SQL =
   "select table_name from information_schema.tables where table_schema = 'public' and table_type = 'BASE TABLE'";
 
@@ -28,11 +26,9 @@ async function listing(args: string[]): Promise<string> {
   return result.stdout;
 }
 
-const areas = readdirSync(PARITY).filter((name) => existsSync(join(PARITY, name, 'target')));
-
 // An entry is a comma-separated list of names, each optionally in backticks. Names match whole.
 const named = new Set(
-  areas.flatMap((area) =>
+  suiteAreas().flatMap((area) =>
     [...coverage(area).rows.values()].flatMap((row) =>
       row.entry
         .replaceAll('`', '')

@@ -9,6 +9,7 @@ const MAILPIT = 'http://127.0.0.1:8025/api/v1';
 
 interface Message {
   ID: string;
+  From: { Address: string };
   To: { Address: string }[];
   Cc?: { Address: string }[] | null;
   Bcc?: { Address: string }[] | null;
@@ -44,6 +45,7 @@ function reply(stdout: string, exitCode = 0, stderr = ''): Answer {
 function message(id: string, address: string): Message {
   return {
     ID: id,
+    From: { Address: 'noreply@test.pl' },
     To: [{ Address: address }],
     Subject: `Subject ${id}`,
     Text: 'plain text',
@@ -126,6 +128,7 @@ describe('mailsAfter', () => {
 
     expect(mails).toStrictEqual([
       {
+        from: 'noreply@test.pl',
         recipients: ['after@example.test'],
         cc: [],
         bcc: [],

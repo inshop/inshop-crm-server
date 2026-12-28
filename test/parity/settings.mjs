@@ -1,17 +1,29 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 
 // The one reader of the environment of the parity harness. The other harness files take
 // their settings from here.
 const ROOT = resolve(import.meta.dirname, '../..');
 const TARGETS = ['legacy', 'new'];
-export const MARKER = 'target';
+const MARKER = 'target';
+export const SUITE = import.meta.dirname;
 const PINS = resolve(ROOT, 'legacy-pins.json');
+// The pins file, read once per process.
+let pinned;
 const COVERAGE = resolve(ROOT, 'docs/parity');
 const REPORT = resolve(ROOT, 'coverage/parity-report');
 
 // The target that the marker file beside the spec sets, or undefined when there is none.
 let markerTarget;
+
+// The areas of the suite: each folder under test/parity that holds a target marker, by name.
+/** @returns {string[]} */
+export function suiteAreas() {
+  return readdirSync(SUITE, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && existsSync(join(SUITE, entry.name, MARKER)))
+    .map((entry) => entry.name)
+    .sort();
+}
 
 // Reads the marker file `target` beside a spec file, which sets the target of the spec's area. A
 // value other than legacy or new is refused, and a folder with no marker leaves the target to
@@ -97,6 +109,6 @@ export function reportFolder(env = process.env) {
  * @returns {{ legacy: string, new: string }}
  */
 export function commits(env = process.env) {
-  const pins = JSON.parse(readFileSync(PINS, 'utf8'));
-  return { legacy: pins['inshop-crm-api'].commit, new: env.GITHUB_SHA || 'unknown' };
+  pinned ??= JSON.parse(readFileSync(PINS, 'utf8'));
+  return { legacy: pinned['inshop-crm-api'].commit, new: env.GITHUB_SHA || 'unknown' };
 }

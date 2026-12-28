@@ -11,7 +11,7 @@ export const PROBLEMS = ['differs', 'missing', 'unsteady'];
 /**
  * @typedef {{ id: string, group: string, entry: string, behavior: string, owner: string, status: string, reason: string }} Row
  * @typedef {{ kind: string, break: string, noticedBy: string, reason: string }} Break
- * @typedef {{ area: string, rows: Map<string, Row>, breaks: Break[] }} Judged
+ * @typedef {{ area: string, rows: Map<string, Row>, breaks: Break[], records: string[] }} Judged
  */
 
 // The model: the counts, the red reasons, the rows with their status, and the sections of the page.
@@ -32,6 +32,11 @@ export function verdictOf(judged, parities) {
     ...rows
       .filter((row) => PROBLEMS.includes(row.status))
       .map((row) => `${row.id} is ${row.status}`),
+    ...judged.flatMap(({ area, rows: listed, records }) =>
+      records
+        .filter((id) => !listed.has(id))
+        .map((id) => `records/${id}.json in ${area} names no row of the coverage list`),
+    ),
     ...breaks
       .filter((item) => item.state === 'unnoticed')
       .map(

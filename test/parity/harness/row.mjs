@@ -1,10 +1,22 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { TestRunner } from 'vitest';
-import { baseUrl, commits, recordMode, targetOf } from '../settings.mjs';
+import { baseUrl, commits, coverageFolder, recordMode, targetOf } from '../settings.mjs';
 import { compare } from './compare.mjs';
 import { coverage } from './coverage.mjs';
 import { normalise } from './normalise.mjs';
+
+// The parsed coverage of each area, by the folder it is read from, so a spec reads its file once
+// and not once per row.
+const listings = new Map();
+
+function listingOf(area) {
+  const key = `${coverageFolder()}\n${area}`;
+  if (!listings.has(key)) {
+    listings.set(key, coverage(area));
+  }
+  return listings.get(key);
+}
 
 // Checks one row of the coverage list from a spec. It captures what the target sent and saw, and
 // normalises it. In record mode, on the legacy target only, it writes the record beside the spec.
@@ -26,7 +38,7 @@ export async function row(id, capture, options = {}) {
   }
   const spec = task.file.filepath;
   const area = basename(dirname(spec));
-  const entry = coverage(area).rows.get(id);
+  const entry = listingOf(area).rows.get(id);
   if (entry === undefined) {
     throw new Error(`${id} has no row in the coverage list of ${area}`);
   }

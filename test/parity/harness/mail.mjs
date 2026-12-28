@@ -10,7 +10,7 @@ const LIST_LIMIT = 1000;
  * @typedef {{ id: string, recipients: string[] }} Listed
  * @typedef {{ fileName: string, contentType: string, size: number }} Attachment
  * @typedef {{
- *   recipients: string[], cc: string[], bcc: string[],
+ *   from: string, recipients: string[], cc: string[], bcc: string[],
  *   subject: string, text: string, html: string, attachments: Attachment[]
  * }} Mail
  */
@@ -55,6 +55,7 @@ async function readList() {
 async function readMessage(id) {
   const message = JSON.parse(await wget(`${MAILPIT}/message/${id}`));
   return {
+    from: message.From?.Address ?? '',
     recipients: addressesOf(message.To),
     cc: addressesOf(message.Cc),
     bcc: addressesOf(message.Bcc),

@@ -304,6 +304,38 @@ describe('the normaliser', () => {
     expect(replaced).toStrictEqual({ 'address:*': 1 });
   });
 
+  it('replaces an opaque random token of its field, also inside a mail link, with one number', () => {
+    const seen = {
+      row: { code: '12345678' },
+      mails: [{ html: '<a href="https://legacy.test/confirm?token=12345678">confirm</a>' }],
+      other: { code: '12345678' },
+    };
+    const rules = [
+      { field: 'row.code', form: 'random' as const, pattern: '^[0-9]{8}$' },
+      { field: 'mails.*.html', form: 'random' as const, pattern: '(?<=token=)[0-9]{8}' },
+    ];
+    const { value, replaced } = normalise(seen, { rules }, ADDRESS);
+    expect(value).toStrictEqual({
+      row: { code: '<random:1>' },
+      mails: [{ html: '<a href="https://legacy.test/confirm?token=<random:1>">confirm</a>' }],
+      other: { code: '12345678' },
+    });
+    expect(replaced).toStrictEqual({ 'random:row.code': 1, 'random:mails.*.html': 1 });
+  });
+
+  it('leaves an empty value, and a value the random pattern does not match, as they are', () => {
+    const rules = [{ field: '*', form: 'random' as const, pattern: '^[0-9]{8}$' }];
+    const { value, replaced } = normalise({ a: '', b: 'not-a-code' }, { rules }, ADDRESS);
+    expect(value).toStrictEqual({ a: '', b: 'not-a-code' });
+    expect(replaced).toStrictEqual({ 'random:*': 0 });
+  });
+
+  it('refuses a random rule with no pattern, naming its field', () => {
+    expect(() =>
+      normalise({ a: 'x' }, { rules: [{ field: 'a', form: 'random' }] }, ADDRESS),
+    ).toThrow('the rule of a is random and names no pattern');
+  });
+
   it.each([
     ['a Headers object', { h: new Headers({ a: 'b' }) }, 'the value at "h"'],
     ['an undefined value', { u: undefined }, 'the value at "u"'],

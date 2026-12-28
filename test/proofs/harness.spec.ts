@@ -7,6 +7,7 @@ import { clockNow } from '../parity/clock.mjs';
 import { send } from '../parity/http.mjs';
 import { runIn } from '../parity/services.mjs';
 import { baseUrl, targetOf } from '../parity/settings.mjs';
+import { inheritedEnvironment } from '../support/child-env.js';
 import { type Answer, type Exchange, type Fake, startFake } from '../support/legacy.js';
 import { runCommand } from '../support/command.js';
 
@@ -45,16 +46,13 @@ function commandOf(exchange: Exchange): string {
 }
 
 // Runs the parity suite on the fixtures, with its services call at servicesUrl. The outer
-// run's VITEST variables are left out, so the child run starts as its own run.
+// run's variables are left out (inheritedEnvironment), so the child run starts as its own run.
 function runParitySuite(servicesUrl: string) {
-  const env = Object.fromEntries(
-    Object.entries(process.env).filter(([key]) => !key.startsWith('VITEST')),
-  );
   return runCommand(
     join(BIN, 'vitest'),
     ['run', '--config', PARITY_CONFIG, '--dir', FIXTURES],
     ROOT,
-    { ...env, SWARMLOOP_SERVICES_URL: servicesUrl },
+    { ...inheritedEnvironment(), SWARMLOOP_SERVICES_URL: servicesUrl },
   );
 }
 

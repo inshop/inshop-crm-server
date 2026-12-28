@@ -41,7 +41,14 @@ function parityOf(
 function pageOfRows(rows: ReturnType<typeof rowOf>[], parities: ReturnType<typeof parityOf>[]) {
   return pageOf(
     verdictOf(
-      [{ area: 'area', rows: new Map(rows.map((row) => [row.id, row])), breaks: [] }],
+      [
+        {
+          area: 'area',
+          rows: new Map(rows.map((row) => [row.id, row])),
+          breaks: [],
+          records: [],
+        },
+      ],
       parities,
     ),
   );
