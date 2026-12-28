@@ -1,6 +1,6 @@
 #!/bin/sh
-# Checks the legacy services running under the profile `legacy`: the fixed clock as the PHP CLI
-# and as an FPM pool answers it; the anonymous /docs answer through legacy-web (401 with a Basic
+# Checks the legacy services running under the profile `legacy`: the fixed clock as the PHP CLI,
+# as an FPM pool and as the database's current_date answers it; the anonymous /docs answer through legacy-web (401 with a Basic
 # challenge, the old API's sign-in); and the Swagger UI stylesheet that assets:install wrote.
 set -eu
 
@@ -17,6 +17,9 @@ fpm=$(compose exec -T legacy-php sh -c \
   'SCRIPT_NAME=/clock-probe.php SCRIPT_FILENAME=/opt/legacy/clock-probe.php REQUEST_METHOD=GET cgi-fcgi -bind -connect 127.0.0.1:9000')
 fpm_now=$(printf '%s\n' "$fpm" | tail -n 1 | tr -d '\r')
 test "$fpm_now" = 2026-01-15 || { echo "the FPM pool clock reads $fpm_now"; exit 1; }
+
+db_now=$(compose exec -T legacy-db psql -U api -d api -tAc 'select current_date')
+test "$db_now" = 2026-01-15 || { echo "the database clock reads $db_now"; exit 1; }
 
 # /docs sits behind the old API's HTTP basic sign-in. An anonymous request must get 401 with a
 # Basic challenge; the check sends no credentials. The headers are printed on a failure.
