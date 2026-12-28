@@ -17,6 +17,11 @@ RUN rm -f /etc/apt/sources.list.d/* \
 
 # The monotonic clock stays real, so PostgreSQL's waits and timeouts run.
 ENV LD_PRELOAD=/usr/local/lib/libfaketime.so.1 \
-    FAKETIME_TIMESTAMP_FILE=/swarmloop/clock/now \
+    FAKETIME_TIMESTAMP_FILE=/parity/clock/now \
     FAKETIME_NO_CACHE=1 \
     FAKETIME_DONT_FAKE_MONOTONIC=1
+
+# libfaketime keeps a named semaphore shared by every process that preloads it. The image's
+# entrypoint starts as root and then runs as postgres, so the root process creates the semaphore
+# and postgres cannot open it. Starting as postgres from the first process avoids that.
+USER postgres
