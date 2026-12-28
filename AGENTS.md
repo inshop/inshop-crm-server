@@ -65,11 +65,12 @@ module's shape: its `index.ts`, `entry.ts`, `service.ts` and `storage.ts`.
 ## Checks to run before a change is handed over
 
 The commands are in `package.json` and listed in `.swarmloop.json`. `node scripts/checks/all.mjs`
-runs them all that need no services, as CI does. The checks named `legacy-*` need the old API's
-services up (`docker compose --profile legacy up --wait`): run them with
-`node scripts/checks/legacy-smoke.mjs`, as the CI `legacy` job does. This is a temporary exception:
-the check runs the script directly, because `package.json` stays as main has it until a later
-change adds an npm script for it. The dependency audit
+runs the checks whose entry says `"services": []`, as CI does: those reach no old system. The other
+checks need the old API's services up (`docker compose --profile legacy up --wait`): `legacy-smoke`,
+which has no `services` key and so counts as needing them, and the `parity-<area>` checks, whose
+`services` name the four services they use. Run them with
+`npm run legacy-smoke` and `npm run parity -- --dir test/parity/<area>`, as the CI `legacy` and
+`parity` jobs do. The dependency audit
 (`npm run audit`) runs in CI only, as a blocking step of the `checks` job, since the checks step
 of a run has no network.
 
