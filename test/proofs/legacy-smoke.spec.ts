@@ -2,6 +2,7 @@ import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { runCommand } from '../support/command.js';
 import { type Exchange, startFake } from '../support/legacy.js';
+import { jwt } from '../support/token.js';
 
 // The smoke check runs as a child process against fakes of the services call and of legacy-web.
 // A fake answers the services as the old API's services would, and a service named absent answers
@@ -20,8 +21,7 @@ interface World {
 
 // A token whose iat claim is the fixed clock's time. The smoke reads the claim and checks no signature.
 function tokenIssuedAtFixedClock(): string {
-  const encode = (value: unknown) => Buffer.from(JSON.stringify(value)).toString('base64url');
-  return [encode({ alg: 'RS256', typ: 'JWT' }), encode({ iat: ISSUED_AT }), 'signature'].join('.');
+  return jwt({ iat: ISSUED_AT }, 'signature');
 }
 
 // An address that answers nothing: a fake that was started and closed.
