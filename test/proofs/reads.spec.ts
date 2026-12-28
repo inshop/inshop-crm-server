@@ -10,6 +10,8 @@ const MAILPIT = 'http://127.0.0.1:8025/api/v1';
 interface Message {
   ID: string;
   To: { Address: string }[];
+  Cc?: { Address: string }[] | null;
+  Bcc?: { Address: string }[] | null;
   Subject: string;
   Text: string;
   HTML: string;
@@ -125,6 +127,8 @@ describe('mailsAfter', () => {
     expect(mails).toStrictEqual([
       {
         recipients: ['after@example.test'],
+        cc: [],
+        bcc: [],
         subject: 'Subject new-1',
         text: 'plain text',
         html: '<p>html</p>',
@@ -135,6 +139,39 @@ describe('mailsAfter', () => {
       .map((exchange) => argsOf(exchange).at(-1))
       .filter((url) => url?.includes('/message/'));
     expect(reads).toStrictEqual([`${MAILPIT}/message/new-1`]);
+  });
+
+  it('returns the To, Cc and Bcc addresses of a message, each in its own list', async () => {
+    const mailbox: Message[] = [];
+    const services = await serve(mailpitAnswer(mailbox));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    const mails = await mailsAfter(() => {
+      mailbox.push({
+        ...message('new-1', 'to-1@example.test'),
+        To: [{ Address: 'to-1@example.test' }, { Address: 'to-2@example.test' }],
+        Cc: [{ Address: 'cc@example.test' }],
+        Bcc: [{ Address: 'bcc-1@example.test' }, { Address: 'bcc-2@example.test' }],
+      });
+    });
+
+    expect(mails[0]).toMatchObject({
+      recipients: ['to-1@example.test', 'to-2@example.test'],
+      cc: ['cc@example.test'],
+      bcc: ['bcc-1@example.test', 'bcc-2@example.test'],
+    });
+  });
+
+  it('reads a missing or null Cc and Bcc as empty lists', async () => {
+    const mailbox: Message[] = [];
+    const services = await serve(mailpitAnswer(mailbox));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    const mails = await mailsAfter(() => {
+      mailbox.push({ ...message('new-1', 'to@example.test'), Cc: null, Bcc: null });
+    });
+
+    expect(mails[0]).toMatchObject({ recipients: ['to@example.test'], cc: [], bcc: [] });
   });
 
   it('refuses the new target before the action runs', async () => {
