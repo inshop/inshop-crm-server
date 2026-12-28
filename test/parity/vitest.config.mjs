@@ -1,10 +1,11 @@
 import { resolve } from 'node:path';
-import { defineConfig } from 'vitest/config';
+import { configDefaults, defineConfig } from 'vitest/config';
 import { ParityReporter } from './harness/report/reporter.mjs';
 
 // The parity suite runs against the legacy services, one file at a time, each from the
 // restored snapshot. The root config leaves this folder out, so `npm test` needs no services.
-// After each run the parity report is written, beside the default console output.
+// After each run the parity report is written. The default reporters of vitest stay in the list
+// (the console output and, in GitHub Actions, its annotations), as replacing them would drop both.
 export default defineConfig({
   root: resolve(import.meta.dirname, '../..'),
   test: {
@@ -13,6 +14,6 @@ export default defineConfig({
     setupFiles: ['test/parity/setup.mjs'],
     fileParallelism: false,
     passWithNoTests: true,
-    reporters: ['default', new ParityReporter()],
+    reporters: [...configDefaults.reporters, new ParityReporter()],
   },
 });

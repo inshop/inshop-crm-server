@@ -10,6 +10,7 @@ import {
 import { join, relative, resolve } from 'node:path';
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { reportFolder } from '../parity/settings.mjs';
+import { inheritedEnvironment } from '../support/child-env.js';
 import { runCommand } from '../support/command.js';
 import { type Exchange, type Fake, startFake } from '../support/legacy.js';
 
@@ -21,8 +22,6 @@ const BIN = join(ROOT, 'node_modules/.bin');
 const FIXTURES = resolve(import.meta.dirname, 'fixtures');
 const PARITY_CONFIG = 'test/parity/vitest.config.mjs';
 const TEST_TIMEOUT_MS = 120_000;
-// The variables a child run must not inherit from this run: its own variables are set per run.
-const PARITY_VARIABLE = /^(VITEST|PARITY_)|^(GITHUB_SHA|SWARMLOOP_SERVICES_URL)$/;
 const GROUPS = [
   'api',
   'pages',
@@ -140,9 +139,6 @@ async function runParity(
   area: string,
   env: Record<string, string> = {},
 ): Promise<Run> {
-  const inherited = Object.fromEntries(
-    Object.entries(process.env).filter(([key]) => !PARITY_VARIABLE.test(key)),
-  );
   const reportDir = mkdtempSync(join(FIXTURES, 'report-out-'));
   roots.push(reportDir);
   const run = await runCommand(
@@ -150,7 +146,7 @@ async function runParity(
     ['run', '--config', PARITY_CONFIG, '--dir', relative(ROOT, join(root, area))],
     ROOT,
     {
-      ...inherited,
+      ...inheritedEnvironment(),
       PARITY_URL: fake.url,
       SWARMLOOP_SERVICES_URL: fake.url,
       PARITY_COVERAGE: join(root, 'coverage'),
@@ -226,6 +222,17 @@ describe('the report of a run', () => {
       const statuses = statusesOf(run.html);
       expect(statuses).toHaveLength(GROUPS.length + 1);
       expect(problemsOf(run.html)).toStrictEqual([]);
+    },
+    TEST_TIMEOUT_MS,
+  );
+
+  it(
+    'writes GitHub Actions annotations for a failing row when the run is in GitHub Actions',
+    async () => {
+      state.changed = '/api';
+      const run = await runParity(copyOf(recorded), 'area', { GITHUB_ACTIONS: 'true' });
+      expect(run.code).not.toBe(0);
+      expect(run.output).toContain('::error');
     },
     TEST_TIMEOUT_MS,
   );
