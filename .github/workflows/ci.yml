@@ -93,6 +93,23 @@ jobs:
           ref: 052966f5f2fdb89024fcdb857c9e3ed46d5cab68
           path: inshop-crm-api
           persist-credentials: false
+      - name: Prove the database image at the fixed time (temporary, removed by the task db-clock)
+        run: |
+          docker buildx build --load -t legacy-db-proof -f test/parity/legacy/Dockerfile.postgres test/parity/legacy
+          docker run -d --name legacy-db-proof -e POSTGRES_USER=api -e POSTGRES_DB=api -e POSTGRES_HOST_AUTH_METHOD=trust -v "$PWD/test/parity/legacy/clock:/parity/clock:ro" legacy-db-proof
+          ready=''
+          for _ in $(seq 60); do
+            if docker exec legacy-db-proof pg_isready -h 127.0.0.1; then ready=1; break; fi
+            sleep 1
+          done
+          if [ -z "$ready" ]; then docker logs legacy-db-proof; exit 1; fi
+          got=$(docker exec legacy-db-proof psql -U api -d api -tAc 'select current_date') || got=''
+          if [ "$got" != "2026-01-15" ]; then
+            echo "current_date is \"$got\", expected 2026-01-15"
+            docker logs legacy-db-proof
+            exit 1
+          fi
+          docker rm -f -v legacy-db-proof
       - name: Start the legacy services from clean
         run: docker compose --profile legacy up --wait
       - name: Set up Node.js for the smoke check

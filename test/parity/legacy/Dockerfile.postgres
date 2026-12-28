@@ -17,6 +17,6 @@ RUN rm -f /etc/apt/sources.list.d/* \
 
 # The monotonic clock stays real, so PostgreSQL's waits and timeouts run.
 ENV LD_PRELOAD=/usr/local/lib/libfaketime.so.1 \
-    FAKETIME_TIMESTAMP_FILE=/swarmloop/clock/now \
+    FAKETIME_TIMESTAMP_FILE=/parity/clock/now \
     FAKETIME_NO_CACHE=1 \
     FAKETIME_DONT_FAKE_MONOTONIC=1
