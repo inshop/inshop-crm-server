@@ -1,11 +1,13 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { stepsOf } from '../support/workflow.js';
 
-// The old API is pinned in legacy-pins.json. The default build source of compose.yaml, the
-// checkout of the CI legacy job and the fetch of Dockerfile.php-fpm must name the same
-// repository and commit as the pin. The run's copy of the old API is the `code` of legacy-php
-// in .swarmloop.json: the directory the image copies the old API into, and legacy-php takes no clock.
+// The old API is pinned in legacy-pins.json. The default build source of compose.yaml, every
+// old-API checkout of the CI workflow (the legacy and parity jobs) and the fetch of
+// Dockerfile.php-fpm must name the same repository and commit as the pin. The run's copy of the
+// old API is the `code` of legacy-php in .swarmloop.json: the directory the image copies the old
+// API into, and legacy-php takes no clock.
 const ROOT = resolve(import.meta.dirname, '../..');
 const REPOSITORY = 'inshop-crm-api';
 
@@ -17,6 +19,20 @@ const pin = pins[REPOSITORY];
 
 const compose = readFileSync(resolve(ROOT, 'compose.yaml'), 'utf8');
 const ci = readFileSync(resolve(ROOT, '.github/workflows/ci.yml'), 'utf8');
+
+// The steps of the workflow that check out the old API: each one has a `repository:` line.
+function oldApiCheckouts(workflow: string): string[] {
+  return stepsOf(workflow).filter((step) => /^\s*repository:/m.test(step));
+}
+
+// The old-API checkouts that do not name the pinned repository and commit. A missing ref is wrong.
+function unpinnedCheckouts(workflow: string): string[] {
+  return oldApiCheckouts(workflow).filter((step) => {
+    const repository = /repository:\s+(\S+)/.exec(step)?.[1] ?? '';
+    const ref = /ref:\s+([0-9a-f]{40})/.exec(step)?.[1] ?? '';
+    return `https://github.com/${repository}.git` !== pin.address || ref !== pin.commit;
+  });
+}
 const dockerfile = readFileSync(resolve(ROOT, 'test/parity/legacy/Dockerfile.php-fpm'), 'utf8');
 const swarmloop = JSON.parse(readFileSync(resolve(ROOT, '.swarmloop.json'), 'utf8')) as {
   services: { use: { 'legacy-php'?: { code?: string; clock?: unknown } } };
@@ -42,12 +58,21 @@ describe('the pin of the old API', () => {
     }
   });
 
-  it('checks out the pinned repository and commit in the CI legacy job', () => {
-    // A missing field reads as '', which never equals the pin, so the test fails.
-    const repository = /repository:\s+(\S+)/.exec(ci)?.[1] ?? '';
-    const ref = /ref:\s+([0-9a-f]{40})/.exec(ci)?.[1] ?? '';
-    expect(`https://github.com/${repository}.git`).toBe(pin.address);
-    expect(ref).toBe(pin.commit);
+  it('checks out the pinned repository and commit in every old-API checkout of the CI workflow', () => {
+    // Every old-API checkout of the workflow: the legacy job's and the parity job's.
+    expect(oldApiCheckouts(ci)).toHaveLength(2);
+    expect(unpinnedCheckouts(ci)).toStrictEqual([]);
+  });
+
+  it('returns the parity checkout when its ref is changed or removed', () => {
+    // The two checkout steps have the same text, so the edit goes to the last one, in the parity job.
+    const last = oldApiCheckouts(ci)[1] ?? '';
+    const index = ci.lastIndexOf(last);
+    const withEdit = (edit: string) => ci.slice(0, index) + edit + ci.slice(index + last.length);
+    const changed = withEdit(last.replace(pin.commit, '0'.repeat(40)));
+    const removed = withEdit(last.replace(/\n\s*ref:.*/, ''));
+    expect(unpinnedCheckouts(changed)).toHaveLength(1);
+    expect(unpinnedCheckouts(removed)).toHaveLength(1);
   });
 
   it('fetches the pinned repository and commit in Dockerfile.php-fpm', () => {
