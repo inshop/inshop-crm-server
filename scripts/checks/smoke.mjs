@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { startPostgres } from '../../test/support/postgres.ts';
 import { finish, runIfMain } from './cli.mjs';
-import { databaseEnv, sleep, startServer, stopServer, waitFor, waitForAnswer } from './server.mjs';
+import { databaseEnv, sleep, startAnswering, startServer, stopServer, waitFor } from './server.mjs';
 
 const ROOT = resolve(import.meta.dirname, '../..');
 const LOG_LIMIT_MS = 5000;
@@ -32,12 +32,11 @@ export function checkDockerfile(text) {
 }
 
 async function checkRunning(entry, cluster) {
-  const server = await startServer(entry, databaseEnv(cluster));
-  const answer = await waitForAnswer(server);
-  if (answer === undefined) {
-    await stopServer(server);
-    return ['the server does not answer'];
+  const started = await startAnswering(entry, databaseEnv(cluster));
+  if (started.problem !== undefined) {
+    return [started.problem];
   }
+  const { server, answer } = started;
   const problems = await checkHealth(server, answer);
   problems.push(...(await checkDebugOff(server)));
   if (!(await stopServer(server))) {

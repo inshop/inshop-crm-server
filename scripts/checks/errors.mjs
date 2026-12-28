@@ -1,7 +1,7 @@
 import { resolve } from 'node:path';
 import { startPostgres } from '../../test/support/postgres.ts';
 import { finish, runIfMain } from './cli.mjs';
-import { databaseEnv, startServer, stopServer, waitForAnswer } from './server.mjs';
+import { databaseEnv, startAnswering, stopServer } from './server.mjs';
 
 const ROOT = resolve(import.meta.dirname, '../..');
 const SECRET = 'errors-check-secret-4d2e';
@@ -12,11 +12,16 @@ const UNKNOWN_PATH = '/errors-check-missing-path';
 // answer without the request id.
 export async function checkErrors(entry) {
   const cluster = await startPostgres();
-  const server = await startServer(entry, { ...databaseEnv(cluster), DATABASE_PASSWORD: SECRET });
   const problems = [];
+  let server;
   try {
-    if ((await waitForAnswer(server)) === undefined) {
-      return ['the server does not answer'];
+    const started = await startAnswering(entry, {
+      ...databaseEnv(cluster),
+      DATABASE_PASSWORD: SECRET,
+    });
+    server = started.server;
+    if (started.problem !== undefined) {
+      return [started.problem];
     }
     const unknown = await fetch(`${server.base}${UNKNOWN_PATH}`);
     problems.push(...(await refusalProblems('an unknown path', unknown, UNKNOWN_PATH)));
@@ -29,7 +34,9 @@ export async function checkErrors(entry) {
     problems.push(...(await refusalProblems('health with the database stopped', down)));
     problems.push(...logProblems(server.output.stdout));
   } finally {
-    await stopServer(server);
+    if (server !== undefined) {
+      await stopServer(server);
+    }
     await cluster.stop().catch(() => undefined);
   }
   return problems;
