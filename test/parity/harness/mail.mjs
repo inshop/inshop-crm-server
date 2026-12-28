@@ -9,7 +9,10 @@ const LIST_LIMIT = 1000;
 /**
  * @typedef {{ id: string, recipients: string[] }} Listed
  * @typedef {{ fileName: string, contentType: string, size: number }} Attachment
- * @typedef {{ recipients: string[], subject: string, text: string, html: string, attachments: Attachment[] }} Mail
+ * @typedef {{
+ *   recipients: string[], cc: string[], bcc: string[],
+ *   subject: string, text: string, html: string, attachments: Attachment[]
+ * }} Mail
  */
 
 /**
@@ -46,13 +49,15 @@ function refuseNewTarget() {
 async function readList() {
   const text = await wget(`${MAILPIT}/messages?limit=${String(LIST_LIMIT)}`);
   const { messages = [] } = JSON.parse(text);
-  return messages.map((message) => ({ id: message.ID, recipients: addressesOf(message) }));
+  return messages.map((message) => ({ id: message.ID, recipients: addressesOf(message.To) }));
 }
 
 async function readMessage(id) {
   const message = JSON.parse(await wget(`${MAILPIT}/message/${id}`));
   return {
-    recipients: addressesOf(message),
+    recipients: addressesOf(message.To),
+    cc: addressesOf(message.Cc),
+    bcc: addressesOf(message.Bcc),
     subject: message.Subject,
     text: message.Text,
     html: message.HTML,
@@ -64,9 +69,9 @@ async function readMessage(id) {
   };
 }
 
-// The addresses a message is sent to; a message with no To reads as none.
-function addressesOf(message) {
-  return (message.To ?? []).map((to) => to.Address);
+// The addresses of one Mailpit address list (To, Cc or Bcc); a missing or null list reads as none.
+function addressesOf(list) {
+  return (list ?? []).map((address) => address.Address);
 }
 
 async function wget(url) {
