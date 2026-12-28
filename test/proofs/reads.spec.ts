@@ -1,0 +1,154 @@
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { rows } from '../parity/harness/database.mjs';
+import { mailsAfter } from '../parity/harness/mail.mjs';
+import { type Answer, type Exchange, type Fake, startFake } from '../support/legacy.js';
+
+// The database and mail reads run through the services call, on a fake of it. Each test sets the
+// environment it needs, and the new target is refused before any command is sent.
+const MAILPIT = 'http://127.0.0.1:8025/api/v1';
+
+interface Message {
+  ID: string;
+  To: { Address: string }[];
+  Subject: string;
+  Text: string;
+  HTML: string;
+  Attachments: { FileName: string; ContentType: string; Size: number }[];
+}
+
+let fakes: Fake[] = [];
+
+function clearEnv(): void {
+  delete process.env.PARITY_TARGET;
+  delete process.env.PARITY_URL;
+  delete process.env.SWARMLOOP_SERVICES_URL;
+}
+
+async function serve(handler: (exchange: Exchange) => Answer): Promise<Fake> {
+  const fake = await startFake(handler);
+  fakes.push(fake);
+  return fake;
+}
+
+function argsOf(exchange: Exchange): string[] {
+  return (exchange.body as { args: string[] }).args;
+}
+
+function reply(stdout: string, exitCode = 0, stderr = ''): Answer {
+  return { body: { stdout, stderr, exitCode, timedOut: false } };
+}
+
+// A message as Mailpit holds it: the list gives its ID, addresses and subject, the message in full.
+function message(id: string, address: string): Message {
+  return {
+    ID: id,
+    To: [{ Address: address }],
+    Subject: `Subject ${id}`,
+    Text: 'plain text',
+    HTML: '<p>html</p>',
+    Attachments: [{ FileName: 'report.pdf', ContentType: 'application/pdf', Size: 12 }],
+  };
+}
+
+// The Mailpit answers of the fake: the list when asked for it, else the message the URL names.
+function mailpitAnswer(mailbox: Message[]) {
+  return ({ body }: Exchange): Answer => {
+    const { args } = body as { args: string[] };
+    const url = args.at(-1) ?? '';
+    const read = /\/api\/v1\/message\/([^/]+)$/.exec(url);
+    if (read !== null) {
+      return reply(JSON.stringify(mailbox.find((found) => found.ID === read[1])));
+    }
+    const listed = mailbox.map(({ ID, To, Subject }) => ({ ID, To, Subject }));
+    return reply(JSON.stringify({ messages: listed }));
+  };
+}
+
+beforeEach(() => {
+  clearEnv();
+});
+
+afterEach(async () => {
+  await Promise.all(fakes.map((fake) => fake.close()));
+  fakes = [];
+  clearEnv();
+});
+
+describe('rows', () => {
+  it('returns the rows of one query as objects', async () => {
+    const services = await serve(() => reply('[{"name":"2026-01-15","cnt":3}]\n'));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    const result = await rows('select name, cnt from days;');
+
+    expect(result).toStrictEqual([{ name: '2026-01-15', cnt: 3 }]);
+    expect(services.exchanges).toHaveLength(1);
+    const query = argsOf(services.exchanges[0]).at(-1) ?? '';
+    expect(query).toContain('json_agg');
+    expect(query).toContain('select name, cnt from days\n) q');
+  });
+
+  it('returns an empty list when the query has no rows', async () => {
+    const services = await serve(() => reply('[]\n'));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    expect(await rows('select 1 where false')).toStrictEqual([]);
+  });
+
+  it('throws with the error output of a failed query', async () => {
+    const services = await serve(() => reply('', 3, 'relation "days" does not exist'));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    await expect(rows('select * from days')).rejects.toThrow('relation "days" does not exist');
+  });
+
+  it('refuses the new target before any command, naming the missing database', async () => {
+    const services = await serve(() => reply('[]'));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+    process.env.PARITY_TARGET = 'new';
+
+    await expect(rows('select 1')).rejects.toThrow('no database yet');
+    expect(services.exchanges).toHaveLength(0);
+  });
+});
+
+describe('mailsAfter', () => {
+  it('returns only the messages that arrive during the action, each read in full', async () => {
+    const mailbox = [message('old-1', 'before@example.test')];
+    const services = await serve(mailpitAnswer(mailbox));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    const mails = await mailsAfter(() => {
+      mailbox.push(message('new-1', 'after@example.test'));
+    });
+
+    expect(mails).toStrictEqual([
+      {
+        recipients: ['after@example.test'],
+        subject: 'Subject new-1',
+        text: 'plain text',
+        html: '<p>html</p>',
+        attachments: [{ fileName: 'report.pdf', contentType: 'application/pdf', size: 12 }],
+      },
+    ]);
+    const reads = services.exchanges
+      .map((exchange) => argsOf(exchange).at(-1))
+      .filter((url) => url?.includes('/message/'));
+    expect(reads).toStrictEqual([`${MAILPIT}/message/new-1`]);
+  });
+
+  it('refuses the new target before the action runs', async () => {
+    const services = await serve(mailpitAnswer([]));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+    process.env.PARITY_TARGET = 'new';
+    let acted = false;
+
+    await expect(
+      mailsAfter(() => {
+        acted = true;
+      }),
+    ).rejects.toThrow('no mail service yet');
+    expect(acted).toBe(false);
+    expect(services.exchanges).toHaveLength(0);
+  });
+});
