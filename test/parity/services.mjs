@@ -1,13 +1,16 @@
-import { spawn } from 'node:child_process';
+import { execFile, spawn } from 'node:child_process';
 import { resolve } from 'node:path';
+import { promisify } from 'node:util';
 import { servicesUrl } from './settings.mjs';
 
 // Runs a command in a legacy service, with no shell, and returns its output and exit code.
 // In a run it goes through the services call; in CI, which has none, through docker compose
-// from the repository root.
+// from the repository root. In CI a command that runs out of its time restarts its service
+// before it answers with exit code 124.
 const ROOT = resolve(import.meta.dirname, '../..');
 const DEFAULT_TIMEOUT_MS = 60000;
 const TIMED_OUT = 124;
+const execFileAsync = promisify(execFile);
 
 /**
  * @param {string} service
@@ -63,11 +66,21 @@ function runWithCompose(service, args, input, timeoutMs) {
     });
     child.on('close', (code) => {
       clearTimeout(timer);
-      const exitCode = timedOut ? TIMED_OUT : (code ?? 1);
-      done({ stdout, stderr, exitCode, timedOut });
+      if (!timedOut) {
+        done({ stdout, stderr, exitCode: code ?? 1, timedOut });
+        return;
+      }
+      restart(service).then(() => done({ stdout, stderr, exitCode: TIMED_OUT, timedOut }), fail);
     });
     // The write fails when the command exits before it reads its input; close reports that exit.
     child.stdin.on('error', () => undefined);
     child.stdin.end(input ?? '');
+  });
+}
+
+// A failed restart rejects with its error, whose message carries the restart's error output.
+function restart(service) {
+  return execFileAsync('docker', ['compose', '--profile', 'legacy', 'restart', service], {
+    cwd: ROOT,
   });
 }
