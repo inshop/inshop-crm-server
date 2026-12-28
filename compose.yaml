@@ -89,12 +89,16 @@ services:
   # The old API at the commit pinned in legacy-pins.json. Started only
   # with `docker compose --profile legacy up --wait`; a plain up leaves them out.
   legacy-db:
-    image: postgres:13
+    build:
+      context: test/parity/legacy
+      dockerfile: Dockerfile.postgres
     profiles: ['legacy']
     environment:
       POSTGRES_USER: api
       POSTGRES_DB: api
       POSTGRES_HOST_AUTH_METHOD: trust
+    volumes:
+      - ./test/parity/legacy/clock:/parity/clock:ro
     healthcheck:
       test: ['CMD-SHELL', 'pg_isready -U api -d api']
       interval: 5s
