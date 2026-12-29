@@ -29,6 +29,8 @@ interface Ids {
   inGroupRole: string;
   moduleRole: string;
   linkedRole: string;
+  taskOwner: string;
+  taskItem: string;
 }
 
 let ids: Ids;
@@ -88,10 +90,25 @@ WITH
     UNION ALL
     SELECT roles_group.id, linked_role.id FROM roles_group, linked_role
     RETURNING 1
+  ),
+  task_owner AS (SELECT nextval('user_id_seq') AS id),
+  task_item AS (SELECT nextval('task_id_seq') AS id),
+  new_task_owner AS (
+    INSERT INTO "user" (id, language_id, username, password, name, email, created_at, updated_at, is_active)
+    SELECT task_owner.id, demo.language_id, 'task-owner-' || task_owner.id, demo.password,
+      'task owner ' || task_owner.id, 'task-owner-' || task_owner.id || '@example.test', ${OLD}, ${OLD}, true
+    FROM task_owner, demo RETURNING 1
+  ),
+  new_task AS (
+    INSERT INTO task (id, project_id, assignee_id, status_id, name, deadline, time_estimated, time_spent,
+      created_at, updated_at, is_active)
+    SELECT task_item.id, 1, task_owner.id, 1, 'task ' || task_item.id, ${OLD}, 60, 0, ${OLD}, ${OLD}, true
+    FROM task_item, task_owner RETURNING 1
   )
 SELECT concat_ws('|', (SELECT id FROM bare_user), (SELECT id FROM bare_group), (SELECT id FROM roles_group),
   (SELECT id FROM bare_module), (SELECT id FROM roles_module), (SELECT id FROM bare_role),
-  (SELECT id FROM in_group_role), (SELECT id FROM module_role), (SELECT id FROM linked_role));`;
+  (SELECT id FROM in_group_role), (SELECT id FROM module_role), (SELECT id FROM linked_role),
+  (SELECT id FROM task_owner), (SELECT id FROM task_item));`;
 
 // The deletes, each named for the association it tests: "with" holds items of that association,
 // "without" holds none. Each one works on records that no other delete of this test touches.
@@ -106,6 +123,7 @@ function deleteRequests(from: Ids): [string, string][] {
     ['modules-without-roles', `/modules/${from.bareModule}`],
     ['roles-with-groups', `/roles/${from.linkedRole}`],
     ['roles-without-groups', `/roles/${from.bareRole}`],
+    ['users-with-tasks', `/users/${from.taskOwner}`],
   ];
 }
 
@@ -120,10 +138,12 @@ function withoutTrace(seen: ReturnType<typeof answer>): ReturnType<typeof answer
   return { ...seen, body };
 }
 
-// The rows of the four resources and their join tables, read after the deletes and limited to the
-// ids the test made. The history rows are those the deletes added, after the last id before them.
+// The rows of the four resources, their join tables and the task of the user with tasks, read after
+// the deletes and limited to the ids the test made. The history rows are those the deletes added,
+// after the last id before them.
 async function rowsAfter(from: Ids, cutoff: number): Promise<Record<string, unknown>> {
-  const users = [from.userWithGroups, from.userOfGroup, from.bareUser].join(', ');
+  const users = [from.userWithGroups, from.userOfGroup, from.bareUser, from.taskOwner].join(', ');
+  const tasks = from.taskItem;
   const groups = [from.groupOfUser, from.groupOfOtherUser, from.rolesGroup, from.bareGroup].join(
     ', ',
   );
@@ -141,6 +161,9 @@ async function rowsAfter(from: Ids, cutoff: number): Promise<Record<string, unkn
     ),
     'rows-role': await rows(
       `SELECT id, module_id, role, name, is_active, created_at, updated_at FROM role WHERE id IN (${roles}) ORDER BY id`,
+    ),
+    'rows-task': await rows(
+      `SELECT id, project_id, assignee_id, status_id, name, is_active, created_at, updated_at FROM task WHERE id IN (${tasks}) ORDER BY id`,
     ),
     'rows-user-group': await rows(
       `SELECT user_id, group_id FROM user_group WHERE user_id IN (${users}) AND group_id IN (${groups}) ORDER BY user_id, group_id`,
@@ -196,6 +219,8 @@ describe('the accounts deletes', () => {
       inGroupRole,
       moduleRole,
       linkedRole,
+      taskOwner,
+      taskItem,
     ] = (await runSql(SEED_SQL)).trim().split('|');
     ids = {
       userWithGroups: withGroup.userId,
@@ -211,6 +236,8 @@ describe('the accounts deletes', () => {
       inGroupRole,
       moduleRole,
       linkedRole,
+      taskOwner,
+      taskItem,
     };
   });
 

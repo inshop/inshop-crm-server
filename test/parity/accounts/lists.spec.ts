@@ -4,7 +4,7 @@ import type { Rule } from '../harness/normalise.mjs';
 import { row } from '../harness/row.mjs';
 import { send } from '../http.mjs';
 import { restoreSnapshot } from '../snapshot.mjs';
-import { answer, signIn, timeRule } from './session.js';
+import { answer, signIn } from './session.js';
 
 // The four lists of the old API, with the search, date and order properties its entities declare
 // (the hydra:search templates of each list). Each list is read with its default page, a page size,
@@ -25,7 +25,8 @@ interface Resource {
 }
 
 const TERM = 'listed';
-// The five users that are linked to a group have groups named 'linked', and no other group has it.
+// Every seeded user is linked to the group with its number. The first five groups are named 'linked',
+// so the groups.name filter matches five users.
 const LINKED = 'linked';
 // The date filters split the seeded rows at this bound.
 const BOUND = '2010-05-01';
@@ -127,10 +128,10 @@ function dates(table: string): string {
       timestamp '2010-01-01' + (${String(SEEDED + 1)} - ${table}.g) * interval '5 days'`;
 }
 
-// Seeds SEEDED users, groups, modules and roles. The first five users are in the first five
-// groups, the first five groups hold the first five roles, and the first five roles belong to the
-// first five modules. The groups of those five are named 'linked', the others 'listed'. Each user
-// copies the demo user's language and password hash.
+// Seeds SEEDED users, groups, modules and roles. User g is in group g, the first five groups hold
+// the first five roles, and the first five roles belong to the first five modules. The first five
+// groups are named 'linked', the others 'listed'. Each user copies the demo user's language and
+// password hash.
 function seedSql(): string {
   const series = (sequence: string) =>
     `SELECT g, nextval('${sequence}') AS id FROM generate_series(1, ${String(SEEDED)}) g`;
@@ -164,7 +165,7 @@ WITH
   ),
   new_user_groups AS (
     INSERT INTO user_group (user_id, group_id)
-    SELECT uid.id, gid.id FROM uid JOIN gid USING (g) WHERE g <= 5 RETURNING 1
+    SELECT uid.id, gid.id FROM uid JOIN gid USING (g) RETURNING 1
   ),
   new_group_roles AS (
     INSERT INTO group_role (group_id, role_id)
@@ -173,16 +174,37 @@ WITH
 SELECT 1;`;
 }
 
-// A date-time on the clock day is replaced by a time placeholder, in each member of each list and in
-// the groups of each user, so one rule covers every request. A password field, if an answer holds one,
-// is replaced by a hash placeholder.
-const rules: Rule[] = [
-  timeRule('*.body.hydra:member.*.createdAt'),
-  timeRule('*.body.hydra:member.*.updatedAt'),
-  timeRule('*.body.hydra:member.*.groups.*.createdAt'),
-  timeRule('*.body.hydra:member.*.groups.*.updatedAt'),
-  { field: '*.body.hydra:member.*.password', form: 'hash' },
-];
+// The snapshot's users, groups, modules and roles share one time on the clock day, and its role names
+// repeat per module. This gives each snapshot row a distinct old date after the filter bound, with the
+// creation order and the update order differing, and a distinct role name. The seeded rows are all in
+// 2010, so the snapshot rows are the ones created after 2011. The snapshot file itself stays unchanged.
+const SNAPSHOT_SQL = `
+WITH
+  u AS (
+    UPDATE "user" SET created_at = timestamp '2011-01-01' + id * interval '1 day',
+      updated_at = timestamp '2012-01-01' - id * interval '1 day'
+    WHERE created_at > timestamp '2011-01-01' RETURNING 1
+  ),
+  g AS (
+    UPDATE "group" SET created_at = timestamp '2011-01-01' + id * interval '1 day',
+      updated_at = timestamp '2012-01-01' - id * interval '1 day'
+    WHERE created_at > timestamp '2011-01-01' RETURNING 1
+  ),
+  m AS (
+    UPDATE module SET created_at = timestamp '2011-01-01' + id * interval '1 day',
+      updated_at = timestamp '2012-01-01' - id * interval '1 day'
+    WHERE created_at > timestamp '2011-01-01' RETURNING 1
+  ),
+  r AS (
+    UPDATE role SET name = name || ' ' || id,
+      created_at = timestamp '2011-01-01' + id * interval '1 day',
+      updated_at = timestamp '2012-01-01' - id * interval '1 day'
+    WHERE created_at > timestamp '2011-01-01' RETURNING 1
+  )
+SELECT 1;`;
+
+// A password field, if an answer holds one, is replaced by a hash placeholder.
+const rules: Rule[] = [{ field: '*.body.hydra:member.*.password', form: 'hash' }];
 
 async function capture(): Promise<Record<string, unknown>> {
   const signed = await signIn('demo', 'demo');
@@ -200,6 +222,7 @@ describe('the accounts lists', () => {
   beforeEach(async () => {
     await restoreSnapshot();
     await runSql(seedSql());
+    await runSql(SNAPSHOT_SQL);
   });
 
   it('pages, filters and orders the users, groups, modules and roles lists', async () => {
