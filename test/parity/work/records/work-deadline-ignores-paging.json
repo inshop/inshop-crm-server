@@ -1,0 +1,1211 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/Task",
+      "@id": "/tasks",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/tasks/901",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2025-12-26T00:00:00+00:00",
+          "description": null,
+          "id": 901,
+          "isActive": true,
+          "name": "Spec task 901",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/902",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2025-12-27T00:00:00+00:00",
+          "description": null,
+          "id": 902,
+          "isActive": true,
+          "name": "Spec task 902",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/903",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2025-12-28T00:00:00+00:00",
+          "description": null,
+          "id": 903,
+          "isActive": true,
+          "name": "Spec task 903",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/904",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2025-12-29T00:00:00+00:00",
+          "description": null,
+          "id": 904,
+          "isActive": true,
+          "name": "Spec task 904",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/905",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2025-12-30T00:00:00+00:00",
+          "description": null,
+          "id": 905,
+          "isActive": true,
+          "name": "Spec task 905",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/906",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2025-12-31T00:00:00+00:00",
+          "description": null,
+          "id": 906,
+          "isActive": true,
+          "name": "Spec task 906",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/907",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-01T00:00:00+00:00",
+          "description": null,
+          "id": 907,
+          "isActive": true,
+          "name": "Spec task 907",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/908",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-02T00:00:00+00:00",
+          "description": null,
+          "id": 908,
+          "isActive": true,
+          "name": "Spec task 908",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/909",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-03T00:00:00+00:00",
+          "description": null,
+          "id": 909,
+          "isActive": true,
+          "name": "Spec task 909",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/910",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-04T00:00:00+00:00",
+          "description": null,
+          "id": 910,
+          "isActive": true,
+          "name": "Spec task 910",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/911",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-05T00:00:00+00:00",
+          "description": null,
+          "id": 911,
+          "isActive": true,
+          "name": "Spec task 911",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/912",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-06T00:00:00+00:00",
+          "description": null,
+          "id": 912,
+          "isActive": true,
+          "name": "Spec task 912",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/913",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-07T00:00:00+00:00",
+          "description": null,
+          "id": 913,
+          "isActive": true,
+          "name": "Spec task 913",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/914",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-08T00:00:00+00:00",
+          "description": null,
+          "id": 914,
+          "isActive": true,
+          "name": "Spec task 914",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/915",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-09T00:00:00+00:00",
+          "description": null,
+          "id": 915,
+          "isActive": true,
+          "name": "Spec task 915",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/916",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-10T00:00:00+00:00",
+          "description": null,
+          "id": 916,
+          "isActive": true,
+          "name": "Spec task 916",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/917",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-11T00:00:00+00:00",
+          "description": null,
+          "id": 917,
+          "isActive": true,
+          "name": "Spec task 917",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/918",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-12T00:00:00+00:00",
+          "description": null,
+          "id": 918,
+          "isActive": true,
+          "name": "Spec task 918",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/919",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-13T00:00:00+00:00",
+          "description": null,
+          "id": 919,
+          "isActive": true,
+          "name": "Spec task 919",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/tasks/920",
+          "@type": "Task",
+          "assignee": null,
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "deadline": "2026-01-14T00:00:00+00:00",
+          "description": null,
+          "id": 920,
+          "isActive": true,
+          "name": "Spec task 920",
+          "project": {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "client": {
+              "@id": "/clients/1",
+              "@type": "Client",
+              "createdAt": "2026-01-06T01:59:46+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Vivienne Jerde",
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "status": {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          },
+          "timeEstimated": 0,
+          "timeSpent": 0,
+          "updatedAt": "<random:1>",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "deadline[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "deadline[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "deadline[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "deadline[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "project.name",
+            "required": false,
+            "variable": "project.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "project.client.name",
+            "required": false,
+            "variable": "project.client.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "assignee.name",
+            "required": false,
+            "variable": "assignee.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "order[status.id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "project.name",
+            "required": false,
+            "variable": "order[project.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "project.client.name",
+            "required": false,
+            "variable": "order[project.client.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "assignee.name",
+            "required": false,
+            "variable": "order[assignee.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "timeEstimated",
+            "required": false,
+            "variable": "order[timeEstimated]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "timeSpent",
+            "required": false,
+            "variable": "order[timeSpent]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "order[deadline]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/tasks/deadline{?deadline[before],deadline[strictly_before],deadline[after],deadline[strictly_after],createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],status.id,status.id[],project.name,project.client.name,assignee.name,name,order[id],order[status.id],order[project.name],order[project.client.name],order[assignee.name],order[name],order[timeEstimated],order[timeSpent],order[deadline],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 20,
+      "hydra:view": {
+        "@id": "/tasks/deadline?itemsPerPage=5",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "link": "<<random:2>/docs.jsonld>; rel=\"<random:3>/ns/hydra/core#apiDocumentation\"",
+      "vary": "Accept"
+    },
+    "status": 200
+  },
+  "replaced": {
+    "random:body.createdAt": 0,
+    "random:body.updatedAt": 0,
+    "random:body.hydra:member.*.createdAt": 20,
+    "random:body.hydra:member.*.updatedAt": 20,
+    "random:rows.project.*.created_at": 0,
+    "random:rows.project.*.updated_at": 0,
+    "random:rows.task.*.created_at": 0,
+    "random:rows.task.*.updated_at": 0,
+    "address:headers.location": 0,
+    "random:headers.link": 2
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T05:58:17.044Z",
+  "milliseconds": 94
+}

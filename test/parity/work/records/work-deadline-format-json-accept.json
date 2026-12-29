@@ -1,0 +1,192 @@
+{
+  "value": {
+    "body": [
+      {
+        "assignee": null,
+        "createdAt": "2026-01-15T12:00:00+00:00",
+        "createdBy": null,
+        "deadline": "2026-01-05T00:00:00+00:00",
+        "description": null,
+        "id": 905,
+        "isActive": true,
+        "name": "Spec task 905",
+        "project": {
+          "client": {
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Hope Pagac",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "status": {
+          "createdAt": "2018-06-17T09:06:06+00:00",
+          "createdBy": "admin",
+          "id": 1,
+          "isActive": true,
+          "name": "To do",
+          "updatedAt": "2018-06-17T09:06:06+00:00",
+          "updatedBy": "admin"
+        },
+        "timeEstimated": 0,
+        "timeSpent": 0,
+        "updatedAt": "2026-01-15T12:00:00+00:00",
+        "updatedBy": null
+      },
+      {
+        "assignee": null,
+        "createdAt": "2026-01-15T12:00:00+00:00",
+        "createdBy": null,
+        "deadline": "2026-01-10T00:00:00+00:00",
+        "description": null,
+        "id": 904,
+        "isActive": true,
+        "name": "Spec task 904",
+        "project": {
+          "client": {
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Hope Pagac",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "status": {
+          "createdAt": "2018-06-17T09:03:09+00:00",
+          "createdBy": "admin",
+          "id": 2,
+          "isActive": true,
+          "name": "In progress",
+          "updatedAt": "2018-06-17T09:03:09+00:00",
+          "updatedBy": "admin"
+        },
+        "timeEstimated": 0,
+        "timeSpent": 0,
+        "updatedAt": "2026-01-15T12:00:00+00:00",
+        "updatedBy": null
+      },
+      {
+        "assignee": null,
+        "createdAt": "2026-01-15T12:00:00+00:00",
+        "createdBy": null,
+        "deadline": "2026-01-14T00:00:00+00:00",
+        "description": null,
+        "id": 903,
+        "isActive": true,
+        "name": "Spec task 903",
+        "project": {
+          "client": {
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Hope Pagac",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "status": {
+          "createdAt": "2018-06-17T09:06:06+00:00",
+          "createdBy": "admin",
+          "id": 1,
+          "isActive": true,
+          "name": "To do",
+          "updatedAt": "2018-06-17T09:06:06+00:00",
+          "updatedBy": "admin"
+        },
+        "timeEstimated": 0,
+        "timeSpent": 0,
+        "updatedAt": "2026-01-15T12:00:00+00:00",
+        "updatedBy": null
+      },
+      {
+        "assignee": null,
+        "createdAt": "2026-01-15T12:00:00+00:00",
+        "createdBy": null,
+        "deadline": "2026-01-15T00:00:00+00:00",
+        "description": null,
+        "id": 901,
+        "isActive": true,
+        "name": "Spec task 901",
+        "project": {
+          "client": {
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Hope Pagac",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "status": {
+          "createdAt": "2018-06-17T09:06:06+00:00",
+          "createdBy": "admin",
+          "id": 1,
+          "isActive": true,
+          "name": "To do",
+          "updatedAt": "2018-06-17T09:06:06+00:00",
+          "updatedBy": "admin"
+        },
+        "timeEstimated": 0,
+        "timeSpent": 0,
+        "updatedAt": "2026-01-15T12:00:00+00:00",
+        "updatedBy": null
+      }
+    ],
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json; charset=utf-8",
+      "link": "<<random:1>/docs.jsonld>; rel=\"<random:2>/ns/hydra/core#apiDocumentation\"",
+      "vary": "Accept"
+    },
+    "status": 200
+  },
+  "replaced": {
+    "random:body.createdAt": 0,
+    "random:body.updatedAt": 0,
+    "random:body.hydra:member.*.createdAt": 0,
+    "random:body.hydra:member.*.updatedAt": 0,
+    "random:rows.project.*.created_at": 0,
+    "random:rows.project.*.updated_at": 0,
+    "random:rows.task.*.created_at": 0,
+    "random:rows.task.*.updated_at": 0,
+    "address:headers.location": 0,
+    "random:headers.link": 2
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T05:58:24.186Z",
+  "milliseconds": 78
+}

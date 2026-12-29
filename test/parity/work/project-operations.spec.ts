@@ -5,6 +5,7 @@ import { row } from '../harness/row.mjs';
 import { principalWith } from '../harness/session.mjs';
 import { restoreSnapshot } from '../snapshot.mjs';
 import { capture } from './capture.mjs';
+import { titleOf } from './page-title.mjs';
 import {
   documentLinkSql,
   PROJECT_BODY,
@@ -27,11 +28,6 @@ const ACCEPTS = [
   { id: 'work-project-accept-json', accept: 'application/json' },
   { id: 'work-project-accept-unsupported', accept: 'text/csv' },
 ];
-
-// The title of an HTML page, or undefined when the answer is not a page.
-function titleOf(body: unknown): string | undefined {
-  return typeof body === 'string' ? body.match(/<title>([^<]*)<\/title>/)?.[1] : undefined;
-}
 
 describe('project operations', () => {
   let token = '';
