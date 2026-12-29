@@ -168,6 +168,18 @@
         "updated_at": "2010-01-01T00:00:00"
       }
     ],
+    "rows-task": [
+      {
+        "assignee_id": 5,
+        "created_at": "2010-01-01T00:00:00",
+        "id": 91,
+        "is_active": true,
+        "name": "task 91",
+        "project_id": 1,
+        "status_id": 1,
+        "updated_at": "2010-01-01T00:00:00"
+      }
+    ],
     "rows-user": [
       {
         "created_at": "<time>",
@@ -186,6 +198,15 @@
         "name": "User 3",
         "updated_at": "<time>",
         "username": "user3"
+      },
+      {
+        "created_at": "2010-01-01T00:00:00",
+        "email": "task-owner-5@example.test",
+        "id": 5,
+        "is_active": true,
+        "name": "task owner 5",
+        "updated_at": "2010-01-01T00:00:00",
+        "username": "task-owner-5"
       }
     ],
     "rows-user-group": [
@@ -195,6 +216,19 @@
       }
     ],
     "users-with-groups": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Can not remove entity",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 500
+    },
+    "users-with-tasks": {
       "body": {
         "@context": "/contexts/Error",
         "@type": "hydra:Error",
@@ -228,6 +262,6 @@
     "random:rows-history.*.data": 0
   },
   "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
-  "recordedAt": "2026-12-29T04:01:20.619Z",
-  "milliseconds": 2160
+  "recordedAt": "2026-12-29T05:37:24.311Z",
+  "milliseconds": 5879
 }
