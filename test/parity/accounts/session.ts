@@ -76,13 +76,43 @@ export function userListRules(at: string): Rule[] {
 
 // The number of the newest history row, so the rows a request adds are those after it.
 export async function historyMark(): Promise<number> {
-  const [{ max }] = await rows('select coalesce(max(id), 0) as max from history');
-  return Number(max);
+  return Number(await highest('history'));
 }
 
 // The history rows after `mark`, with the version shown as a time.
 export function historySince(mark: number): string {
   return `select action, logged_at, object_id, object_class, to_char(to_timestamp(version) at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS') as version, data, username from history where id > ${String(mark)} order by id`;
+}
+
+// The highest id of a table, as text, so the rows a write adds are those above it.
+export async function highest(table: string): Promise<string> {
+  const [{ id }] = await rows(`select coalesce(max(id), 0) as id from ${table}`);
+  return String(id);
+}
+
+// An error answer whose trace keys each object of its arguments by its PHP object id, which changes
+// between runs. The keys are renamed by position, so the entries stay and no id is recorded.
+export function traceAnswer(response: Sent) {
+  const plain = answer(response);
+  const body = plain.body as Record<string, unknown>;
+  return { ...plain, body: { ...body, trace: renameObjectIds(body.trace) } };
+}
+
+function renameObjectIds(value: unknown): unknown {
+  if (Array.isArray(value)) {
+    return value.map(renameObjectIds);
+  }
+  if (value === null || typeof value !== 'object') {
+    return value;
+  }
+  const entries = Object.entries(value);
+  const byId = entries.length > 0 && entries.every(([key]) => /^\d+$/.test(key));
+  return Object.fromEntries(
+    entries.map(([key, item], index) => [
+      byId ? `object-${String(index + 1)}` : key,
+      renameObjectIds(item),
+    ]),
+  );
 }
 
 // Makes one user, one group, their link and one group_role row for each role named, in one
