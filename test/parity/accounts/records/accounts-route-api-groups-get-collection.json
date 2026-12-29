@@ -1,0 +1,164 @@
+{
+  "value": {
+    "list": {
+      "body": {
+        "@context": "/contexts/Group",
+        "@id": "/groups",
+        "@type": "hydra:Collection",
+        "hydra:member": [
+          {
+            "@id": "/groups/3",
+            "@type": "Group",
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "group3",
+            "updatedAt": "2000-01-01T00:00:00+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/groups/2",
+            "@type": "Group",
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "group2",
+            "updatedAt": "2000-01-01T00:00:00+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/groups/1",
+            "@type": "Group",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Demo",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          }
+        ],
+        "hydra:search": {
+          "@type": "hydra:IriTemplate",
+          "hydra:mapping": [
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id[]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "name"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "order[id]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "order[name]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "order[createdAt]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "order[updatedAt]"
+            }
+          ],
+          "hydra:template": "/groups{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,order[id],order[name],order[createdAt],order[updatedAt]}",
+          "hydra:variableRepresentation": "BasicRepresentation"
+        },
+        "hydra:totalItems": 3
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    }
+  },
+  "replaced": {
+    "time:list.body.hydra:member.*.createdAt": 1,
+    "time:list.body.hydra:member.*.updatedAt": 1,
+    "time:list.body.hydra:member.*.module.createdAt": 0,
+    "time:list.body.hydra:member.*.module.updatedAt": 0,
+    "time:list.body.hydra:member.*.groups.*.createdAt": 0,
+    "time:list.body.hydra:member.*.groups.*.updatedAt": 0,
+    "time:list.body.hydra:member.*.roles.*.createdAt": 0,
+    "time:list.body.hydra:member.*.roles.*.updatedAt": 0,
+    "time:list.body.hydra:member.*.roles.*.module.createdAt": 0,
+    "time:list.body.hydra:member.*.roles.*.module.updatedAt": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T06:19:00.869Z",
+  "milliseconds": 80
+}

@@ -1,0 +1,2416 @@
+{
+  "value": {
+    "found": {
+      "body": {
+        "@context": "/contexts/Group",
+        "@id": "/groups/1",
+        "@type": "Group",
+        "createdAt": "<time>",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "name": "Demo",
+        "roles": [
+          {
+            "@id": "/roles/1",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/1",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Address",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_ADDRESS_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/10",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/2",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "name": "Client",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_CLIENT_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/11",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 11,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/3",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Contact",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_CONTACT_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/12",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 12,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/3",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Contact",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_CONTACT_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/13",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 13,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/3",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Contact",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_CONTACT_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/14",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 14,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/3",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Contact",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_CONTACT_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/15",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 15,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/3",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Contact",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_CONTACT_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/16",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 16,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/4",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "name": "Contact type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_CONTACT_TYPE_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/17",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 17,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/4",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "name": "Contact type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_CONTACT_TYPE_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/18",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 18,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/4",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "name": "Contact type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_CONTACT_TYPE_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/19",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 19,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/4",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "name": "Contact type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_CONTACT_TYPE_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/2",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/1",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Address",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_ADDRESS_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/20",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 20,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/4",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "name": "Contact type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_CONTACT_TYPE_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/21",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 21,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/5",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "name": "Country",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_COUNTRY_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/22",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 22,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/5",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "name": "Country",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_COUNTRY_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/23",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 23,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/5",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "name": "Country",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_COUNTRY_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/24",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 24,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/5",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "name": "Country",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_COUNTRY_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/25",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 25,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/5",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "name": "Country",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_COUNTRY_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/26",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 26,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/6",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "name": "Document",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_DOCUMENT_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/27",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 27,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/6",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "name": "Document",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_DOCUMENT_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/28",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 28,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/6",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "name": "Document",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_DOCUMENT_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/29",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 29,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/6",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "name": "Document",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_DOCUMENT_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/3",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/1",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Address",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_ADDRESS_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/30",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 30,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/6",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "name": "Document",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_DOCUMENT_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/31",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 31,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/7",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "name": "Label",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_LABEL_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/32",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 32,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/7",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "name": "Label",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_LABEL_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/33",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 33,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/7",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "name": "Label",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_LABEL_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/34",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 34,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/7",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "name": "Label",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_LABEL_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/35",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 35,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/7",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "name": "Label",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_LABEL_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/36",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 36,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/8",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 8,
+              "isActive": true,
+              "name": "File",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_FILE_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/37",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 37,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/8",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 8,
+              "isActive": true,
+              "name": "File",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_FILE_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/38",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 38,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/8",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 8,
+              "isActive": true,
+              "name": "File",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_FILE_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/39",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 39,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/8",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 8,
+              "isActive": true,
+              "name": "File",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_FILE_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/4",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/1",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Address",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_ADDRESS_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/40",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 40,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/8",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 8,
+              "isActive": true,
+              "name": "File",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_FILE_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/41",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 41,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/8",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 8,
+              "isActive": true,
+              "name": "File",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Download",
+            "role": "ROLE_FILE_DOWNLOAD",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/42",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 42,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/9",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "name": "Group",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_GROUP_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/43",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 43,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/9",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "name": "Group",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_GROUP_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/44",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 44,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/9",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "name": "Group",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_GROUP_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/45",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 45,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/9",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "name": "Group",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_GROUP_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/46",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 46,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/9",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "name": "Group",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_GROUP_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/47",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 47,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/10",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 10,
+              "isActive": true,
+              "name": "History",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_HISTORY_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/48",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 48,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/11",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "name": "Module",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_MODULE_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/49",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 49,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/11",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "name": "Module",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_MODULE_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/5",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/1",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Address",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_ADDRESS_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/50",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 50,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/11",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "name": "Module",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_MODULE_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/51",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 51,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/11",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "name": "Module",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_MODULE_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/52",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 52,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/11",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "name": "Module",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_MODULE_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/53",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 53,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/12",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "name": "Project",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_PROJECT_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/54",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 54,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/12",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "name": "Project",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_PROJECT_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/55",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 55,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/12",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "name": "Project",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_PROJECT_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/56",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 56,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/12",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "name": "Project",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_PROJECT_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/57",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 57,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/12",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "name": "Project",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_PROJECT_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/58",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 58,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/13",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "name": "Project status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_PROJECT_STATUS_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/59",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 59,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/13",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "name": "Project status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_PROJECT_STATUS_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/6",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 6,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/2",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "name": "Client",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_CLIENT_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/60",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 60,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/13",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "name": "Project status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_PROJECT_STATUS_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/61",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 61,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/13",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "name": "Project status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_PROJECT_STATUS_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/62",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 62,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/13",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "name": "Project status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_PROJECT_STATUS_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/63",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 63,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/14",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "name": "Project type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_PROJECT_TYPE_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/64",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 64,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/14",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "name": "Project type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_PROJECT_TYPE_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/65",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 65,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/14",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "name": "Project type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_PROJECT_TYPE_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/66",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 66,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/14",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "name": "Project type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_PROJECT_TYPE_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/67",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 67,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/14",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "name": "Project type",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_PROJECT_TYPE_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/68",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 68,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/15",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 15,
+              "isActive": true,
+              "name": "Role",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_ROLE_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/69",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 69,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/15",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 15,
+              "isActive": true,
+              "name": "Role",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_ROLE_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/7",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 7,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/2",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "name": "Client",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_CLIENT_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/70",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 70,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/15",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 15,
+              "isActive": true,
+              "name": "Role",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_ROLE_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/71",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 71,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/15",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 15,
+              "isActive": true,
+              "name": "Role",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_ROLE_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/72",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 72,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/15",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 15,
+              "isActive": true,
+              "name": "Role",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_ROLE_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/73",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 73,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/16",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 16,
+              "isActive": true,
+              "name": "Task",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_TASK_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/74",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 74,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/16",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 16,
+              "isActive": true,
+              "name": "Task",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_TASK_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/75",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 75,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/16",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 16,
+              "isActive": true,
+              "name": "Task",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_TASK_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/76",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 76,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/16",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 16,
+              "isActive": true,
+              "name": "Task",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_TASK_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/77",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 77,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/16",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 16,
+              "isActive": true,
+              "name": "Task",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_TASK_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/78",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 78,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/16",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 16,
+              "isActive": true,
+              "name": "Task",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Deadline",
+            "role": "ROLE_TASK_DEADLINE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/79",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 79,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/17",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 17,
+              "isActive": true,
+              "name": "Task status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_TASK_STATUS_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/8",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/2",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "name": "Client",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_CLIENT_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/80",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 80,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/17",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 17,
+              "isActive": true,
+              "name": "Task status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_TASK_STATUS_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/81",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 81,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/17",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 17,
+              "isActive": true,
+              "name": "Task status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_TASK_STATUS_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/82",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 82,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/17",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 17,
+              "isActive": true,
+              "name": "Task status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_TASK_STATUS_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/83",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 83,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/17",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 17,
+              "isActive": true,
+              "name": "Task status",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_TASK_STATUS_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/84",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 84,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/18",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "name": "User",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "List",
+            "role": "ROLE_USER_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/85",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 85,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/18",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "name": "User",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Create",
+            "role": "ROLE_USER_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/86",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 86,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/18",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "name": "User",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Show",
+            "role": "ROLE_USER_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/87",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 87,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/18",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "name": "User",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_USER_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/88",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 88,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/18",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "name": "User",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Delete",
+            "role": "ROLE_USER_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/89",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 89,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/18",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "name": "User",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Dashboard",
+            "role": "ROLE_USER_DASHBOARD",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/9",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/2",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "name": "Client",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Update",
+            "role": "ROLE_CLIENT_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/90",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 90,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/19",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 19,
+              "isActive": true,
+              "name": "Other",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Search",
+            "role": "ROLE_OTHER_SEARCH",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/91",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 91,
+            "isActive": true,
+            "module": {
+              "@id": "/modules/19",
+              "@type": "Module",
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 19,
+              "isActive": true,
+              "name": "Other",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            "name": "Calendar",
+            "role": "ROLE_OTHER_CALENDAR",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          }
+        ],
+        "updatedAt": "<time>",
+        "updatedBy": null
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    },
+    "unknown": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Not Found",
+        "hydra:title": "An error occurred",
+        "trace": [
+          {
+            "args": [],
+            "class": "",
+            "file": "/var/www/vendor/api-platform/core/src/Core/EventListener/ReadListener.php",
+            "function": "",
+            "line": 137,
+            "namespace": "",
+            "short_class": "",
+            "type": ""
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+              ]
+            ],
+            "class": "ApiPlatform\\Core\\EventListener\\ReadListener",
+            "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+            "function": "onKernelRequest",
+            "line": 116,
+            "namespace": "ApiPlatform\\Core\\EventListener",
+            "short_class": "ReadListener",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+            "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+            "function": "__invoke",
+            "line": 206,
+            "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+            "short_class": "WrappedListener",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "array",
+                [
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ]
+                ]
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+            "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+            "function": "callListeners",
+            "line": 56,
+            "namespace": "Symfony\\Component\\EventDispatcher",
+            "short_class": "EventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+            "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+            "function": "dispatch",
+            "line": 127,
+            "namespace": "Symfony\\Component\\EventDispatcher",
+            "short_class": "EventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+            "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+            "function": "dispatch",
+            "line": 139,
+            "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+            "short_class": "TraceableEventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ],
+              [
+                "integer",
+                1
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+            "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+            "function": "handleRaw",
+            "line": 74,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "HttpKernel",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ],
+              [
+                "integer",
+                1
+              ],
+              [
+                "boolean",
+                true
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+            "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+            "function": "handle",
+            "line": 184,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "HttpKernel",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\Kernel",
+            "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+            "function": "handle",
+            "line": 35,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "Kernel",
+            "type": "->"
+          },
+          {
+            "args": [],
+            "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+            "file": "/var/www/vendor/autoload_runtime.php",
+            "function": "run",
+            "line": 29,
+            "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+            "short_class": "HttpKernelRunner",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "/var/www/vendor/autoload_runtime.php"
+              ]
+            ],
+            "class": "",
+            "file": "/var/www/public/index.php",
+            "function": "require_once",
+            "line": 5,
+            "namespace": "",
+            "short_class": "",
+            "type": ""
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 404
+    }
+  },
+  "replaced": {
+    "time:found.body.createdAt": 1,
+    "time:found.body.updatedAt": 1,
+    "time:found.body.module.createdAt": 0,
+    "time:found.body.module.updatedAt": 0,
+    "time:found.body.groups.*.createdAt": 0,
+    "time:found.body.groups.*.updatedAt": 0,
+    "time:found.body.roles.*.createdAt": 91,
+    "time:found.body.roles.*.updatedAt": 91,
+    "time:found.body.roles.*.module.createdAt": 91,
+    "time:found.body.roles.*.module.updatedAt": 91
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T06:19:02.474Z",
+  "milliseconds": 130
+}

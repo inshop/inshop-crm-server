@@ -1,0 +1,1667 @@
+{
+  "value": {
+    "emptyBody": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "The content-type \"\" is not supported. Supported MIME types are \"application/ld+json\", \"application/json\", \"text/html\".",
+        "hydra:title": "An error occurred",
+        "trace": [
+          {
+            "args": [],
+            "class": "",
+            "file": "/var/www/vendor/api-platform/core/src/Symfony/EventListener/DeserializeListener.php",
+            "function": "",
+            "line": 166,
+            "namespace": "",
+            "short_class": "",
+            "type": ""
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ],
+              [
+                "array",
+                {
+                  "html": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "text/html"
+                      ]
+                    ]
+                  ],
+                  "json": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "application/json"
+                      ]
+                    ]
+                  ],
+                  "jsonld": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "application/ld+json"
+                      ]
+                    ]
+                  ]
+                }
+              ]
+            ],
+            "class": "ApiPlatform\\Symfony\\EventListener\\DeserializeListener",
+            "file": "/var/www/vendor/api-platform/core/src/Symfony/EventListener/DeserializeListener.php",
+            "function": "getFormat",
+            "line": 129,
+            "namespace": "ApiPlatform\\Symfony\\EventListener",
+            "short_class": "DeserializeListener",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+              ]
+            ],
+            "class": "ApiPlatform\\Symfony\\EventListener\\DeserializeListener",
+            "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+            "function": "onKernelRequest",
+            "line": 116,
+            "namespace": "ApiPlatform\\Symfony\\EventListener",
+            "short_class": "DeserializeListener",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+            "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+            "function": "__invoke",
+            "line": 206,
+            "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+            "short_class": "WrappedListener",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "array",
+                [
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ]
+                ]
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+            "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+            "function": "callListeners",
+            "line": 56,
+            "namespace": "Symfony\\Component\\EventDispatcher",
+            "short_class": "EventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+            "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+            "function": "dispatch",
+            "line": 127,
+            "namespace": "Symfony\\Component\\EventDispatcher",
+            "short_class": "EventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+            "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+            "function": "dispatch",
+            "line": 139,
+            "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+            "short_class": "TraceableEventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ],
+              [
+                "integer",
+                1
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+            "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+            "function": "handleRaw",
+            "line": 74,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "HttpKernel",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ],
+              [
+                "integer",
+                1
+              ],
+              [
+                "boolean",
+                true
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+            "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+            "function": "handle",
+            "line": 184,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "HttpKernel",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\Kernel",
+            "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+            "function": "handle",
+            "line": 35,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "Kernel",
+            "type": "->"
+          },
+          {
+            "args": [],
+            "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+            "file": "/var/www/vendor/autoload_runtime.php",
+            "function": "run",
+            "line": 29,
+            "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+            "short_class": "HttpKernelRunner",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "/var/www/vendor/autoload_runtime.php"
+              ]
+            ],
+            "class": "",
+            "file": "/var/www/public/index.php",
+            "function": "require_once",
+            "line": 5,
+            "namespace": "",
+            "short_class": "",
+            "type": ""
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 415
+    },
+    "history": [],
+    "invalid": {
+      "body": {
+        "@context": "/contexts/ConstraintViolationList",
+        "@type": "ConstraintViolationList",
+        "hydra:description": "name: This value should not be blank.",
+        "hydra:title": "An error occurred",
+        "violations": [
+          {
+            "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+            "message": "This value should not be blank.",
+            "propertyPath": "name"
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 422
+    },
+    "malformed": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Syntax error",
+        "hydra:title": "An error occurred",
+        "trace": [
+          {
+            "args": [],
+            "class": "",
+            "file": "/var/www/vendor/symfony/serializer/Encoder/JsonDecode.php",
+            "function": "",
+            "line": 90,
+            "namespace": "",
+            "short_class": "",
+            "type": ""
+          },
+          {
+            "args": [
+              [
+                "string",
+                "{\"name\": "
+              ],
+              [
+                "string",
+                "json"
+              ],
+              [
+                "array",
+                {
+                  "api_allow_update": [
+                    "boolean",
+                    true
+                  ],
+                  "debug_trace_id": [
+                    "string",
+                    "<random:1>"
+                  ],
+                  "groups": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "module_write"
+                      ],
+                      [
+                        "string",
+                        "is_active_write"
+                      ]
+                    ]
+                  ],
+                  "input": [
+                    "null",
+                    null
+                  ],
+                  "iri_only": [
+                    "boolean",
+                    false
+                  ],
+                  "item_operation_name": [
+                    "string",
+                    "put"
+                  ],
+                  "json_decode_associative": [
+                    "boolean",
+                    true
+                  ],
+                  "object_to_populate": [
+                    "object",
+                    "Proxies\\__CG__\\App\\Entity\\Module"
+                  ],
+                  "operation_type": [
+                    "string",
+                    "item"
+                  ],
+                  "output": [
+                    "null",
+                    null
+                  ],
+                  "request_uri": [
+                    "string",
+                    "/modules/1"
+                  ],
+                  "resource_class": [
+                    "string",
+                    "App\\Entity\\Module"
+                  ],
+                  "uri": [
+                    "string",
+                    "<random:2>/modules/1"
+                  ]
+                }
+              ]
+            ],
+            "class": "Symfony\\Component\\Serializer\\Encoder\\JsonDecode",
+            "file": "/var/www/vendor/symfony/serializer/Encoder/JsonEncoder.php",
+            "function": "decode",
+            "line": 48,
+            "namespace": "Symfony\\Component\\Serializer\\Encoder",
+            "short_class": "JsonDecode",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "{\"name\": "
+              ],
+              [
+                "string",
+                "json"
+              ],
+              [
+                "array",
+                {
+                  "api_allow_update": [
+                    "boolean",
+                    true
+                  ],
+                  "debug_trace_id": [
+                    "string",
+                    "<random:1>"
+                  ],
+                  "groups": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "module_write"
+                      ],
+                      [
+                        "string",
+                        "is_active_write"
+                      ]
+                    ]
+                  ],
+                  "input": [
+                    "null",
+                    null
+                  ],
+                  "iri_only": [
+                    "boolean",
+                    false
+                  ],
+                  "item_operation_name": [
+                    "string",
+                    "put"
+                  ],
+                  "json_decode_associative": [
+                    "boolean",
+                    true
+                  ],
+                  "object_to_populate": [
+                    "object",
+                    "Proxies\\__CG__\\App\\Entity\\Module"
+                  ],
+                  "operation_type": [
+                    "string",
+                    "item"
+                  ],
+                  "output": [
+                    "null",
+                    null
+                  ],
+                  "request_uri": [
+                    "string",
+                    "/modules/1"
+                  ],
+                  "resource_class": [
+                    "string",
+                    "App\\Entity\\Module"
+                  ],
+                  "uri": [
+                    "string",
+                    "<random:2>/modules/1"
+                  ]
+                }
+              ]
+            ],
+            "class": "Symfony\\Component\\Serializer\\Encoder\\JsonEncoder",
+            "file": "/var/www/vendor/symfony/serializer/Debug/TraceableEncoder.php",
+            "function": "decode",
+            "line": 69,
+            "namespace": "Symfony\\Component\\Serializer\\Encoder",
+            "short_class": "JsonEncoder",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "{\"name\": "
+              ],
+              [
+                "string",
+                "json"
+              ],
+              [
+                "array",
+                {
+                  "api_allow_update": [
+                    "boolean",
+                    true
+                  ],
+                  "debug_trace_id": [
+                    "string",
+                    "<random:1>"
+                  ],
+                  "groups": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "module_write"
+                      ],
+                      [
+                        "string",
+                        "is_active_write"
+                      ]
+                    ]
+                  ],
+                  "input": [
+                    "null",
+                    null
+                  ],
+                  "iri_only": [
+                    "boolean",
+                    false
+                  ],
+                  "item_operation_name": [
+                    "string",
+                    "put"
+                  ],
+                  "object_to_populate": [
+                    "object",
+                    "Proxies\\__CG__\\App\\Entity\\Module"
+                  ],
+                  "operation_type": [
+                    "string",
+                    "item"
+                  ],
+                  "output": [
+                    "null",
+                    null
+                  ],
+                  "request_uri": [
+                    "string",
+                    "/modules/1"
+                  ],
+                  "resource_class": [
+                    "string",
+                    "App\\Entity\\Module"
+                  ],
+                  "uri": [
+                    "string",
+                    "<random:2>/modules/1"
+                  ]
+                }
+              ]
+            ],
+            "class": "Symfony\\Component\\Serializer\\Debug\\TraceableEncoder",
+            "file": "/var/www/vendor/symfony/serializer/Encoder/ChainDecoder.php",
+            "function": "decode",
+            "line": 37,
+            "namespace": "Symfony\\Component\\Serializer\\Debug",
+            "short_class": "TraceableEncoder",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "{\"name\": "
+              ],
+              [
+                "string",
+                "json"
+              ],
+              [
+                "array",
+                {
+                  "api_allow_update": [
+                    "boolean",
+                    true
+                  ],
+                  "debug_trace_id": [
+                    "string",
+                    "<random:1>"
+                  ],
+                  "groups": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "module_write"
+                      ],
+                      [
+                        "string",
+                        "is_active_write"
+                      ]
+                    ]
+                  ],
+                  "input": [
+                    "null",
+                    null
+                  ],
+                  "iri_only": [
+                    "boolean",
+                    false
+                  ],
+                  "item_operation_name": [
+                    "string",
+                    "put"
+                  ],
+                  "object_to_populate": [
+                    "object",
+                    "Proxies\\__CG__\\App\\Entity\\Module"
+                  ],
+                  "operation_type": [
+                    "string",
+                    "item"
+                  ],
+                  "output": [
+                    "null",
+                    null
+                  ],
+                  "request_uri": [
+                    "string",
+                    "/modules/1"
+                  ],
+                  "resource_class": [
+                    "string",
+                    "App\\Entity\\Module"
+                  ],
+                  "uri": [
+                    "string",
+                    "<random:2>/modules/1"
+                  ]
+                }
+              ]
+            ],
+            "class": "Symfony\\Component\\Serializer\\Encoder\\ChainDecoder",
+            "file": "/var/www/vendor/symfony/serializer/Serializer.php",
+            "function": "decode",
+            "line": 322,
+            "namespace": "Symfony\\Component\\Serializer\\Encoder",
+            "short_class": "ChainDecoder",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "{\"name\": "
+              ],
+              [
+                "string",
+                "json"
+              ],
+              [
+                "array",
+                {
+                  "api_allow_update": [
+                    "boolean",
+                    true
+                  ],
+                  "debug_trace_id": [
+                    "string",
+                    "<random:1>"
+                  ],
+                  "groups": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "module_write"
+                      ],
+                      [
+                        "string",
+                        "is_active_write"
+                      ]
+                    ]
+                  ],
+                  "input": [
+                    "null",
+                    null
+                  ],
+                  "iri_only": [
+                    "boolean",
+                    false
+                  ],
+                  "item_operation_name": [
+                    "string",
+                    "put"
+                  ],
+                  "object_to_populate": [
+                    "object",
+                    "Proxies\\__CG__\\App\\Entity\\Module"
+                  ],
+                  "operation_type": [
+                    "string",
+                    "item"
+                  ],
+                  "output": [
+                    "null",
+                    null
+                  ],
+                  "request_uri": [
+                    "string",
+                    "/modules/1"
+                  ],
+                  "resource_class": [
+                    "string",
+                    "App\\Entity\\Module"
+                  ],
+                  "uri": [
+                    "string",
+                    "<random:2>/modules/1"
+                  ]
+                }
+              ]
+            ],
+            "class": "Symfony\\Component\\Serializer\\Serializer",
+            "file": "/var/www/vendor/symfony/serializer/Serializer.php",
+            "function": "decode",
+            "line": 143,
+            "namespace": "Symfony\\Component\\Serializer",
+            "short_class": "Serializer",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "{\"name\": "
+              ],
+              [
+                "string",
+                "App\\Entity\\Module"
+              ],
+              [
+                "string",
+                "json"
+              ],
+              [
+                "array",
+                {
+                  "api_allow_update": [
+                    "boolean",
+                    true
+                  ],
+                  "debug_trace_id": [
+                    "string",
+                    "<random:1>"
+                  ],
+                  "groups": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "module_write"
+                      ],
+                      [
+                        "string",
+                        "is_active_write"
+                      ]
+                    ]
+                  ],
+                  "input": [
+                    "null",
+                    null
+                  ],
+                  "iri_only": [
+                    "boolean",
+                    false
+                  ],
+                  "item_operation_name": [
+                    "string",
+                    "put"
+                  ],
+                  "object_to_populate": [
+                    "object",
+                    "Proxies\\__CG__\\App\\Entity\\Module"
+                  ],
+                  "operation_type": [
+                    "string",
+                    "item"
+                  ],
+                  "output": [
+                    "null",
+                    null
+                  ],
+                  "request_uri": [
+                    "string",
+                    "/modules/1"
+                  ],
+                  "resource_class": [
+                    "string",
+                    "App\\Entity\\Module"
+                  ],
+                  "uri": [
+                    "string",
+                    "<random:2>/modules/1"
+                  ]
+                }
+              ]
+            ],
+            "class": "Symfony\\Component\\Serializer\\Serializer",
+            "file": "/var/www/vendor/symfony/serializer/Debug/TraceableSerializer.php",
+            "function": "deserialize",
+            "line": 61,
+            "namespace": "Symfony\\Component\\Serializer",
+            "short_class": "Serializer",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "{\"name\": "
+              ],
+              [
+                "string",
+                "App\\Entity\\Module"
+              ],
+              [
+                "string",
+                "json"
+              ],
+              [
+                "array",
+                {
+                  "api_allow_update": [
+                    "boolean",
+                    true
+                  ],
+                  "debug_trace_id": [
+                    "string",
+                    "<random:1>"
+                  ],
+                  "groups": [
+                    "array",
+                    [
+                      [
+                        "string",
+                        "module_write"
+                      ],
+                      [
+                        "string",
+                        "is_active_write"
+                      ]
+                    ]
+                  ],
+                  "input": [
+                    "null",
+                    null
+                  ],
+                  "iri_only": [
+                    "boolean",
+                    false
+                  ],
+                  "item_operation_name": [
+                    "string",
+                    "put"
+                  ],
+                  "object_to_populate": [
+                    "object",
+                    "Proxies\\__CG__\\App\\Entity\\Module"
+                  ],
+                  "operation_type": [
+                    "string",
+                    "item"
+                  ],
+                  "output": [
+                    "null",
+                    null
+                  ],
+                  "request_uri": [
+                    "string",
+                    "/modules/1"
+                  ],
+                  "resource_class": [
+                    "string",
+                    "App\\Entity\\Module"
+                  ],
+                  "uri": [
+                    "string",
+                    "<random:2>/modules/1"
+                  ]
+                }
+              ]
+            ],
+            "class": "Symfony\\Component\\Serializer\\Debug\\TraceableSerializer",
+            "file": "/var/www/vendor/api-platform/core/src/Symfony/EventListener/DeserializeListener.php",
+            "function": "deserialize",
+            "line": 137,
+            "namespace": "Symfony\\Component\\Serializer\\Debug",
+            "short_class": "TraceableSerializer",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+              ]
+            ],
+            "class": "ApiPlatform\\Symfony\\EventListener\\DeserializeListener",
+            "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+            "function": "onKernelRequest",
+            "line": 116,
+            "namespace": "ApiPlatform\\Symfony\\EventListener",
+            "short_class": "DeserializeListener",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+            "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+            "function": "__invoke",
+            "line": 206,
+            "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+            "short_class": "WrappedListener",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "array",
+                [
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ]
+                ]
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+            "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+            "function": "callListeners",
+            "line": 56,
+            "namespace": "Symfony\\Component\\EventDispatcher",
+            "short_class": "EventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+            "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+            "function": "dispatch",
+            "line": 127,
+            "namespace": "Symfony\\Component\\EventDispatcher",
+            "short_class": "EventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+            "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+            "function": "dispatch",
+            "line": 139,
+            "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+            "short_class": "TraceableEventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ],
+              [
+                "integer",
+                1
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+            "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+            "function": "handleRaw",
+            "line": 74,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "HttpKernel",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ],
+              [
+                "integer",
+                1
+              ],
+              [
+                "boolean",
+                true
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+            "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+            "function": "handle",
+            "line": 184,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "HttpKernel",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\Kernel",
+            "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+            "function": "handle",
+            "line": 35,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "Kernel",
+            "type": "->"
+          },
+          {
+            "args": [],
+            "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+            "file": "/var/www/vendor/autoload_runtime.php",
+            "function": "run",
+            "line": 29,
+            "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+            "short_class": "HttpKernelRunner",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "/var/www/vendor/autoload_runtime.php"
+              ]
+            ],
+            "class": "",
+            "file": "/var/www/public/index.php",
+            "function": "require_once",
+            "line": 5,
+            "namespace": "",
+            "short_class": "",
+            "type": ""
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 400
+    },
+    "module": [
+      {
+        "created_at": "2000-01-01T00:00:00",
+        "created_by": null,
+        "id": 1,
+        "is_active": true,
+        "name": "Renamed module",
+        "updated_at": "<time>",
+        "updated_by": "1"
+      }
+    ],
+    "role": [
+      {
+        "created_at": "<time>",
+        "id": 1,
+        "is_active": true,
+        "module_id": 1,
+        "name": "List",
+        "role": "ROLE_ADDRESS_LIST",
+        "updated_at": "<time>"
+      },
+      {
+        "created_at": "<time>",
+        "id": 2,
+        "is_active": true,
+        "module_id": 1,
+        "name": "Create",
+        "role": "ROLE_ADDRESS_CREATE",
+        "updated_at": "<time>"
+      },
+      {
+        "created_at": "<time>",
+        "id": 3,
+        "is_active": true,
+        "module_id": 1,
+        "name": "Show",
+        "role": "ROLE_ADDRESS_SHOW",
+        "updated_at": "<time>"
+      },
+      {
+        "created_at": "<time>",
+        "id": 4,
+        "is_active": true,
+        "module_id": 1,
+        "name": "Update",
+        "role": "ROLE_ADDRESS_UPDATE",
+        "updated_at": "<time>"
+      },
+      {
+        "created_at": "<time>",
+        "id": 5,
+        "is_active": true,
+        "module_id": 1,
+        "name": "Delete",
+        "role": "ROLE_ADDRESS_DELETE",
+        "updated_at": "<time>"
+      }
+    ],
+    "unknown": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Not Found",
+        "hydra:title": "An error occurred",
+        "trace": [
+          {
+            "args": [],
+            "class": "",
+            "file": "/var/www/vendor/api-platform/core/src/Core/EventListener/ReadListener.php",
+            "function": "",
+            "line": 137,
+            "namespace": "",
+            "short_class": "",
+            "type": ""
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+              ]
+            ],
+            "class": "ApiPlatform\\Core\\EventListener\\ReadListener",
+            "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+            "function": "onKernelRequest",
+            "line": 116,
+            "namespace": "ApiPlatform\\Core\\EventListener",
+            "short_class": "ReadListener",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+            "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+            "function": "__invoke",
+            "line": 206,
+            "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+            "short_class": "WrappedListener",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "array",
+                [
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                  ]
+                ]
+              ],
+              [
+                "string",
+                "kernel.request"
+              ],
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+            "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+            "function": "callListeners",
+            "line": 56,
+            "namespace": "Symfony\\Component\\EventDispatcher",
+            "short_class": "EventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+            "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+            "function": "dispatch",
+            "line": 127,
+            "namespace": "Symfony\\Component\\EventDispatcher",
+            "short_class": "EventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpKernel\\Event\\RequestEvent"
+              ],
+              [
+                "string",
+                "kernel.request"
+              ]
+            ],
+            "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+            "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+            "function": "dispatch",
+            "line": 139,
+            "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+            "short_class": "TraceableEventDispatcher",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ],
+              [
+                "integer",
+                1
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+            "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+            "function": "handleRaw",
+            "line": 74,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "HttpKernel",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ],
+              [
+                "integer",
+                1
+              ],
+              [
+                "boolean",
+                true
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+            "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+            "function": "handle",
+            "line": 184,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "HttpKernel",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "object",
+                "Symfony\\Component\\HttpFoundation\\Request"
+              ]
+            ],
+            "class": "Symfony\\Component\\HttpKernel\\Kernel",
+            "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+            "function": "handle",
+            "line": 35,
+            "namespace": "Symfony\\Component\\HttpKernel",
+            "short_class": "Kernel",
+            "type": "->"
+          },
+          {
+            "args": [],
+            "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+            "file": "/var/www/vendor/autoload_runtime.php",
+            "function": "run",
+            "line": 29,
+            "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+            "short_class": "HttpKernelRunner",
+            "type": "->"
+          },
+          {
+            "args": [
+              [
+                "string",
+                "/var/www/vendor/autoload_runtime.php"
+              ]
+            ],
+            "class": "",
+            "file": "/var/www/public/index.php",
+            "function": "require_once",
+            "line": 5,
+            "namespace": "",
+            "short_class": "",
+            "type": ""
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 404
+    },
+    "updated": {
+      "body": {
+        "@context": "/contexts/Module",
+        "@id": "/modules/1",
+        "@type": "Module",
+        "createdAt": "2000-01-01T00:00:00+00:00",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "name": "Renamed module",
+        "roles": [
+          {
+            "@id": "/roles/5",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Delete",
+            "role": "ROLE_ADDRESS_DELETE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/4",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Update",
+            "role": "ROLE_ADDRESS_UPDATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/3",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Show",
+            "role": "ROLE_ADDRESS_SHOW",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/2",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Create",
+            "role": "ROLE_ADDRESS_CREATE",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "@id": "/roles/1",
+            "@type": "Role",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "List",
+            "role": "ROLE_ADDRESS_LIST",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          }
+        ],
+        "updatedAt": "<time>",
+        "updatedBy": "1"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    }
+  },
+  "replaced": {
+    "time:updated.body.createdAt": 0,
+    "time:updated.body.updatedAt": 1,
+    "time:updated.body.module.createdAt": 0,
+    "time:updated.body.module.updatedAt": 0,
+    "time:updated.body.groups.*.createdAt": 0,
+    "time:updated.body.groups.*.updatedAt": 0,
+    "time:updated.body.roles.*.createdAt": 5,
+    "time:updated.body.roles.*.updatedAt": 5,
+    "time:updated.body.roles.*.module.createdAt": 0,
+    "time:updated.body.roles.*.module.updatedAt": 0,
+    "time:module.*.created_at": 0,
+    "time:module.*.updated_at": 1,
+    "time:role.*.created_at": 5,
+    "time:role.*.updated_at": 5,
+    "time:history.*.logged_at": 0,
+    "time:history.*.version": 0,
+    "random:malformed.body.trace.*.args.*.*.cache_key.*": 0,
+    "random:malformed.body.trace.*.args.*.*.debug_trace_id.*": 7,
+    "random:malformed.body.trace.*.args.*.*.uri.*": 7
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T06:19:23.323Z",
+  "milliseconds": 569
+}
