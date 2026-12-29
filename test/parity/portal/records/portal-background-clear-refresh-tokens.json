@@ -1,0 +1,21 @@
+{
+  "value": {
+    "exitCode": 0,
+    "stderr": "",
+    "stdout": "\n Revoked 1 invalid token(s)\n * eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\n\n",
+    "tokens": [
+      {
+        "id": 1,
+        "refresh_token": "<random:1>",
+        "username": "1",
+        "valid_in_hours": 8
+      }
+    ]
+  },
+  "replaced": {
+    "random:tokens.*.refresh_token": 1
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:40:42.211Z",
+  "milliseconds": 429
+}

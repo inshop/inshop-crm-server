@@ -5,6 +5,8 @@ import { isRecord, joinPath, matchesField } from './values.mjs';
 // data, and replaces the values that cannot be fixed (a token, a salted hash, the address of the
 // target, an opaque random token) by numbered placeholders, so both targets compare the same way.
 const FORMS = ['token', 'hash', 'address', 'random'];
+// The forms replaced inside a string, by the text they match, and not as a whole value.
+const IN_TEXT = ['address', 'random'];
 const HASH = /^\$(?:2[aby]|argon2[a-z]*)\$/;
 const JWT = /^[\w-]+\.[\w-]+\.[\w-]+$/;
 
@@ -110,7 +112,7 @@ function sortKeyAt(value, path, ctx) {
       Object.keys(value).map((key) => [key, sortKeyAt(value[key], joinPath(path, key), ctx)]),
     );
   }
-  const text = randomAt(value, path, ctx, () => 0);
+  const text = inTextAt(value, path, ctx, () => 0);
   const hit = ruleFor(ctx, path, text);
   return hit === undefined ? text : hit.found.render(0);
 }
@@ -125,9 +127,9 @@ function replaceAt(value, path, ctx) {
       Object.keys(value).map((key) => [key, replaceAt(value[key], joinPath(path, key), ctx)]),
     );
   }
-  const text = randomAt(value, path, ctx, (rule, token) => {
+  const text = inTextAt(value, path, ctx, (rule, match) => {
     ctx.state.replaced[keyOf(rule)] += 1;
-    return numberFor(ctx.state, 'random', token);
+    return numberFor(ctx.state, rule.form, match);
   });
   const hit = ruleFor(ctx, path, text);
   if (hit === undefined) {
@@ -137,33 +139,47 @@ function replaceAt(value, path, ctx) {
   return hit.found.render(numberFor(ctx.state, hit.rule.form, hit.found.key));
 }
 
-// Replaces each token that a random rule of this path matches inside the string, by
-// `<random:n>`, where numberOf gives its number. The token is the match itself, so a link or a
-// mail body keeps its other text. A value that is not a string, or holds no match, stays.
-function randomAt(value, path, ctx, numberOf) {
+// Replaces each match of a random or address rule of this path inside the string, by its
+// placeholder, `<random:n>` or `<address:n>`, where numberOf gives its number. The match is the
+// token or the address itself, so a link or an error text keeps its other text. A value that is
+// not a string, or holds no match, stays.
+function inTextAt(value, path, ctx, numberOf) {
   if (typeof value !== 'string') {
     return value;
   }
   return ctx.rules
-    .filter((rule) => rule.form === 'random' && matchesField(rule.field, path))
+    .filter((rule) => IN_TEXT.includes(rule.form) && matchesField(rule.field, path))
     .reduce(
       (text, rule) =>
         text.replace(
-          new RegExp(rule.pattern, 'g'),
-          (token) => `<random:${String(numberOf(rule, token))}>`,
+          textPattern(rule, ctx),
+          (match) => `<${rule.form}:${String(numberOf(rule, match))}>`,
         ),
       value,
     );
 }
 
-// The first rule whose field is this path and whose form the value has. A random rule is applied
-// inside the string by randomAt, so it has no whole-value form.
-function ruleFor({ rules, address }, path, value) {
+// The pattern a rule matches in a string. The address matches only where no host character
+// follows it, so a host that only starts with the address (`-x`) is kept.
+function textPattern(rule, { address }) {
+  if (rule.form === 'address') {
+    return new RegExp(`${escapeRegExp(address)}(?![\\w.:-])`, 'g');
+  }
+  return new RegExp(rule.pattern, 'g');
+}
+
+function escapeRegExp(text) {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+// The first rule whose field is this path and whose form the value has. A random or address rule
+// is applied inside the string by inTextAt, so it has no whole-value form.
+function ruleFor({ rules }, path, value) {
   for (const rule of rules) {
-    if (!matchesField(rule.field, path) || rule.form === 'random') {
+    if (!matchesField(rule.field, path) || IN_TEXT.includes(rule.form)) {
       continue;
     }
-    const found = formOf(rule.form, value, address);
+    const found = formOf(rule.form, value);
     if (found !== undefined) {
       return { rule, found };
     }
@@ -173,7 +189,7 @@ function ruleFor({ rules, address }, path, value) {
 
 // The form of a value: its key, which equal values share, and how to render it with its number.
 // A value of another form, or an empty one, has none.
-function formOf(form, value, address) {
+function formOf(form, value) {
   if (typeof value !== 'string' || value === '') {
     return undefined;
   }
@@ -183,7 +199,7 @@ function formOf(form, value, address) {
   if (form === 'hash') {
     return HASH.test(value) ? { key: value, render: (number) => `<hash:${number}>` } : undefined;
   }
-  return addressOf(value, address);
+  return undefined;
 }
 
 // A JWT whose header and payload are JSON objects. Its claims without iat and exp, and its
@@ -204,16 +220,6 @@ function tokenOf(value) {
     key: value,
     render: (number) => ({ token: `<token:${number}>`, header, claims: rest, lifetime }),
   };
-}
-
-// An address of the target, or a link under it; only the address is replaced.
-function addressOf(value, address) {
-  const under = value.startsWith(`${address}/`) || value.startsWith(`${address}?`);
-  if (value !== address && !under) {
-    return undefined;
-  }
-  const rest = value.slice(address.length);
-  return { key: address, render: (number) => `<address:${number}>${rest}` };
 }
 
 function jsonOf(part) {

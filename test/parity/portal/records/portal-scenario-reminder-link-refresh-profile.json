@@ -1,0 +1,102 @@
+{
+  "value": {
+    "clients": [
+      {
+        "id": 1,
+        "is_active": true,
+        "name": "Vivienne Jerde",
+        "token": "<random:1>",
+        "token_age_hours": 0,
+        "username": "mara82@kautzer.biz"
+      }
+    ],
+    "steps": [
+      {
+        "body": {
+          "@context": "/contexts/Error",
+          "@type": "hydra:Error",
+          "hydra:description": "There are no registered paths for namespace \"__main__\".",
+          "hydra:title": "An error occurred"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/ld+json; charset=utf-8",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "deny"
+        },
+        "name": "reminder",
+        "status": 500
+      },
+      {
+        "body": {
+          "@context": "/contexts/Error",
+          "@type": "hydra:Error",
+          "hydra:description": "Full authentication is required to access this resource.",
+          "hydra:title": "An error occurred"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/ld+json; charset=utf-8",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "deny"
+        },
+        "name": "link",
+        "status": 401
+      },
+      {
+        "body": {
+          "code": 401,
+          "message": "JWT Token not found"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json",
+          "www-authenticate": "Bearer"
+        },
+        "name": "put",
+        "status": 401
+      },
+      {
+        "body": {
+          "exception": "The controller for URI &quot;/frontend/token/refresh&quot; is not callable: Controller &quot;gesdinet.jwtrefreshtoken:refresh&quot; does neither exist as service nor as class. (500 Internal Server Error)"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "text/html; charset=UTF-8",
+          "vary": "Accept"
+        },
+        "name": "refresh",
+        "status": 500
+      },
+      {
+        "body": {
+          "code": 401,
+          "message": "JWT Token not found"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json",
+          "www-authenticate": "Bearer"
+        },
+        "name": "profile",
+        "status": 401
+      }
+    ],
+    "tokens": [
+      {
+        "id": 1,
+        "refresh_token": "<random:2>",
+        "username": "1",
+        "valid_in_hours": 8
+      }
+    ]
+  },
+  "replaced": {
+    "token:steps.*.body.token": 0,
+    "random:tokens.*.refresh_token": 1,
+    "random:clients.*.token": 1
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:40:31.467Z",
+  "milliseconds": 1096
+}

@@ -1,0 +1,32 @@
+{
+  "value": {
+    "get": {
+      "body": {
+        "code": 401,
+        "message": "JWT Token not found"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/json",
+        "www-authenticate": "Bearer"
+      },
+      "status": 401
+    },
+    "put": {
+      "body": {
+        "code": 401,
+        "message": "JWT Token not found"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/json",
+        "www-authenticate": "Bearer"
+      },
+      "status": 401
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:38:58.407Z",
+  "milliseconds": 89
+}

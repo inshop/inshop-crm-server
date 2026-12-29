@@ -1,0 +1,18 @@
+{
+  "value": {
+    "body": "",
+    "headers": {
+      "access-control-allow-headers": "content-type",
+      "access-control-allow-methods": "GET, OPTIONS, POST, PUT, PATCH, DELETE",
+      "access-control-max-age": "3600",
+      "cache-control": "no-cache, private",
+      "content-type": "text/html; charset=UTF-8",
+      "vary": "Origin"
+    },
+    "status": 200
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:39:54.554Z",
+  "milliseconds": 33
+}

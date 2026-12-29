@@ -1,0 +1,41 @@
+{
+  "value": {
+    "first": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Full authentication is required to access this resource.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "deny"
+      },
+      "status": 401
+    },
+    "second": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Full authentication is required to access this resource.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "deny"
+      },
+      "status": 401
+    }
+  },
+  "replaced": {
+    "token:first.body.token": 0,
+    "token:second.body.token": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:40:23.693Z",
+  "milliseconds": 85
+}

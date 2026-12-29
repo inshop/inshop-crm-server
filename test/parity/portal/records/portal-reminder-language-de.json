@@ -1,0 +1,21 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "There are no registered paths for namespace \"__main__\".",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "deny"
+    },
+    "status": 500
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T01:33:45.087Z",
+  "milliseconds": 312
+}

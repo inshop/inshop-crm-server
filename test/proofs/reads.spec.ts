@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { rows } from '../parity/harness/database.mjs';
+import { execute, rows } from '../parity/harness/database.mjs';
 import { mailsAfter } from '../parity/harness/mail.mjs';
 import { type Answer, type Exchange, type Fake, startFake } from '../support/legacy.js';
 
@@ -112,6 +112,40 @@ describe('rows', () => {
     process.env.PARITY_TARGET = 'new';
 
     await expect(rows('select 1')).rejects.toThrow('no database yet');
+    expect(services.exchanges).toHaveLength(0);
+  });
+});
+
+describe('execute', () => {
+  it('sends the write to legacy-db as one psql call', async () => {
+    const services = await serve(() => reply(''));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    await execute("update days set cnt = 0 where name = '2026-01-15'");
+
+    expect(services.exchanges).toHaveLength(1);
+    expect(services.exchanges[0]?.body).toMatchObject({ service: 'legacy-db' });
+    const args = argsOf(services.exchanges[0]);
+    expect(args[0]).toBe('psql');
+    expect(args).toContain('ON_ERROR_STOP=1');
+    expect(args.at(-1)).toBe("update days set cnt = 0 where name = '2026-01-15'");
+  });
+
+  it('throws with the error output of a failed write', async () => {
+    const services = await serve(() => reply('', 3, 'permission denied for table days'));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    await expect(execute('update days set cnt = 0')).rejects.toThrow(
+      'permission denied for table days',
+    );
+  });
+
+  it('refuses the new target before any command, naming the missing database', async () => {
+    const services = await serve(() => reply(''));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+    process.env.PARITY_TARGET = 'new';
+
+    await expect(execute('update days set cnt = 0')).rejects.toThrow('no database yet');
     expect(services.exchanges).toHaveLength(0);
   });
 });

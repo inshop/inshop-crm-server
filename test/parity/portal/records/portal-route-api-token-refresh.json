@@ -1,0 +1,19 @@
+{
+  "value": {
+    "body": {
+      "exception": "No route found for &quot;POST <address:1>/api/token/refresh&quot; (404 Not Found)"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "text/html; charset=UTF-8",
+      "vary": "Accept"
+    },
+    "status": 404
+  },
+  "replaced": {
+    "address:body.exception": 1
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:41:13.672Z",
+  "milliseconds": 71
+}

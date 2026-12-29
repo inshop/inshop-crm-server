@@ -1,0 +1,32 @@
+{
+  "value": {
+    "body": {
+      "refresh_token": "<random:1>",
+      "token": {
+        "token": "<token:1>",
+        "header": {
+          "typ": "JWT",
+          "alg": "RS256"
+        },
+        "claims": {
+          "roles": [],
+          "username": "mara82@kautzer.biz",
+          "name": "Vivienne Jerde"
+        },
+        "lifetime": 28800
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json"
+    },
+    "status": 200
+  },
+  "replaced": {
+    "token:body.token": 1,
+    "random:body.refresh_token": 1
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:39:42.440Z",
+  "milliseconds": 683
+}

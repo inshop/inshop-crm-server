@@ -1,0 +1,21 @@
+{
+  "value": {
+    "body": {
+      "class": "Symfony\\Component\\HttpKernel\\Exception\\BadRequestHttpException",
+      "detail": "The key \"username\" must be a string.",
+      "status": 400,
+      "title": "An error occurred",
+      "type": "https://tools.ietf.org/html/rfc2616#section-10"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "vary": "Accept"
+    },
+    "status": 400
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:39:55.495Z",
+  "milliseconds": 48
+}
