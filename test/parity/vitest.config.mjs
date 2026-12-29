@@ -12,6 +12,10 @@ export default defineConfig({
     dir: 'test/parity',
     include: ['**/*.spec.ts'],
     setupFiles: ['test/parity/setup.mjs'],
+    // The default of one legacy command in services.mjs, so a test or hook that runs one is not cut
+    // short before that command answers.
+    testTimeout: 60000,
+    hookTimeout: 60000,
     fileParallelism: false,
     passWithNoTests: true,
     reporters: [...configDefaults.reporters, new ParityReporter()],

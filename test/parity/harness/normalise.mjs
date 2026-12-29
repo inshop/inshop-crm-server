@@ -4,14 +4,16 @@ import { isRecord, joinPath, matchesField } from './values.mjs';
 // The one normaliser of the parity harness, for both targets. It makes what a capture saw plain
 // data, and replaces the values that cannot be fixed (a token, a salted hash, the address of the
 // target, an opaque random token) by numbered placeholders, so both targets compare the same way.
-const FORMS = ['token', 'hash', 'address', 'random'];
+const FORMS = ['token', 'hash', 'address', 'random', 'time'];
 const HASH = /^\$(?:2[aby]|argon2[a-z]*)\$/;
 const JWT = /^[\w-]+\.[\w-]+\.[\w-]+$/;
+const TIME = /^(\d{4}-\d{2}-\d{2})[T ]\d{2}:\d{2}:\d{2}/;
 
 /**
  * A rule names one field. A `random` rule also names its `pattern`, a regular expression that
- * matches the token itself, so a lookbehind can pick it out of a link or a mail body.
- * @typedef {{ field: string, form: 'token' | 'hash' | 'address' | 'random', pattern?: string }} Rule
+ * matches the token itself, so a lookbehind can pick it out of a link or a mail body. A `time`
+ * rule names its `day`, the date (YYYY-MM-DD) of the date-times it replaces.
+ * @typedef {{ field: string, form: 'token' | 'hash' | 'address' | 'random' | 'time', pattern?: string, day?: string }} Rule
  * @typedef {{ rules?: Rule[], unordered?: string[] }} Options
  */
 
@@ -31,6 +33,9 @@ export function normalise(seen, { rules = [], unordered = [] }, address) {
     if (rule.form === 'random' && typeof rule.pattern !== 'string') {
       throw new Error(`the rule of ${rule.field} is random and names no pattern`);
     }
+    if (rule.form === 'time' && typeof rule.day !== 'string') {
+      throw new Error(`the rule of ${rule.field} is time and names no day`);
+    }
   }
   const plain = plainAt(seen, '');
   const ordered = orderAt(plain, '', { rules, unordered, address });
@@ -38,7 +43,7 @@ export function normalise(seen, { rules = [], unordered = [] }, address) {
     numbers: new Map(),
     replaced: Object.fromEntries(rules.map((rule) => [keyOf(rule), 0])),
   };
-  const value = replaceAt(ordered, '', { rules, address, state });
+  const value = replaceAt(ordered, '', { rules, unordered, address, state });
   return { value, replaced: state.replaced };
 }
 
@@ -158,12 +163,12 @@ function randomAt(value, path, ctx, numberOf) {
 
 // The first rule whose field is this path and whose form the value has. A random rule is applied
 // inside the string by randomAt, so it has no whole-value form.
-function ruleFor({ rules, address }, path, value) {
-  for (const rule of rules) {
+function ruleFor(ctx, path, value) {
+  for (const rule of ctx.rules) {
     if (!matchesField(rule.field, path) || rule.form === 'random') {
       continue;
     }
-    const found = formOf(rule.form, value, address);
+    const found = formOf(rule, value, ctx, path);
     if (found !== undefined) {
       return { rule, found };
     }
@@ -173,22 +178,26 @@ function ruleFor({ rules, address }, path, value) {
 
 // The form of a value: its key, which equal values share, and how to render it with its number.
 // A value of another form, or an empty one, has none.
-function formOf(form, value, address) {
+function formOf(rule, value, ctx, path) {
   if (typeof value !== 'string' || value === '') {
     return undefined;
   }
-  if (form === 'token') {
-    return tokenOf(value);
+  if (rule.form === 'token') {
+    return tokenOf(value, ctx, path);
   }
-  if (form === 'hash') {
+  if (rule.form === 'hash') {
     return HASH.test(value) ? { key: value, render: (number) => `<hash:${number}>` } : undefined;
   }
-  return addressOf(value, address);
+  if (rule.form === 'time') {
+    return timeOf(value, rule.day);
+  }
+  return addressOf(value, ctx.address);
 }
 
 // A JWT whose header and payload are JSON objects. Its claims without iat and exp, and its
-// lifetime, are kept; the token itself is replaced.
-function tokenOf(value) {
+// lifetime, are kept; the token itself is replaced. A list of its claims named as unordered is
+// sorted here, at the claims' path, so the sort key and the output of the token agree.
+function tokenOf(value, ctx, path) {
   if (!JWT.test(value)) {
     return undefined;
   }
@@ -200,10 +209,18 @@ function tokenOf(value) {
   }
   const { iat, exp, ...rest } = claims;
   const lifetime = typeof iat === 'number' && typeof exp === 'number' ? exp - iat : null;
+  const ordered = orderAt(rest, joinPath(path, 'claims'), ctx);
   return {
     key: value,
-    render: (number) => ({ token: `<token:${number}>`, header, claims: rest, lifetime }),
+    render: (number) => ({ token: `<token:${number}>`, header, claims: ordered, lifetime }),
   };
+}
+
+// A date-time, `YYYY-MM-DD` then `T` or a space then `HH:MM:SS`, whose date is the rule's day. Its
+// rest, such as a zone, is part of the time; a date alone has no time and stays.
+function timeOf(value, day) {
+  const match = TIME.exec(value);
+  return match !== null && match[1] === day ? { key: value, render: () => '<time>' } : undefined;
 }
 
 // An address of the target, or a link under it; only the address is replaced.

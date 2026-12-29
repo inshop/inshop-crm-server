@@ -1,0 +1,308 @@
+{
+  "value": {
+    "signIn": {
+      "body": {
+        "email": "demo",
+        "language": "en",
+        "name": "London Renner",
+        "refresh_token": "<random:1>",
+        "roles": [
+          "ROLE_ADDRESS_CREATE",
+          "ROLE_ADDRESS_DELETE",
+          "ROLE_ADDRESS_LIST",
+          "ROLE_ADDRESS_SHOW",
+          "ROLE_ADDRESS_UPDATE",
+          "ROLE_CLIENT_CREATE",
+          "ROLE_CLIENT_DELETE",
+          "ROLE_CLIENT_LIST",
+          "ROLE_CLIENT_SHOW",
+          "ROLE_CLIENT_UPDATE",
+          "ROLE_CONTACT_CREATE",
+          "ROLE_CONTACT_DELETE",
+          "ROLE_CONTACT_LIST",
+          "ROLE_CONTACT_SHOW",
+          "ROLE_CONTACT_TYPE_CREATE",
+          "ROLE_CONTACT_TYPE_DELETE",
+          "ROLE_CONTACT_TYPE_LIST",
+          "ROLE_CONTACT_TYPE_SHOW",
+          "ROLE_CONTACT_TYPE_UPDATE",
+          "ROLE_CONTACT_UPDATE",
+          "ROLE_COUNTRY_CREATE",
+          "ROLE_COUNTRY_DELETE",
+          "ROLE_COUNTRY_LIST",
+          "ROLE_COUNTRY_SHOW",
+          "ROLE_COUNTRY_UPDATE",
+          "ROLE_DOCUMENT_CREATE",
+          "ROLE_DOCUMENT_DELETE",
+          "ROLE_DOCUMENT_LIST",
+          "ROLE_DOCUMENT_SHOW",
+          "ROLE_DOCUMENT_UPDATE",
+          "ROLE_FILE_CREATE",
+          "ROLE_FILE_DELETE",
+          "ROLE_FILE_DOWNLOAD",
+          "ROLE_FILE_LIST",
+          "ROLE_FILE_SHOW",
+          "ROLE_FILE_UPDATE",
+          "ROLE_GROUP_CREATE",
+          "ROLE_GROUP_DELETE",
+          "ROLE_GROUP_LIST",
+          "ROLE_GROUP_SHOW",
+          "ROLE_GROUP_UPDATE",
+          "ROLE_HISTORY_LIST",
+          "ROLE_LABEL_CREATE",
+          "ROLE_LABEL_DELETE",
+          "ROLE_LABEL_LIST",
+          "ROLE_LABEL_SHOW",
+          "ROLE_LABEL_UPDATE",
+          "ROLE_MODULE_CREATE",
+          "ROLE_MODULE_DELETE",
+          "ROLE_MODULE_LIST",
+          "ROLE_MODULE_SHOW",
+          "ROLE_MODULE_UPDATE",
+          "ROLE_OTHER_CALENDAR",
+          "ROLE_OTHER_SEARCH",
+          "ROLE_PROJECT_CREATE",
+          "ROLE_PROJECT_DELETE",
+          "ROLE_PROJECT_LIST",
+          "ROLE_PROJECT_SHOW",
+          "ROLE_PROJECT_STATUS_CREATE",
+          "ROLE_PROJECT_STATUS_DELETE",
+          "ROLE_PROJECT_STATUS_LIST",
+          "ROLE_PROJECT_STATUS_SHOW",
+          "ROLE_PROJECT_STATUS_UPDATE",
+          "ROLE_PROJECT_TYPE_CREATE",
+          "ROLE_PROJECT_TYPE_DELETE",
+          "ROLE_PROJECT_TYPE_LIST",
+          "ROLE_PROJECT_TYPE_SHOW",
+          "ROLE_PROJECT_TYPE_UPDATE",
+          "ROLE_PROJECT_UPDATE",
+          "ROLE_ROLE_CREATE",
+          "ROLE_ROLE_DELETE",
+          "ROLE_ROLE_LIST",
+          "ROLE_ROLE_SHOW",
+          "ROLE_ROLE_UPDATE",
+          "ROLE_TASK_CREATE",
+          "ROLE_TASK_DEADLINE",
+          "ROLE_TASK_DELETE",
+          "ROLE_TASK_LIST",
+          "ROLE_TASK_SHOW",
+          "ROLE_TASK_STATUS_CREATE",
+          "ROLE_TASK_STATUS_DELETE",
+          "ROLE_TASK_STATUS_LIST",
+          "ROLE_TASK_STATUS_SHOW",
+          "ROLE_TASK_STATUS_UPDATE",
+          "ROLE_TASK_UPDATE",
+          "ROLE_USER",
+          "ROLE_USER_CREATE",
+          "ROLE_USER_DASHBOARD",
+          "ROLE_USER_DELETE",
+          "ROLE_USER_LIST",
+          "ROLE_USER_SHOW",
+          "ROLE_USER_UPDATE"
+        ],
+        "token": {
+          "token": "<token:1>",
+          "header": {
+            "typ": "JWT",
+            "alg": "RS256"
+          },
+          "claims": {
+            "roles": [],
+            "username": "demo",
+            "name": "London Renner"
+          },
+          "lifetime": 28800
+        }
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/json"
+      },
+      "status": 200
+    },
+    "users": {
+      "body": {
+        "@context": "/contexts/User",
+        "@id": "/users",
+        "@type": "hydra:Collection",
+        "hydra:member": [
+          {
+            "@id": "/users/1",
+            "@type": "User",
+            "createdAt": "<time>",
+            "createdBy": null,
+            "email": "demo",
+            "groups": [
+              {
+                "@id": "/groups/1",
+                "@type": "Group",
+                "createdAt": "<time>",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Demo",
+                "updatedAt": "<time>",
+                "updatedBy": null
+              }
+            ],
+            "id": 1,
+            "isActive": true,
+            "language": {
+              "@id": "/languages/1",
+              "@type": "Language",
+              "createdAt": "2018-07-19T20:31:09+00:00",
+              "createdBy": "admin",
+              "id": 1,
+              "isActive": true,
+              "name": "English",
+              "updatedAt": "2018-07-19T20:31:12+00:00",
+              "updatedBy": null
+            },
+            "name": "London Renner",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          }
+        ],
+        "hydra:search": {
+          "@type": "hydra:IriTemplate",
+          "hydra:mapping": [
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id[]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "name"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "email",
+              "required": false,
+              "variable": "email"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "groups.name",
+              "required": false,
+              "variable": "groups.name"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "order[id]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "order[name]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "email",
+              "required": false,
+              "variable": "order[email]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "groups.name",
+              "required": false,
+              "variable": "order[groups.name]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "order[createdAt]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "order[updatedAt]"
+            }
+          ],
+          "hydra:template": "/users{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,email,groups.name,order[id],order[name],order[email],order[groups.name],order[createdAt],order[updatedAt]}",
+          "hydra:variableRepresentation": "BasicRepresentation"
+        },
+        "hydra:totalItems": 1
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    }
+  },
+  "replaced": {
+    "token:signIn.body.token": 1,
+    "random:signIn.body.refresh_token": 1,
+    "time:users.body.hydra:member.*.createdAt": 1,
+    "time:users.body.hydra:member.*.updatedAt": 1,
+    "time:users.body.hydra:member.*.groups.*.createdAt": 1,
+    "time:users.body.hydra:member.*.groups.*.updatedAt": 1,
+    "hash:users.body.hydra:member.*.password": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:46:06.915Z",
+  "milliseconds": 574
+}
