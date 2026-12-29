@@ -1,0 +1,233 @@
+{
+  "value": {
+    "groups-with-roles": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Can not remove entity",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 500
+    },
+    "groups-with-users": {
+      "body": "",
+      "headers": {
+        "cache-control": "no-cache, private"
+      },
+      "status": 204
+    },
+    "groups-without-links": {
+      "body": "",
+      "headers": {
+        "cache-control": "no-cache, private"
+      },
+      "status": 204
+    },
+    "modules-with-roles": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Can not remove entity",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 500
+    },
+    "modules-without-roles": {
+      "body": "",
+      "headers": {
+        "cache-control": "no-cache, private"
+      },
+      "status": 204
+    },
+    "roles-with-groups": {
+      "body": "",
+      "headers": {
+        "cache-control": "no-cache, private"
+      },
+      "status": 204
+    },
+    "roles-without-groups": {
+      "body": "",
+      "headers": {
+        "cache-control": "no-cache, private"
+      },
+      "status": 204
+    },
+    "rows-group": [
+      {
+        "created_at": "<time>",
+        "id": 2,
+        "is_active": true,
+        "name": "group2",
+        "updated_at": "<time>"
+      },
+      {
+        "created_at": "2010-01-01T00:00:00",
+        "id": 5,
+        "is_active": true,
+        "name": "roles group 5",
+        "updated_at": "2010-01-01T00:00:00"
+      }
+    ],
+    "rows-group-role": [
+      {
+        "group_id": 5,
+        "role_id": 93
+      }
+    ],
+    "rows-history": [
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:19:\"bare user 4 (ID: 4)\";}",
+        "id": 430,
+        "logged_at": "<time>",
+        "object_class": "App\\Entity\\User",
+        "object_id": null,
+        "username": "demo"
+      },
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:14:\"group3 (ID: 3)\";}",
+        "id": 431,
+        "logged_at": "<time>",
+        "object_class": "App\\Entity\\Group",
+        "object_id": null,
+        "username": "demo"
+      },
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:20:\"bare group 4 (ID: 4)\";}",
+        "id": 432,
+        "logged_at": "<time>",
+        "object_class": "App\\Entity\\Group",
+        "object_id": null,
+        "username": "demo"
+      },
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:23:\"bare module 20 (ID: 20)\";}",
+        "id": 433,
+        "logged_at": "<time>",
+        "object_class": "App\\Entity\\Module",
+        "object_id": null,
+        "username": "demo"
+      },
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:23:\"linked role 95 (ID: 95)\";}",
+        "id": 434,
+        "logged_at": "<time>",
+        "object_class": "App\\Entity\\Role",
+        "object_id": null,
+        "username": "demo"
+      },
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:21:\"bare role 92 (ID: 92)\";}",
+        "id": 435,
+        "logged_at": "<time>",
+        "object_class": "App\\Entity\\Role",
+        "object_id": null,
+        "username": "demo"
+      }
+    ],
+    "rows-module": [
+      {
+        "created_at": "2010-01-01T00:00:00",
+        "id": 21,
+        "is_active": true,
+        "name": "roles module 21",
+        "updated_at": "2010-01-01T00:00:00"
+      }
+    ],
+    "rows-role": [
+      {
+        "created_at": "2010-01-01T00:00:00",
+        "id": 93,
+        "is_active": true,
+        "module_id": null,
+        "name": "in group role 93",
+        "role": "ROLE_IN_GROUP_93",
+        "updated_at": "2010-01-01T00:00:00"
+      },
+      {
+        "created_at": "2010-01-01T00:00:00",
+        "id": 94,
+        "is_active": true,
+        "module_id": 21,
+        "name": "module role 94",
+        "role": "ROLE_IN_MODULE_94",
+        "updated_at": "2010-01-01T00:00:00"
+      }
+    ],
+    "rows-user": [
+      {
+        "created_at": "<time>",
+        "email": "user2@example.test",
+        "id": 2,
+        "is_active": true,
+        "name": "User 2",
+        "updated_at": "<time>",
+        "username": "user2"
+      },
+      {
+        "created_at": "<time>",
+        "email": "user3@example.test",
+        "id": 3,
+        "is_active": true,
+        "name": "User 3",
+        "updated_at": "<time>",
+        "username": "user3"
+      }
+    ],
+    "rows-user-group": [
+      {
+        "group_id": 2,
+        "user_id": 2
+      }
+    ],
+    "users-with-groups": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Can not remove entity",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 500
+    },
+    "users-without-groups": {
+      "body": "",
+      "headers": {
+        "cache-control": "no-cache, private"
+      },
+      "status": 204
+    }
+  },
+  "replaced": {
+    "time:rows-user.*.created_at": 2,
+    "time:rows-user.*.updated_at": 2,
+    "time:rows-group.*.created_at": 1,
+    "time:rows-group.*.updated_at": 1,
+    "time:rows-module.*.created_at": 0,
+    "time:rows-module.*.updated_at": 0,
+    "time:rows-role.*.created_at": 0,
+    "time:rows-role.*.updated_at": 0,
+    "time:rows-history.*.logged_at": 6,
+    "random:rows-history.*.data": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:01:20.619Z",
+  "milliseconds": 2160
+}
