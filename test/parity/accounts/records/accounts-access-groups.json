@@ -1,0 +1,3835 @@
+{
+  "value": {
+    "cases": [
+      {
+        "op": "LIST",
+        "path": "/groups",
+        "resource": "groups",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "op": "LIST",
+        "path": "/groups",
+        "resource": "groups",
+        "response": {
+          "body": [
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "name": "group12",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "name": "group11",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 10,
+              "isActive": true,
+              "name": "group10",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "name": "group9",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 8,
+              "isActive": true,
+              "name": "group8",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "name": "group7",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "name": "group6",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "name": "group5",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "name": "group4",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "group3",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "name": "group2",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Demo",
+              "updatedAt": "<time>",
+              "updatedBy": null
+            }
+          ],
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json; charset=utf-8"
+          },
+          "status": 200
+        },
+        "who": "allowed"
+      },
+      {
+        "op": "SHOW",
+        "path": "/groups/13",
+        "resource": "groups",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "op": "SHOW",
+        "path": "/groups/14",
+        "resource": "groups",
+        "response": {
+          "body": {
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 14,
+            "isActive": true,
+            "name": "target14",
+            "roles": [],
+            "updatedAt": "2000-01-01T00:00:00+00:00",
+            "updatedBy": null
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json; charset=utf-8"
+          },
+          "status": 200
+        },
+        "who": "allowed"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [],
+        "op": "CREATE",
+        "path": "/groups",
+        "resource": "groups",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "new-group",
+            "updated_at": "<time>"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "create",
+            "data": "a:3:{s:2:\"id\";s:2:\"15\";s:4:\"name\";s:9:\"new-group\";s:8:\"isActive\";s:3:\"yes\";}",
+            "logged_at": "<time>",
+            "object_class": "App\\Entity\\Group",
+            "object_id": "15",
+            "username": "user6@example.test",
+            "version": "<time>"
+          }
+        ],
+        "op": "CREATE",
+        "path": "/groups",
+        "resource": "groups",
+        "response": {
+          "body": {
+            "createdAt": "<time>",
+            "createdBy": "6",
+            "id": 15,
+            "isActive": true,
+            "name": "new-group",
+            "roles": [],
+            "updatedAt": "<time>",
+            "updatedBy": "6"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json; charset=utf-8",
+            "location": "/groups/15",
+            "set-cookie": "sf_redirect=%7B%22token%22%3A%22<random:1>%22%2C%22route%22%3A%22api_groups_post_collection%22%2C%22method%22%3A%22POST%22%2C%22controller%22%3A%22api_platform.action.post_collection%22%2C%22status_code%22%3A201%2C%22status_text%22%3A%22Created%22%7D; path=/; httponly; samesite=lax"
+          },
+          "status": 201
+        },
+        "who": "allowed"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "new-group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 16,
+            "is_active": true,
+            "name": "target16",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "new-group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 16,
+            "is_active": true,
+            "name": "target16",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [],
+        "op": "UPDATE",
+        "path": "/groups/16",
+        "resource": "groups",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "new-group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 16,
+            "is_active": true,
+            "name": "target16",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 17,
+            "is_active": true,
+            "name": "changed-17",
+            "updated_at": "<time>"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "new-group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 16,
+            "is_active": true,
+            "name": "target16",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 17,
+            "is_active": true,
+            "name": "target17",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "update",
+            "data": "a:1:{s:4:\"name\";s:10:\"changed-17\";}",
+            "logged_at": "<time>",
+            "object_class": "App\\Entity\\Group",
+            "object_id": "17",
+            "username": "user8@example.test",
+            "version": "<time>"
+          }
+        ],
+        "op": "UPDATE",
+        "path": "/groups/17",
+        "resource": "groups",
+        "response": {
+          "body": {
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 17,
+            "isActive": true,
+            "name": "changed-17",
+            "roles": [],
+            "updatedAt": "<time>",
+            "updatedBy": "8"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json; charset=utf-8"
+          },
+          "status": 200
+        },
+        "who": "allowed"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "new-group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 16,
+            "is_active": true,
+            "name": "target16",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 17,
+            "is_active": true,
+            "name": "changed-17",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 18,
+            "is_active": true,
+            "name": "target18",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "new-group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 16,
+            "is_active": true,
+            "name": "target16",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 17,
+            "is_active": true,
+            "name": "changed-17",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 18,
+            "is_active": true,
+            "name": "target18",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [],
+        "op": "DELETE",
+        "path": "/groups/18",
+        "resource": "groups",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "new-group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 16,
+            "is_active": true,
+            "name": "target16",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 17,
+            "is_active": true,
+            "name": "changed-17",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 18,
+            "is_active": true,
+            "name": "target18",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Demo",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "group2",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "group3",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "group4",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "group5",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "group6",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "group7",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "group8",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "group9",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "group10",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "group11",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "group12",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 13,
+            "is_active": true,
+            "name": "target13",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 14,
+            "is_active": true,
+            "name": "target14",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "new-group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 16,
+            "is_active": true,
+            "name": "target16",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 17,
+            "is_active": true,
+            "name": "changed-17",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 18,
+            "is_active": true,
+            "name": "target18",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 19,
+            "is_active": true,
+            "name": "target19",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "remove",
+            "data": "a:1:{s:4:\"name\";s:17:\"target19 (ID: 19)\";}",
+            "logged_at": "<time>",
+            "object_class": "App\\Entity\\Group",
+            "object_id": null,
+            "username": "user10@example.test",
+            "version": "<time>"
+          }
+        ],
+        "op": "DELETE",
+        "path": "/groups/19",
+        "resource": "groups",
+        "response": {
+          "body": "",
+          "headers": {
+            "cache-control": "no-cache, private"
+          },
+          "status": 204
+        },
+        "who": "allowed"
+      }
+    ],
+    "flow": {
+      "linkedAfter": [],
+      "linkedBefore": [
+        {
+          "group_id": 12,
+          "role_id": 42
+        }
+      ],
+      "listed": {
+        "body": [
+          {
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 18,
+            "isActive": true,
+            "name": "target18",
+            "updatedAt": "2000-01-01T00:00:00+00:00",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 17,
+            "isActive": true,
+            "name": "changed-17",
+            "updatedAt": "<time>",
+            "updatedBy": "8"
+          },
+          {
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 16,
+            "isActive": true,
+            "name": "target16",
+            "updatedAt": "2000-01-01T00:00:00+00:00",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": "6",
+            "id": 15,
+            "isActive": true,
+            "name": "new-group",
+            "updatedAt": "<time>",
+            "updatedBy": "6"
+          },
+          {
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 14,
+            "isActive": true,
+            "name": "target14",
+            "updatedAt": "2000-01-01T00:00:00+00:00",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 13,
+            "isActive": true,
+            "name": "target13",
+            "updatedAt": "2000-01-01T00:00:00+00:00",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 12,
+            "isActive": true,
+            "name": "group12",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 11,
+            "isActive": true,
+            "name": "group11",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "group10",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "group9",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "group8",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 7,
+            "isActive": true,
+            "name": "group7",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 6,
+            "isActive": true,
+            "name": "group6",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "group5",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "group4",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "group3",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "group2",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          },
+          {
+            "createdAt": "<time>",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Demo",
+            "updatedAt": "<time>",
+            "updatedBy": null
+          }
+        ],
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json; charset=utf-8"
+        },
+        "status": 200
+      },
+      "newSignIn": {
+        "body": {
+          "email": "user12@example.test",
+          "language": "en",
+          "name": "User 12",
+          "refresh_token": "<random:2>",
+          "roles": [
+            "ROLE_USER"
+          ],
+          "token": {
+            "token": "<token:1>",
+            "header": {
+              "typ": "JWT",
+              "alg": "RS256"
+            },
+            "claims": {
+              "roles": [],
+              "username": "user12",
+              "name": "User 12"
+            },
+            "lifetime": 28800
+          }
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json"
+        },
+        "status": 200
+      },
+      "newToken": {
+        "body": {
+          "detail": "Access Denied.",
+          "title": "An error occurred",
+          "trace": [
+            {
+              "args": [],
+              "class": "",
+              "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+              "function": "",
+              "line": 136,
+              "namespace": "",
+              "short_class": "",
+              "type": ""
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                ]
+              ],
+              "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+              "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+              "function": "handleAccessDeniedException",
+              "line": 103,
+              "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+              "short_class": "ExceptionListener",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                ]
+              ],
+              "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+              "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+              "function": "onKernelException",
+              "line": 116,
+              "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+              "short_class": "ExceptionListener",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                ]
+              ],
+              "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+              "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+              "function": "__invoke",
+              "line": 206,
+              "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+              "short_class": "WrappedListener",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "array",
+                  [
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ]
+                  ]
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ]
+              ],
+              "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+              "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+              "function": "callListeners",
+              "line": 56,
+              "namespace": "Symfony\\Component\\EventDispatcher",
+              "short_class": "EventDispatcher",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ]
+              ],
+              "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+              "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+              "function": "dispatch",
+              "line": 127,
+              "namespace": "Symfony\\Component\\EventDispatcher",
+              "short_class": "EventDispatcher",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ]
+              ],
+              "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+              "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+              "function": "dispatch",
+              "line": 221,
+              "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+              "short_class": "TraceableEventDispatcher",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\HttpFoundation\\Request"
+                ],
+                [
+                  "integer",
+                  1
+                ]
+              ],
+              "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+              "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+              "function": "handleThrowable",
+              "line": 89,
+              "namespace": "Symfony\\Component\\HttpKernel",
+              "short_class": "HttpKernel",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpFoundation\\Request"
+                ],
+                [
+                  "integer",
+                  1
+                ],
+                [
+                  "boolean",
+                  true
+                ]
+              ],
+              "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+              "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+              "function": "handle",
+              "line": 184,
+              "namespace": "Symfony\\Component\\HttpKernel",
+              "short_class": "HttpKernel",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpFoundation\\Request"
+                ]
+              ],
+              "class": "Symfony\\Component\\HttpKernel\\Kernel",
+              "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+              "function": "handle",
+              "line": 35,
+              "namespace": "Symfony\\Component\\HttpKernel",
+              "short_class": "Kernel",
+              "type": "->"
+            },
+            {
+              "args": [],
+              "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+              "file": "/var/www/vendor/autoload_runtime.php",
+              "function": "run",
+              "line": 29,
+              "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+              "short_class": "HttpKernelRunner",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "string",
+                  "/var/www/vendor/autoload_runtime.php"
+                ]
+              ],
+              "class": "",
+              "file": "/var/www/public/index.php",
+              "function": "require_once",
+              "line": 5,
+              "namespace": "",
+              "short_class": "",
+              "type": ""
+            }
+          ],
+          "type": "https://tools.ietf.org/html/rfc2616#section-10"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/problem+json; charset=utf-8"
+        },
+        "status": 403
+      },
+      "oldToken": {
+        "body": {
+          "detail": "Access Denied.",
+          "title": "An error occurred",
+          "trace": [
+            {
+              "args": [],
+              "class": "",
+              "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+              "function": "",
+              "line": 136,
+              "namespace": "",
+              "short_class": "",
+              "type": ""
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                ]
+              ],
+              "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+              "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+              "function": "handleAccessDeniedException",
+              "line": 103,
+              "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+              "short_class": "ExceptionListener",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                ]
+              ],
+              "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+              "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+              "function": "onKernelException",
+              "line": 116,
+              "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+              "short_class": "ExceptionListener",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                ]
+              ],
+              "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+              "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+              "function": "__invoke",
+              "line": 206,
+              "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+              "short_class": "WrappedListener",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "array",
+                  [
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ],
+                    [
+                      "object",
+                      "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                    ]
+                  ]
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ]
+              ],
+              "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+              "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+              "function": "callListeners",
+              "line": 56,
+              "namespace": "Symfony\\Component\\EventDispatcher",
+              "short_class": "EventDispatcher",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ]
+              ],
+              "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+              "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+              "function": "dispatch",
+              "line": 127,
+              "namespace": "Symfony\\Component\\EventDispatcher",
+              "short_class": "EventDispatcher",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                ],
+                [
+                  "string",
+                  "kernel.exception"
+                ]
+              ],
+              "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+              "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+              "function": "dispatch",
+              "line": 221,
+              "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+              "short_class": "TraceableEventDispatcher",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                ],
+                [
+                  "object",
+                  "Symfony\\Component\\HttpFoundation\\Request"
+                ],
+                [
+                  "integer",
+                  1
+                ]
+              ],
+              "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+              "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+              "function": "handleThrowable",
+              "line": 89,
+              "namespace": "Symfony\\Component\\HttpKernel",
+              "short_class": "HttpKernel",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpFoundation\\Request"
+                ],
+                [
+                  "integer",
+                  1
+                ],
+                [
+                  "boolean",
+                  true
+                ]
+              ],
+              "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+              "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+              "function": "handle",
+              "line": 184,
+              "namespace": "Symfony\\Component\\HttpKernel",
+              "short_class": "HttpKernel",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "object",
+                  "Symfony\\Component\\HttpFoundation\\Request"
+                ]
+              ],
+              "class": "Symfony\\Component\\HttpKernel\\Kernel",
+              "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+              "function": "handle",
+              "line": 35,
+              "namespace": "Symfony\\Component\\HttpKernel",
+              "short_class": "Kernel",
+              "type": "->"
+            },
+            {
+              "args": [],
+              "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+              "file": "/var/www/vendor/autoload_runtime.php",
+              "function": "run",
+              "line": 29,
+              "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+              "short_class": "HttpKernelRunner",
+              "type": "->"
+            },
+            {
+              "args": [
+                [
+                  "string",
+                  "/var/www/vendor/autoload_runtime.php"
+                ]
+              ],
+              "class": "",
+              "file": "/var/www/public/index.php",
+              "function": "require_once",
+              "line": 5,
+              "namespace": "",
+              "short_class": "",
+              "type": ""
+            }
+          ],
+          "type": "https://tools.ietf.org/html/rfc2616#section-10"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/problem+json; charset=utf-8"
+        },
+        "status": 403
+      },
+      "signIn": {
+        "body": {
+          "email": "user12@example.test",
+          "language": "en",
+          "name": "User 12",
+          "refresh_token": "<random:3>",
+          "roles": [
+            "ROLE_GROUP_LIST",
+            "ROLE_USER"
+          ],
+          "token": {
+            "token": "<token:1>",
+            "header": {
+              "typ": "JWT",
+              "alg": "RS256"
+            },
+            "claims": {
+              "roles": [],
+              "username": "user12",
+              "name": "User 12"
+            },
+            "lifetime": 28800
+          }
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json"
+        },
+        "status": 200
+      }
+    }
+  },
+  "replaced": {
+    "time:cases.*.response.body.createdAt": 1,
+    "time:cases.*.response.body.updatedAt": 2,
+    "time:cases.*.response.body.groups.*.createdAt": 0,
+    "time:cases.*.response.body.groups.*.updatedAt": 0,
+    "hash:cases.*.response.body.password": 0,
+    "time:cases.*.response.body.*.createdAt": 12,
+    "time:cases.*.response.body.*.updatedAt": 12,
+    "time:cases.*.response.body.*.groups.*.createdAt": 0,
+    "time:cases.*.response.body.*.groups.*.updatedAt": 0,
+    "hash:cases.*.response.body.*.password": 0,
+    "random:cases.*.response.body.detail": 0,
+    "random:cases.*.response.headers.set-cookie": 1,
+    "time:cases.*.before.*.created_at": 76,
+    "time:cases.*.before.*.updated_at": 78,
+    "hash:cases.*.before.*.password": 0,
+    "time:cases.*.after.*.created_at": 77,
+    "time:cases.*.after.*.updated_at": 80,
+    "hash:cases.*.after.*.password": 0,
+    "time:cases.*.history.*.logged_at": 3,
+    "time:cases.*.history.*.version": 3,
+    "random:cases.*.history.*.data": 0,
+    "time:flow.listed.body.createdAt": 0,
+    "time:flow.listed.body.updatedAt": 0,
+    "time:flow.listed.body.groups.*.createdAt": 0,
+    "time:flow.listed.body.groups.*.updatedAt": 0,
+    "hash:flow.listed.body.password": 0,
+    "time:flow.listed.body.*.createdAt": 13,
+    "time:flow.listed.body.*.updatedAt": 14,
+    "time:flow.listed.body.*.groups.*.createdAt": 0,
+    "time:flow.listed.body.*.groups.*.updatedAt": 0,
+    "hash:flow.listed.body.*.password": 0,
+    "random:flow.listed.body.detail": 0,
+    "random:flow.listed.headers.set-cookie": 0,
+    "time:flow.oldToken.body.createdAt": 0,
+    "time:flow.oldToken.body.updatedAt": 0,
+    "time:flow.oldToken.body.groups.*.createdAt": 0,
+    "time:flow.oldToken.body.groups.*.updatedAt": 0,
+    "hash:flow.oldToken.body.password": 0,
+    "time:flow.oldToken.body.*.createdAt": 0,
+    "time:flow.oldToken.body.*.updatedAt": 0,
+    "time:flow.oldToken.body.*.groups.*.createdAt": 0,
+    "time:flow.oldToken.body.*.groups.*.updatedAt": 0,
+    "hash:flow.oldToken.body.*.password": 0,
+    "random:flow.oldToken.body.detail": 0,
+    "random:flow.oldToken.headers.set-cookie": 0,
+    "time:flow.newToken.body.createdAt": 0,
+    "time:flow.newToken.body.updatedAt": 0,
+    "time:flow.newToken.body.groups.*.createdAt": 0,
+    "time:flow.newToken.body.groups.*.updatedAt": 0,
+    "hash:flow.newToken.body.password": 0,
+    "time:flow.newToken.body.*.createdAt": 0,
+    "time:flow.newToken.body.*.updatedAt": 0,
+    "time:flow.newToken.body.*.groups.*.createdAt": 0,
+    "time:flow.newToken.body.*.groups.*.updatedAt": 0,
+    "hash:flow.newToken.body.*.password": 0,
+    "random:flow.newToken.body.detail": 0,
+    "random:flow.newToken.headers.set-cookie": 0,
+    "token:flow.signIn.body.token": 1,
+    "random:flow.signIn.body.refresh_token": 1,
+    "token:flow.newSignIn.body.token": 1,
+    "random:flow.newSignIn.body.refresh_token": 1
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T05:16:14.497Z",
+  "milliseconds": 14500
+}
