@@ -1,0 +1,65 @@
+{
+  "value": {
+    "addresses": [
+      {
+        "city": "New Cordell",
+        "client_id": 1,
+        "id": 14,
+        "is_active": true,
+        "street": "872 Torphy Rapids Suite 552"
+      },
+      {
+        "city": "Pfannerstilltown",
+        "client_id": 1,
+        "id": 31,
+        "is_active": true,
+        "street": "3429 Kozey Isle"
+      },
+      {
+        "city": "East Frances",
+        "client_id": 1,
+        "id": 41,
+        "is_active": true,
+        "street": "358 Alessia Station Suite 296"
+      },
+      {
+        "city": "Baileyborough",
+        "client_id": 1,
+        "id": 49,
+        "is_active": true,
+        "street": "184 Yundt Oval"
+      }
+    ],
+    "answer": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Invalid identifier value or configuration.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "deny"
+      },
+      "status": 404
+    },
+    "contacts": [
+      {
+        "client_id": 1,
+        "id": 1,
+        "value": "(312) 617-9823"
+      },
+      {
+        "client_id": 1,
+        "id": 2,
+        "value": "gerda23@gmail.com"
+      }
+    ]
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:39:16.976Z",
+  "milliseconds": 358
+}

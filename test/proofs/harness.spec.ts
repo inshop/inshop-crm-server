@@ -1,4 +1,6 @@
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { createServer } from 'node:http';
+import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -225,6 +227,56 @@ describe('send', () => {
       body: { username: 'demo' },
     });
     expect(web.exchanges.at(0)?.headers.authorization).toBe('Bearer abc');
+  });
+
+  it('sets the headers it is given over the defaults', async () => {
+    const web = await serve(() => ({ body: {} }));
+    process.env.PARITY_URL = web.url;
+
+    await send('/frontend/login', {
+      method: 'POST',
+      body: { username: 'demo' },
+      headers: { 'accept-language': 'pl', 'content-type': 'text/plain' },
+    });
+
+    const sent = web.exchanges.at(0)?.headers;
+    expect(sent?.['accept-language']).toBe('pl');
+    expect(sent?.['content-type']).toBe('text/plain');
+  });
+
+  it('sends a string body as written, with the JSON content type by default', async () => {
+    const web = await serve(() => ({ body: {} }));
+    process.env.PARITY_URL = web.url;
+
+    await send('/frontend/login', { method: 'POST', body: '{"username":"demo"}' });
+
+    expect(web.exchanges.at(0)?.body).toStrictEqual({ username: 'demo' });
+    expect(web.exchanges.at(0)?.headers['content-type']).toBe('application/json');
+  });
+
+  it('returns a redirect as it is, without following it', async () => {
+    const redirecting = createServer((_request, response) => {
+      response.writeHead(302, { location: '/moved' });
+      response.end();
+    });
+    await new Promise<void>((listening) => {
+      redirecting.listen(0, '127.0.0.1', listening);
+    });
+    try {
+      const { port } = redirecting.address() as AddressInfo;
+      process.env.PARITY_URL = `http://127.0.0.1:${String(port)}`;
+
+      const answer = await send('/old');
+
+      expect(answer.status).toBe(302);
+      expect(answer.headers.get('location')).toBe('/moved');
+    } finally {
+      await new Promise<void>((closed) => {
+        redirecting.close(() => {
+          closed();
+        });
+      });
+    }
   });
 });
 

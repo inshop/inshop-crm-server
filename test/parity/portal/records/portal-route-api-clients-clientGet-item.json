@@ -1,0 +1,24 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/Client",
+      "@id": "/clients/1",
+      "@type": "Client",
+      "id": 1,
+      "name": "Vivienne Jerde",
+      "username": "mara82@kautzer.biz"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "vary": "Accept",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "deny"
+    },
+    "status": 200
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:38:55.562Z",
+  "milliseconds": 49
+}

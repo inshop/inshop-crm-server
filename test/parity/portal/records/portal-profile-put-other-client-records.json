@@ -1,0 +1,156 @@
+{
+  "value": {
+    "addresses": [
+      {
+        "city": "West Ricky",
+        "client_id": 2,
+        "id": 1,
+        "is_active": true,
+        "street": "779 Bernhard Haven Suite 660"
+      },
+      {
+        "city": "Ondrickatown",
+        "client_id": 2,
+        "id": 7,
+        "is_active": true,
+        "street": "45371 Aniya Forges"
+      },
+      {
+        "city": "New Cordell",
+        "client_id": 1,
+        "id": 14,
+        "is_active": true,
+        "street": "872 Torphy Rapids Suite 552"
+      },
+      {
+        "city": "Jadaside",
+        "client_id": 2,
+        "id": 15,
+        "is_active": true,
+        "street": "83068 Marlon Harbors"
+      },
+      {
+        "city": "Hudsonshire",
+        "client_id": 2,
+        "id": 17,
+        "is_active": true,
+        "street": "339 Olin Dam"
+      },
+      {
+        "city": "South Libbie",
+        "client_id": 2,
+        "id": 23,
+        "is_active": true,
+        "street": "4377 Mustafa Glen"
+      },
+      {
+        "city": "New Hadley",
+        "client_id": 2,
+        "id": 25,
+        "is_active": true,
+        "street": "98365 Lizzie Villages Apt. 620"
+      },
+      {
+        "city": "Brownberg",
+        "client_id": 2,
+        "id": 28,
+        "is_active": true,
+        "street": "6408 Ritchie Fall"
+      },
+      {
+        "city": "Pfannerstilltown",
+        "client_id": 1,
+        "id": 31,
+        "is_active": true,
+        "street": "3429 Kozey Isle"
+      },
+      {
+        "city": "New Cassandreshire",
+        "client_id": 2,
+        "id": 33,
+        "is_active": true,
+        "street": "16748 Runolfsdottir Oval"
+      },
+      {
+        "city": "East Frances",
+        "client_id": 1,
+        "id": 41,
+        "is_active": true,
+        "street": "358 Alessia Station Suite 296"
+      },
+      {
+        "city": "Betteside",
+        "client_id": 2,
+        "id": 43,
+        "is_active": true,
+        "street": "8262 Trantow Springs Suite 443"
+      },
+      {
+        "city": "Baileyborough",
+        "client_id": 1,
+        "id": 49,
+        "is_active": true,
+        "street": "184 Yundt Oval"
+      }
+    ],
+    "answer": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Invalid identifier value or configuration.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "deny"
+      },
+      "status": 404
+    },
+    "clients": [
+      {
+        "id": 1,
+        "is_active": true,
+        "name": "Vivienne Jerde",
+        "token": "9553010621259",
+        "token_age_hours": 0,
+        "username": "mara82@kautzer.biz"
+      },
+      {
+        "id": 2,
+        "is_active": true,
+        "name": "Timmothy Labadie",
+        "token": "5618752639895",
+        "token_age_hours": 0,
+        "username": "gerhold.godfrey@yahoo.com"
+      }
+    ],
+    "contacts": [
+      {
+        "client_id": 1,
+        "id": 1,
+        "value": "(312) 617-9823"
+      },
+      {
+        "client_id": 1,
+        "id": 2,
+        "value": "gerda23@gmail.com"
+      },
+      {
+        "client_id": 2,
+        "id": 3,
+        "value": "+15517016613"
+      },
+      {
+        "client_id": 2,
+        "id": 4,
+        "value": "velda87@yahoo.com"
+      }
+    ]
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:41:39.738Z",
+  "milliseconds": 297
+}

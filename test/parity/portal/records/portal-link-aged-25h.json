@@ -1,0 +1,33 @@
+{
+  "value": {
+    "answer": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Full authentication is required to access this resource.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "deny"
+      },
+      "status": 401
+    },
+    "clients": [
+      {
+        "id": 1,
+        "is_active": true,
+        "name": "Vivienne Jerde",
+        "token": "9553010621259",
+        "token_age_hours": 25,
+        "username": "mara82@kautzer.biz"
+      }
+    ]
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:40:25.195Z",
+  "milliseconds": 182
+}

@@ -304,6 +304,19 @@ describe('the normaliser', () => {
     expect(replaced).toStrictEqual({ 'address:*': 1 });
   });
 
+  it('replaces the address of the target inside an error text, and keeps the text around it', () => {
+    const seen = { exception: `No route found for "GET ${ADDRESS}/frontend/login"` };
+    const { value, replaced } = normalise(
+      seen,
+      { rules: [{ field: 'exception', form: 'address' }] },
+      ADDRESS,
+    );
+    expect(value).toStrictEqual({
+      exception: 'No route found for "GET <address:1>/frontend/login"',
+    });
+    expect(replaced).toStrictEqual({ 'address:exception': 1 });
+  });
+
   it('replaces an opaque random token of its field, also inside a mail link, with one number', () => {
     const seen = {
       row: { code: '12345678' },

@@ -1,0 +1,20 @@
+{
+  "value": {
+    "body": {
+      "exception": "No route found for &quot;GET <address:1>/frontend/login&quot;: Method Not Allowed (Allow: POST) (405 Method Not Allowed)"
+    },
+    "headers": {
+      "allow": "POST",
+      "cache-control": "no-cache, private",
+      "content-type": "text/html; charset=UTF-8",
+      "vary": "Accept"
+    },
+    "status": 405
+  },
+  "replaced": {
+    "address:body.exception": 1
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:41:08.463Z",
+  "milliseconds": 59
+}

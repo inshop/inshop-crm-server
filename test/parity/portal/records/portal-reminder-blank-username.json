@@ -1,0 +1,28 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/ConstraintViolationList",
+      "@type": "ConstraintViolationList",
+      "hydra:description": "username: User not found",
+      "hydra:title": "An error occurred",
+      "violations": [
+        {
+          "code": null,
+          "message": "User not found",
+          "propertyPath": "username"
+        }
+      ]
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "deny"
+    },
+    "status": 422
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-28T23:39:58.794Z",
+  "milliseconds": 38
+}

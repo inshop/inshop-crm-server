@@ -41,7 +41,7 @@ The image `.swarmloop/Dockerfile` supplies the Node.js LTS toolchain (Node.js 26
 ### States
 
 - **Token**: valid for 8 hours after it is issued, then expired.
-- **Client**: signed up (the confirmation mail is sent), then confirmed through `GET /frontend/login/{token}` (assumed; the recording proves it).
+- **Client**: the sign-up answers 500 and stores no client, and no confirmation mail is sent, since the old templates are not found under `templates/` (portal-route-api-clients-signup-collection, portal-mail-signup-confirmation). `GET /frontend/login/{token}` answers 401 for every token, so no client is confirmed through it (portal-route-api-clients-loginByToken-item).
 - Project and task statuses are dictionary rows (`project_status`, `task_status`), not states in code.
 
 ### Flow
@@ -117,7 +117,7 @@ Paths are the old API's paths. The public address puts `/api` in front of them (
 
 - Job: the client routes under `/frontend`: sign-up, sign-in, the confirmation link, password reminder, profile and token renewal. It triggers the two mails.
 - Tables: refresh_tokens.
-- Operations: POST `/frontend/signup`, POST `/frontend/login`, GET `/frontend/login/{token}`, POST `/frontend/remind/password`, GET and PUT `/frontend/profile/me`, `/frontend/token/refresh`; `/api/token/refresh` is unconfirmed (named in the old configuration, no handler); the client lookup for sign-in (called by access, no path).
+- Operations: POST `/frontend/signup`, POST `/frontend/login`, GET `/frontend/login/{token}`, POST `/frontend/remind/password`, GET and PUT `/frontend/profile/me`, `/frontend/token/refresh`; `/api/token/refresh` answers 404, as no route is registered there (portal-route-api-token-refresh); the client lookup for sign-in (called by access, no path).
 - Depends on: clients.
 
 **documents**, `src/modules/documents/`
@@ -192,4 +192,4 @@ One place per job, each under `src/shared/`; a place appears with its first file
 9. **`/docs` is generated and not compared with the old one.** 2026-12-27. Reason: the new page comes from the Swagger description, so it has no old counterpart to match.
 10. **Languages belong to dictionaries.** 2026-12-27. Reason: the language table is a list of the same shape as the other dictionaries, and the old paths list `/languages` there.
 11. **History data stays a PHP-serialized array (assumed).** 2026-12-27. Reason: the new API writes into the old history table, and old and new rows must read alike.
-12. **`/files/download/{id}` and `/api/token/refresh` are unconfirmed until the recording.** 2026-12-27. Reason: the old code seems not to route the first, and the second has no handler; only the recording shows what the old API does.
+12. **`/files/download/{id}` is unconfirmed until the recording; `/api/token/refresh` answers 404.** 2026-12-27. Reason: the old code seems not to route the first, and the recording shows that no route answers the second (portal-route-api-token-refresh).

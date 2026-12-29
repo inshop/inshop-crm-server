@@ -5,7 +5,7 @@ One place signs in and checks rights: src/shared/access. See [ARCHITECTURE.md](.
 ## Sign-in
 
 - **Admin**: `POST /login`. The lookup of the admin user is provided by accounts.
-- **Client**: `POST /frontend/login`, and `GET /frontend/login/{token}`, the link of the signup mail (assumed; the recording proves it). The lookup of the client is provided by portal.
+- **Client**: `POST /frontend/login`. `GET /frontend/login/{token}` answers 401 for every token, so the link of the signup mail does not sign a client in (portal-route-api-clients-loginByToken-item). The lookup of the client is provided by portal.
 - **Docs**: the HTTP basic sign-in of `/docs` is checked here with an admin user; src/shared/docs calls this place for it.
 - src/shared/access declares the lookup of who signs in. Accounts and portal provide it, so access imports no module.
 - Old password hashes keep working. A hash is rehashed at the next sign-in, as the rewrite method requires.
@@ -16,7 +16,7 @@ One place signs in and checks rights: src/shared/access. See [ARCHITECTURE.md](.
 - RS256 JWTs that live 8 hours, then expire.
 - The keys come from settings; the time comes from src/shared/clock.
 - `/frontend/token/refresh` renews a client's token through the `refresh_tokens` table, which portal owns.
-- `/api/token/refresh` is named in the old configuration with no handler. It is unconfirmed until the recording shows what the old API does.
+- `/api/token/refresh` answers 404: no route is registered at that path (portal-route-api-token-refresh).
 
 ## Rights
 
