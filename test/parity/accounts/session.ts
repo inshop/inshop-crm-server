@@ -3,6 +3,7 @@ import { runSql } from '../harness/database.mjs';
 import type { Rule } from '../harness/normalise.mjs';
 import { joinPath } from '../harness/values.mjs';
 import { send } from '../http.mjs';
+import { baseUrl } from '../settings.mjs';
 
 // The one shared helper of the accounts specs: it signs in, makes the accounts a scenario needs,
 // and gives the plain data and the normaliser rules of a sign-in answer. A spec adds its own rules.
@@ -14,7 +15,15 @@ const KEPT_HEADER =
   /^(content-type|cache-control|location|set-cookie|www-authenticate|access-control-.+)$/;
 
 // The refresh token as the old code makes it: 128 lowercase hex digits.
-const REFRESH_TOKEN = '[0-9a-f]{128}';
+export const REFRESH_TOKEN = '[0-9a-f]{128}';
+// The target's address as a regular expression. Its error pages print it in their text, and it is
+// whatever PARITY_URL or the target's default names, so the pattern is built from baseUrl().
+export const ADDRESS_PATTERN = baseUrl().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// The old admin asks for JSON, so an error answer is asked for as JSON too: the HTML page of the
+// dev build prints a log whose times of day move with the clock, which no rule can hold.
+export const JSON_ACCEPT = { accept: 'application/json' };
+// The stored refresh tokens, with the columns a refresh spec compares.
+export const STORED_REFRESH_TOKENS = `select username, refresh_token, valid::date::text as valid from refresh_tokens order by id`;
 
 export function signIn(username: string, password: string): Promise<Sent> {
   return send('/login', { method: 'POST', body: { username, password } });
@@ -44,6 +53,18 @@ export function loginRules(at: string): Rule[] {
 // A date-time of this field on the clock day is replaced by `<time>`.
 export function timeRule(field: string): Rule {
   return { field, form: 'time', day: clockNow().toISOString().slice(0, 10) };
+}
+
+// The rules of a user list answer at path `at`: its times on the clock day, and its password hashes.
+export function userListRules(at: string): Rule[] {
+  const member = `${at}.body.hydra:member.*`;
+  return [
+    timeRule(`${member}.createdAt`),
+    timeRule(`${member}.updatedAt`),
+    timeRule(`${member}.groups.*.createdAt`),
+    timeRule(`${member}.groups.*.updatedAt`),
+    { field: `${member}.password`, form: 'hash' },
+  ];
 }
 
 // Makes one user, one group, their link and one group_role row for each role named, in one

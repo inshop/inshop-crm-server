@@ -196,7 +196,9 @@ function formOf(rule, value, ctx, path) {
 
 // A JWT whose header and payload are JSON objects. Its claims without iat and exp, and its
 // lifetime, are kept; the token itself is replaced. A list of its claims named as unordered is
-// sorted here, at the claims' path, so the sort key and the output of the token agree.
+// sorted here, at the claims' path, so the sort key and the output of the token agree. A token is
+// numbered by its header, claims and lifetime, not by its string: two tokens of the same claims and
+// lifetime share a number, whatever clock second each was signed in.
 function tokenOf(value, ctx, path) {
   if (!JWT.test(value)) {
     return undefined;
@@ -210,9 +212,10 @@ function tokenOf(value, ctx, path) {
   const { iat, exp, ...rest } = claims;
   const lifetime = typeof iat === 'number' && typeof exp === 'number' ? exp - iat : null;
   const ordered = orderAt(rest, joinPath(path, 'claims'), ctx);
+  const rendered = { header, claims: ordered, lifetime };
   return {
-    key: value,
-    render: (number) => ({ token: `<token:${number}>`, header, claims: ordered, lifetime }),
+    key: JSON.stringify(rendered),
+    render: (number) => ({ token: `<token:${number}>`, ...rendered }),
   };
 }
 

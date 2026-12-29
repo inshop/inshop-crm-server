@@ -191,7 +191,7 @@ describe('the normaliser', () => {
   it('gives equal tokens one number and different tokens their own', () => {
     const claims = { sub: 'demo', iat: 1000, exp: 4600 };
     const { value } = normalise(
-      { a: jwt(claims, 'one'), b: jwt(claims, 'one'), c: jwt(claims, 'two') },
+      { a: jwt(claims, 'one'), b: jwt(claims, 'one'), c: jwt({ ...claims, sub: 'other' }, 'one') },
       { rules: [{ field: '*', form: 'token' }] },
       ADDRESS,
     );
