@@ -1,6 +1,7 @@
 import { randomBytes } from 'node:crypto';
 import { clockNow } from '../../test/parity/clock.mjs';
 import { listMail } from '../../test/parity/harness/mail.mjs';
+import { signIn } from '../../test/parity/harness/session.mjs';
 import { send } from '../../test/parity/http.mjs';
 import { runIn } from '../../test/parity/services.mjs';
 import { restoreSnapshot } from '../../test/parity/snapshot.mjs';
@@ -34,7 +35,7 @@ function stepsOf(state) {
       name: 'sign in as demo',
       service: 'legacy-web',
       run: async () => {
-        state.token = await signIn();
+        state.token = await signIn('demo', 'demo');
       },
     },
     {
@@ -72,17 +73,6 @@ function stepsOf(state) {
       run: timeOutAndRestart,
     },
   ];
-}
-
-async function signIn() {
-  const answer = await send('/login', {
-    method: 'POST',
-    body: { username: 'demo', password: 'demo' },
-  });
-  ensure(answer.status === 200, `POST /login answered ${String(answer.status)}`);
-  const token = answer.body?.token;
-  ensure(typeof token === 'string' && token !== '', 'the answer holds no token');
-  return token;
 }
 
 // The time a token was issued, from its iat claim. The signature is the server's to check.
