@@ -9,6 +9,9 @@ import { restoreSnapshot } from '../snapshot.mjs';
 import {
   ADDRESS_PATTERN,
   answer,
+  BCRYPT,
+  historyMark,
+  historySince,
   JSON_ACCEPT,
   loginRules,
   makeAccount,
@@ -25,8 +28,6 @@ beforeEach(async () => {
   await restoreSnapshot();
 });
 
-// The bcrypt hash that a history row's data can hold.
-const BCRYPT = '\\$2[aby]\\$\\d\\d\\$[./A-Za-z0-9]{53}';
 // The expiry that the old code writes into a refresh token's history data, day-month-year and a
 // time of day. Only the time of day is replaced, because it moves with the clock; the date stays,
 // so a write that sets another expiry day still differs.
@@ -155,14 +156,12 @@ describe('admin sign-in', () => {
     await row(
       'accounts-login-history',
       async () => {
-        const [{ max }] = await rows('select coalesce(max(id), 0) as max from history');
-        const mark = Number(max);
         // The version is the unix time of the write, shown as a time so the time rule hides it.
-        const historySince = `select action, logged_at, object_id, object_class, to_char(to_timestamp(version) at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS') as version, data, username from history where id > ${String(mark)} order by id`;
+        const since = historySince(await historyMark());
         const login = await signIn('demo', 'demo');
-        const afterSuccess = await rows(historySince);
+        const afterSuccess = await rows(since);
         const failed = await signIn('demo', 'wrong-password');
-        const afterFailure = await rows(historySince);
+        const afterFailure = await rows(since);
         return { signIn: answer(login), afterSuccess, failed: answer(failed), afterFailure };
       },
       {

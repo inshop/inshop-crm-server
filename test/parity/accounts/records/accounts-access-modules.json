@@ -1,0 +1,4625 @@
+{
+  "value": {
+    "cases": [
+      {
+        "op": "LIST",
+        "path": "/modules",
+        "resource": "modules",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "op": "LIST",
+        "path": "/modules",
+        "resource": "modules",
+        "response": {
+          "body": [
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 19,
+              "isActive": true,
+              "name": "Other",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 91,
+                  "isActive": true,
+                  "name": "Calendar",
+                  "role": "ROLE_OTHER_CALENDAR",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 90,
+                  "isActive": true,
+                  "name": "Search",
+                  "role": "ROLE_OTHER_SEARCH",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "name": "User",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 89,
+                  "isActive": true,
+                  "name": "Dashboard",
+                  "role": "ROLE_USER_DASHBOARD",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 88,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_USER_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 87,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_USER_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 86,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_USER_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 85,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_USER_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 84,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_USER_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 17,
+              "isActive": true,
+              "name": "Task status",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 83,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_TASK_STATUS_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 82,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_TASK_STATUS_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 81,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_TASK_STATUS_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 80,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_TASK_STATUS_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 79,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_TASK_STATUS_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 16,
+              "isActive": true,
+              "name": "Task",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 78,
+                  "isActive": true,
+                  "name": "Deadline",
+                  "role": "ROLE_TASK_DEADLINE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 77,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_TASK_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 76,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_TASK_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 75,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_TASK_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 74,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_TASK_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 73,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_TASK_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 15,
+              "isActive": true,
+              "name": "Role",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 72,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_ROLE_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 71,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_ROLE_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 70,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_ROLE_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 69,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_ROLE_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 68,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_ROLE_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "name": "Project type",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 67,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_PROJECT_TYPE_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 66,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_PROJECT_TYPE_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 65,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_PROJECT_TYPE_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 64,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_PROJECT_TYPE_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 63,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_PROJECT_TYPE_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "name": "Project status",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 62,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_PROJECT_STATUS_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 61,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_PROJECT_STATUS_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 60,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_PROJECT_STATUS_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 59,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_PROJECT_STATUS_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 58,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_PROJECT_STATUS_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "name": "Project",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 57,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_PROJECT_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 56,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_PROJECT_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 55,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_PROJECT_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 54,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_PROJECT_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 53,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_PROJECT_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "name": "Module",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 52,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_MODULE_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 51,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_MODULE_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 50,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_MODULE_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 49,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_MODULE_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 48,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_MODULE_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 10,
+              "isActive": true,
+              "name": "History",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 47,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_HISTORY_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "name": "Group",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 46,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_GROUP_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 45,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_GROUP_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 44,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_GROUP_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 43,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_GROUP_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 42,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_GROUP_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 8,
+              "isActive": true,
+              "name": "File",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 41,
+                  "isActive": true,
+                  "name": "Download",
+                  "role": "ROLE_FILE_DOWNLOAD",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 40,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_FILE_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 39,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_FILE_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 38,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_FILE_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 37,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_FILE_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 36,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_FILE_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "name": "Label",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 35,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_LABEL_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 34,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_LABEL_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 33,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_LABEL_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 32,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_LABEL_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 31,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_LABEL_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "name": "Document",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 30,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_DOCUMENT_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 29,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_DOCUMENT_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 28,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_DOCUMENT_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 27,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_DOCUMENT_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 26,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_DOCUMENT_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "name": "Country",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 25,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_COUNTRY_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 24,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_COUNTRY_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 23,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_COUNTRY_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 22,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_COUNTRY_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 21,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_COUNTRY_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "name": "Contact type",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 20,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_CONTACT_TYPE_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 19,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_CONTACT_TYPE_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 18,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_CONTACT_TYPE_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 17,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_CONTACT_TYPE_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 16,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_CONTACT_TYPE_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Contact",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 15,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_CONTACT_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 14,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_CONTACT_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 13,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_CONTACT_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 12,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_CONTACT_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 11,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_CONTACT_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "name": "Client",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 10,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_CLIENT_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 9,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_CLIENT_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 8,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_CLIENT_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 7,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_CLIENT_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 6,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_CLIENT_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            },
+            {
+              "createdAt": "<time>",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Address",
+              "roles": [
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 5,
+                  "isActive": true,
+                  "name": "Delete",
+                  "role": "ROLE_ADDRESS_DELETE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 4,
+                  "isActive": true,
+                  "name": "Update",
+                  "role": "ROLE_ADDRESS_UPDATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Show",
+                  "role": "ROLE_ADDRESS_SHOW",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "Create",
+                  "role": "ROLE_ADDRESS_CREATE",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                },
+                {
+                  "createdAt": "2026-01-15T12:00:00+00:00",
+                  "createdBy": null,
+                  "id": 1,
+                  "isActive": true,
+                  "name": "List",
+                  "role": "ROLE_ADDRESS_LIST",
+                  "updatedAt": "2026-01-15T12:00:00+00:00",
+                  "updatedBy": null
+                }
+              ],
+              "updatedAt": "<time>",
+              "updatedBy": null
+            }
+          ],
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json; charset=utf-8"
+          },
+          "status": 200
+        },
+        "who": "allowed"
+      },
+      {
+        "op": "SHOW",
+        "path": "/modules/20",
+        "resource": "modules",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "op": "SHOW",
+        "path": "/modules/21",
+        "resource": "modules",
+        "response": {
+          "body": {
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 21,
+            "isActive": true,
+            "name": "target21",
+            "roles": [],
+            "updatedAt": "2000-01-01T00:00:00+00:00",
+            "updatedBy": null
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json; charset=utf-8"
+          },
+          "status": 200
+        },
+        "who": "allowed"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [],
+        "op": "CREATE",
+        "path": "/modules",
+        "resource": "modules",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 22,
+            "is_active": true,
+            "name": "new-module",
+            "updated_at": "<time>"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "create",
+            "data": "a:3:{s:2:\"id\";s:2:\"22\";s:4:\"name\";s:10:\"new-module\";s:8:\"isActive\";s:3:\"yes\";}",
+            "logged_at": "<time>",
+            "object_class": "App\\Entity\\Module",
+            "object_id": "22",
+            "username": "user6@example.test",
+            "version": "<time>"
+          }
+        ],
+        "op": "CREATE",
+        "path": "/modules",
+        "resource": "modules",
+        "response": {
+          "body": {
+            "createdAt": "<time>",
+            "createdBy": "6",
+            "id": 22,
+            "isActive": true,
+            "name": "new-module",
+            "roles": [],
+            "updatedAt": "<time>",
+            "updatedBy": "6"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json; charset=utf-8",
+            "location": "/modules/22",
+            "set-cookie": "sf_redirect=%7B%22token%22%3A%22<random:1>%22%2C%22route%22%3A%22api_modules_post_collection%22%2C%22method%22%3A%22POST%22%2C%22controller%22%3A%22api_platform.action.post_collection%22%2C%22status_code%22%3A201%2C%22status_text%22%3A%22Created%22%7D; path=/; httponly; samesite=lax"
+          },
+          "status": 201
+        },
+        "who": "allowed"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 22,
+            "is_active": true,
+            "name": "new-module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 23,
+            "is_active": true,
+            "name": "target23",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 22,
+            "is_active": true,
+            "name": "new-module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 23,
+            "is_active": true,
+            "name": "target23",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [],
+        "op": "UPDATE",
+        "path": "/modules/23",
+        "resource": "modules",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 22,
+            "is_active": true,
+            "name": "new-module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 23,
+            "is_active": true,
+            "name": "target23",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 24,
+            "is_active": true,
+            "name": "changed-24",
+            "updated_at": "<time>"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 22,
+            "is_active": true,
+            "name": "new-module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 23,
+            "is_active": true,
+            "name": "target23",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 24,
+            "is_active": true,
+            "name": "target24",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "update",
+            "data": "a:1:{s:4:\"name\";s:10:\"changed-24\";}",
+            "logged_at": "<time>",
+            "object_class": "App\\Entity\\Module",
+            "object_id": "24",
+            "username": "user8@example.test",
+            "version": "<time>"
+          }
+        ],
+        "op": "UPDATE",
+        "path": "/modules/24",
+        "resource": "modules",
+        "response": {
+          "body": {
+            "createdAt": "2000-01-01T00:00:00+00:00",
+            "createdBy": null,
+            "id": 24,
+            "isActive": true,
+            "name": "changed-24",
+            "roles": [],
+            "updatedAt": "<time>",
+            "updatedBy": "8"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json; charset=utf-8"
+          },
+          "status": 200
+        },
+        "who": "allowed"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 22,
+            "is_active": true,
+            "name": "new-module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 23,
+            "is_active": true,
+            "name": "target23",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 24,
+            "is_active": true,
+            "name": "changed-24",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 25,
+            "is_active": true,
+            "name": "target25",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 22,
+            "is_active": true,
+            "name": "new-module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 23,
+            "is_active": true,
+            "name": "target23",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 24,
+            "is_active": true,
+            "name": "changed-24",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 25,
+            "is_active": true,
+            "name": "target25",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [],
+        "op": "DELETE",
+        "path": "/modules/25",
+        "resource": "modules",
+        "response": {
+          "body": {
+            "detail": "Access Denied.",
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "",
+                "line": 136,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/security-http/Firewall/ExceptionListener.php",
+                "function": "handleAccessDeniedException",
+                "line": 103,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\Security\\Http\\Firewall\\ExceptionListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/WrappedListener.php",
+                "function": "onKernelException",
+                "line": 116,
+                "namespace": "Symfony\\Component\\Security\\Http\\Firewall",
+                "short_class": "ExceptionListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Debug\\TraceableEventDispatcher"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "__invoke",
+                "line": 206,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "WrappedListener",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "array",
+                    [
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ],
+                      [
+                        "object",
+                        "Symfony\\Component\\EventDispatcher\\Debug\\WrappedListener"
+                      ]
+                    ]
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/EventDispatcher.php",
+                "function": "callListeners",
+                "line": 56,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\EventDispatcher",
+                "file": "/var/www/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php",
+                "function": "dispatch",
+                "line": 127,
+                "namespace": "Symfony\\Component\\EventDispatcher",
+                "short_class": "EventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpKernel\\Event\\ExceptionEvent"
+                  ],
+                  [
+                    "string",
+                    "kernel.exception"
+                  ]
+                ],
+                "class": "Symfony\\Component\\EventDispatcher\\Debug\\TraceableEventDispatcher",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "dispatch",
+                "line": 221,
+                "namespace": "Symfony\\Component\\EventDispatcher\\Debug",
+                "short_class": "TraceableEventDispatcher",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\Security\\Core\\Exception\\AccessDeniedException"
+                  ],
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleThrowable",
+                "line": 89,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/problem+json; charset=utf-8"
+          },
+          "status": 403
+        },
+        "who": "refused"
+      },
+      {
+        "after": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 22,
+            "is_active": true,
+            "name": "new-module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 23,
+            "is_active": true,
+            "name": "target23",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 24,
+            "is_active": true,
+            "name": "changed-24",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 25,
+            "is_active": true,
+            "name": "target25",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "before": [
+          {
+            "created_at": "<time>",
+            "id": 1,
+            "is_active": true,
+            "name": "Address",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 2,
+            "is_active": true,
+            "name": "Client",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 3,
+            "is_active": true,
+            "name": "Contact",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 4,
+            "is_active": true,
+            "name": "Contact type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 5,
+            "is_active": true,
+            "name": "Country",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 6,
+            "is_active": true,
+            "name": "Document",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 7,
+            "is_active": true,
+            "name": "Label",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 8,
+            "is_active": true,
+            "name": "File",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 9,
+            "is_active": true,
+            "name": "Group",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 10,
+            "is_active": true,
+            "name": "History",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 11,
+            "is_active": true,
+            "name": "Module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 12,
+            "is_active": true,
+            "name": "Project",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 13,
+            "is_active": true,
+            "name": "Project status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 14,
+            "is_active": true,
+            "name": "Project type",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 15,
+            "is_active": true,
+            "name": "Role",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 16,
+            "is_active": true,
+            "name": "Task",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 17,
+            "is_active": true,
+            "name": "Task status",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 18,
+            "is_active": true,
+            "name": "User",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "<time>",
+            "id": 19,
+            "is_active": true,
+            "name": "Other",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 20,
+            "is_active": true,
+            "name": "target20",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 21,
+            "is_active": true,
+            "name": "target21",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "<time>",
+            "id": 22,
+            "is_active": true,
+            "name": "new-module",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 23,
+            "is_active": true,
+            "name": "target23",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 24,
+            "is_active": true,
+            "name": "changed-24",
+            "updated_at": "<time>"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 25,
+            "is_active": true,
+            "name": "target25",
+            "updated_at": "2000-01-01T00:00:00"
+          },
+          {
+            "created_at": "2000-01-01T00:00:00",
+            "id": 26,
+            "is_active": true,
+            "name": "target26",
+            "updated_at": "2000-01-01T00:00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "remove",
+            "data": "a:1:{s:4:\"name\";s:17:\"target26 (ID: 26)\";}",
+            "logged_at": "<time>",
+            "object_class": "App\\Entity\\Module",
+            "object_id": null,
+            "username": "user10@example.test",
+            "version": "<time>"
+          }
+        ],
+        "op": "DELETE",
+        "path": "/modules/26",
+        "resource": "modules",
+        "response": {
+          "body": "",
+          "headers": {
+            "cache-control": "no-cache, private"
+          },
+          "status": 204
+        },
+        "who": "allowed"
+      }
+    ]
+  },
+  "replaced": {
+    "time:cases.*.response.body.createdAt": 1,
+    "time:cases.*.response.body.updatedAt": 2,
+    "time:cases.*.response.body.groups.*.createdAt": 0,
+    "time:cases.*.response.body.groups.*.updatedAt": 0,
+    "hash:cases.*.response.body.password": 0,
+    "time:cases.*.response.body.*.createdAt": 19,
+    "time:cases.*.response.body.*.updatedAt": 19,
+    "time:cases.*.response.body.*.groups.*.createdAt": 0,
+    "time:cases.*.response.body.*.groups.*.updatedAt": 0,
+    "hash:cases.*.response.body.*.password": 0,
+    "random:cases.*.response.body.detail": 0,
+    "random:cases.*.response.headers.set-cookie": 1,
+    "time:cases.*.before.*.created_at": 118,
+    "time:cases.*.before.*.updated_at": 120,
+    "hash:cases.*.before.*.password": 0,
+    "time:cases.*.after.*.created_at": 119,
+    "time:cases.*.after.*.updated_at": 122,
+    "hash:cases.*.after.*.password": 0,
+    "time:cases.*.history.*.logged_at": 3,
+    "time:cases.*.history.*.version": 3,
+    "random:cases.*.history.*.data": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T05:16:39.088Z",
+  "milliseconds": 7548
+}

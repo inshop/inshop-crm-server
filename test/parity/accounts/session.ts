@@ -1,5 +1,5 @@
 import { clockNow } from '../clock.mjs';
-import { runSql } from '../harness/database.mjs';
+import { rows, runSql } from '../harness/database.mjs';
 import type { Rule } from '../harness/normalise.mjs';
 import { joinPath } from '../harness/values.mjs';
 import { send } from '../http.mjs';
@@ -16,6 +16,8 @@ const KEPT_HEADER =
 
 // The refresh token as the old code makes it: 128 lowercase hex digits.
 export const REFRESH_TOKEN = '[0-9a-f]{128}';
+// The bcrypt hash that a history row's data can hold.
+export const BCRYPT = '\\$2[aby]\\$\\d\\d\\$[./A-Za-z0-9]{53}';
 // The target's address as a regular expression. Its error pages print it in their text, and it is
 // whatever PARITY_URL or the target's default names, so the pattern is built from baseUrl().
 export const ADDRESS_PATTERN = baseUrl().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -55,16 +57,32 @@ export function timeRule(field: string): Rule {
   return { field, form: 'time', day: clockNow().toISOString().slice(0, 10) };
 }
 
-// The rules of a user list answer at path `at`: its times on the clock day, and its password hashes.
-export function userListRules(at: string): Rule[] {
-  const member = `${at}.body.hydra:member.*`;
+// The rules of one user record at path `record`: its times on the clock day, its groups' times, and
+// its password hash.
+export function recordRules(record: string): Rule[] {
   return [
-    timeRule(`${member}.createdAt`),
-    timeRule(`${member}.updatedAt`),
-    timeRule(`${member}.groups.*.createdAt`),
-    timeRule(`${member}.groups.*.updatedAt`),
-    { field: `${member}.password`, form: 'hash' },
+    timeRule(`${record}.createdAt`),
+    timeRule(`${record}.updatedAt`),
+    timeRule(`${record}.groups.*.createdAt`),
+    timeRule(`${record}.groups.*.updatedAt`),
+    { field: `${record}.password`, form: 'hash' },
   ];
+}
+
+// The rules of a user list answer at path `at`: the rules of each record of its hydra:member list.
+export function userListRules(at: string): Rule[] {
+  return recordRules(`${at}.body.hydra:member.*`);
+}
+
+// The number of the newest history row, so the rows a request adds are those after it.
+export async function historyMark(): Promise<number> {
+  const [{ max }] = await rows('select coalesce(max(id), 0) as max from history');
+  return Number(max);
+}
+
+// The history rows after `mark`, with the version shown as a time.
+export function historySince(mark: number): string {
+  return `select action, logged_at, object_id, object_class, to_char(to_timestamp(version) at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS') as version, data, username from history where id > ${String(mark)} order by id`;
 }
 
 // Makes one user, one group, their link and one group_role row for each role named, in one
