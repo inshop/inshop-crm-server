@@ -20,6 +20,7 @@ export interface Exchange {
 export interface Answer {
   status?: number;
   body?: unknown;
+  headers?: Record<string, string>;
 }
 
 export interface Fake {
@@ -38,8 +39,8 @@ export async function startFake(handler: (exchange: Exchange) => Answer): Promis
       body: parseBody(await readText(request)),
     };
     exchanges.push(exchange);
-    const { status = 200, body = null } = handler(exchange);
-    response.writeHead(status, { 'content-type': 'application/json' });
+    const { status = 200, body = null, headers = {} } = handler(exchange);
+    response.writeHead(status, { 'content-type': 'application/json', ...headers });
     response.end(JSON.stringify(body));
   }
   const server = createServer((request, response) => {
