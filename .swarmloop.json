@@ -15,9 +15,9 @@
   "checks": [
     { "name": "format", "run": "npm run format", "cores": 1, "services": [] },
     { "name": "lint", "run": "npm run lint", "cores": 2, "services": [] },
-    { "name": "typecheck", "run": "npm run typecheck", "cores": 2, "services": [] },
-    { "name": "test", "run": "npm test", "cores": 4, "services": [] },
-    { "name": "build", "run": "npm run build", "cores": 2, "services": [] },
+    { "name": "typecheck", "run": "npm run typecheck", "cores": 1, "services": [] },
+    { "name": "test", "run": "npm test", "cores": 2, "services": [] },
+    { "name": "build", "run": "npm run build", "cores": 1, "services": [] },
     { "name": "boundaries", "run": "npm run boundaries", "cores": 1, "services": [] },
     { "name": "modules", "run": "npm run modules", "cores": 1, "services": [] },
     { "name": "unused", "run": "npm run unused", "cores": 1, "services": [] },
@@ -25,12 +25,34 @@
     {
       "name": "contract",
       "run": "npm run build && npm run contract",
-      "cores": 2,
+      "cores": 1,
       "services": []
     },
-    { "name": "smoke", "run": "npm run build && npm run smoke", "cores": 2, "services": [] },
-    { "name": "errors", "run": "npm run build && npm run errors", "cores": 2, "services": [] },
-    { "name": "legacy-smoke", "run": "npm run legacy-smoke", "cores": 2 },
+    { "name": "smoke", "run": "npm run build && npm run smoke", "cores": 1, "services": [] },
+    { "name": "errors", "run": "npm run build && npm run errors", "cores": 1, "services": [] },
+    {
+      "name": "legacy-smoke",
+      "run": "npm run legacy-smoke",
+      "cores": 1,
+      "paths": [
+        "compose.yaml",
+        "test/parity/legacy/",
+        "legacy-pins.json",
+        ".swarmloop.json",
+        ".swarmloop/Dockerfile",
+        "package.json",
+        "scripts/checks/legacy-smoke.mjs",
+        "scripts/checks/cli.mjs",
+        "scripts/checks/server.mjs",
+        "test/parity/clock.mjs",
+        "test/parity/http.mjs",
+        "test/parity/services.mjs",
+        "test/parity/settings.mjs",
+        "test/parity/snapshot.mjs",
+        "test/parity/snapshot.sql",
+        "test/parity/harness/mail.mjs"
+      ]
+    },
     {
       "name": "parity-dictionaries",
       "run": "npm run parity -- --dir test/parity/dictionaries",
