@@ -1,0 +1,284 @@
+{
+  "value": {
+    "rows": [
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 1,
+        "is_active": true,
+        "name": "Address",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 2,
+        "is_active": true,
+        "name": "Client",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 3,
+        "is_active": true,
+        "name": "Contact",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 4,
+        "is_active": true,
+        "name": "Contact type",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 5,
+        "is_active": true,
+        "name": "Country",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 6,
+        "is_active": true,
+        "name": "Document",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 7,
+        "is_active": true,
+        "name": "Label",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 8,
+        "is_active": true,
+        "name": "File",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 9,
+        "is_active": true,
+        "name": "Group",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 10,
+        "is_active": true,
+        "name": "History",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 11,
+        "is_active": true,
+        "name": "Module",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 12,
+        "is_active": true,
+        "name": "Project",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 13,
+        "is_active": true,
+        "name": "Project status",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 14,
+        "is_active": true,
+        "name": "Project type",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 15,
+        "is_active": true,
+        "name": "Role",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 16,
+        "is_active": true,
+        "name": "Task",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 17,
+        "is_active": true,
+        "name": "Task status",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 18,
+        "is_active": true,
+        "name": "User",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 19,
+        "is_active": true,
+        "name": "Other",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": "1",
+        "id": 20,
+        "is_active": true,
+        "name": "Scenario module renamed",
+        "updated_at": "<time>",
+        "updated_by": "1"
+      }
+    ],
+    "statuses": [
+      {
+        "label": "create module A",
+        "status": 201
+      },
+      {
+        "label": "create module C",
+        "status": 201
+      },
+      {
+        "label": "create role A",
+        "status": 201
+      },
+      {
+        "label": "create role B",
+        "status": 201
+      },
+      {
+        "label": "create role C",
+        "status": 201
+      },
+      {
+        "label": "create group A",
+        "status": 201
+      },
+      {
+        "label": "create group B",
+        "status": 201
+      },
+      {
+        "label": "rename module A",
+        "status": 200
+      },
+      {
+        "label": "rename role A",
+        "status": 200
+      },
+      {
+        "label": "remove role B from group A",
+        "status": 200
+      },
+      {
+        "label": "link user A to groups A and B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user C",
+        "status": 200
+      },
+      {
+        "label": "rename group D",
+        "status": 200
+      },
+      {
+        "label": "delete user B without groups",
+        "status": 204
+      },
+      {
+        "label": "delete user C without groups",
+        "status": 204
+      },
+      {
+        "label": "delete module C without roles",
+        "status": 204
+      },
+      {
+        "label": "delete role C in group B",
+        "status": 204
+      },
+      {
+        "label": "delete group D with user D and no roles",
+        "status": 204
+      },
+      {
+        "label": "delete user A with groups",
+        "status": 500
+      },
+      {
+        "label": "delete group A with roles",
+        "status": 500
+      },
+      {
+        "label": "delete module A with roles",
+        "status": 500
+      }
+    ]
+  },
+  "replaced": {
+    "hash:rows.*.password": 0,
+    "time:rows.*.created_at": 20,
+    "time:rows.*.updated_at": 1
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:07:29.315Z",
+  "milliseconds": 2276
+}

@@ -1,0 +1,158 @@
+{
+  "value": {
+    "rows": [
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 1,
+        "is_active": true,
+        "name": "Demo",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 2,
+        "is_active": true,
+        "name": "group2",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 3,
+        "is_active": true,
+        "name": "group3",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 4,
+        "is_active": true,
+        "name": "group4",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": "1",
+        "id": 6,
+        "is_active": true,
+        "name": "Scenario group",
+        "updated_at": "<time>",
+        "updated_by": "1"
+      },
+      {
+        "created_at": "<time>",
+        "created_by": "1",
+        "id": 7,
+        "is_active": true,
+        "name": "Scenario roles group",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": "1"
+      }
+    ],
+    "statuses": [
+      {
+        "label": "create module A",
+        "status": 201
+      },
+      {
+        "label": "create module C",
+        "status": 201
+      },
+      {
+        "label": "create role A",
+        "status": 201
+      },
+      {
+        "label": "create role B",
+        "status": 201
+      },
+      {
+        "label": "create role C",
+        "status": 201
+      },
+      {
+        "label": "create group A",
+        "status": 201
+      },
+      {
+        "label": "create group B",
+        "status": 201
+      },
+      {
+        "label": "rename module A",
+        "status": 200
+      },
+      {
+        "label": "rename role A",
+        "status": 200
+      },
+      {
+        "label": "remove role B from group A",
+        "status": 200
+      },
+      {
+        "label": "link user A to groups A and B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user C",
+        "status": 200
+      },
+      {
+        "label": "rename group D",
+        "status": 200
+      },
+      {
+        "label": "delete user B without groups",
+        "status": 204
+      },
+      {
+        "label": "delete user C without groups",
+        "status": 204
+      },
+      {
+        "label": "delete module C without roles",
+        "status": 204
+      },
+      {
+        "label": "delete role C in group B",
+        "status": 204
+      },
+      {
+        "label": "delete group D with user D and no roles",
+        "status": 204
+      },
+      {
+        "label": "delete user A with groups",
+        "status": 500
+      },
+      {
+        "label": "delete group A with roles",
+        "status": 500
+      },
+      {
+        "label": "delete module A with roles",
+        "status": 500
+      }
+    ]
+  },
+  "replaced": {
+    "hash:rows.*.password": 0,
+    "time:rows.*.created_at": 6,
+    "time:rows.*.updated_at": 1
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:07:23.616Z",
+  "milliseconds": 2445
+}
