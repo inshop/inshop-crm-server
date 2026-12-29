@@ -1,0 +1,277 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/Project",
+      "@id": "/projects",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/projects/44",
+          "@type": "Project",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "<random:1>",
+          "createdBy": null,
+          "description": null,
+          "documents": [],
+          "id": 44,
+          "isActive": true,
+          "name": "Shared name",
+          "status": {
+            "@id": "/project_statuses/3",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T10:26:45+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Closed",
+            "updatedAt": "2018-06-17T10:27:48+00:00",
+            "updatedBy": null
+          },
+          "tasks": [],
+          "type": {
+            "@id": "/project_types/3",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 3,
+            "isActive": true,
+            "name": "Other",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "<random:2>",
+          "updatedBy": null
+        },
+        {
+          "@id": "/projects/45",
+          "@type": "Project",
+          "client": {
+            "@id": "/clients/2",
+            "@type": "Client",
+            "createdAt": "2026-01-03T13:02:22+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Timmothy Labadie",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "<random:3>",
+          "createdBy": null,
+          "description": null,
+          "documents": [],
+          "id": 45,
+          "isActive": true,
+          "name": "Shared name",
+          "status": {
+            "@id": "/project_statuses/1",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T10:46:22+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "Open",
+            "updatedAt": "2018-06-17T10:46:22+00:00",
+            "updatedBy": "admin"
+          },
+          "tasks": [],
+          "type": {
+            "@id": "/project_types/1",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "Internal",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "<random:4>",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "type.id",
+            "required": false,
+            "variable": "type.id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "type.id",
+            "required": false,
+            "variable": "type.id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client.name",
+            "required": false,
+            "variable": "client.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "order[status.id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "type.id",
+            "required": false,
+            "variable": "order[type.id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client.name",
+            "required": false,
+            "variable": "order[client.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/projects{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,status.id,status.id[],type.id,type.id[],client.name,order[id],order[name],order[status.id],order[type.id],order[client.name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 2,
+      "hydra:view": {
+        "@id": "/projects?name=shared&order%5Bname%5D=asc&pagination=false",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "link": "<<random:5>/docs.jsonld>; rel=\"<random:6>/ns/hydra/core#apiDocumentation\"",
+      "vary": "Accept"
+    },
+    "status": 200
+  },
+  "replaced": {
+    "random:body.createdAt": 0,
+    "random:body.updatedAt": 0,
+    "random:body.hydra:member.*.createdAt": 2,
+    "random:body.hydra:member.*.updatedAt": 2,
+    "random:rows.project.*.created_at": 0,
+    "random:rows.project.*.updated_at": 0,
+    "random:rows.task.*.created_at": 0,
+    "random:rows.task.*.updated_at": 0,
+    "address:headers.location": 0,
+    "random:headers.link": 2
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:59:57.095Z",
+  "milliseconds": 91
+}

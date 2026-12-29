@@ -1,0 +1,236 @@
+{
+  "value": {
+    "changed": {
+      "body": {
+        "@context": "/contexts/Project",
+        "@id": "/projects/1",
+        "@type": "Project",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Vivienne Jerde",
+          "updatedBy": null
+        },
+        "createdBy": null,
+        "description": "Recorded for the parity suite",
+        "documents": [],
+        "id": 1,
+        "isActive": true,
+        "name": "Work spec renamed",
+        "status": {
+          "@id": "/project_statuses/1",
+          "@type": "ProjectStatus",
+          "createdBy": "admin",
+          "id": 1,
+          "isActive": true,
+          "name": "Open",
+          "updatedBy": "admin"
+        },
+        "tasks": [
+          {
+            "@id": "/tasks/3",
+            "@type": "Task",
+            "assignee": {
+              "@id": "/users/1",
+              "@type": "User",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "London Renner",
+              "updatedBy": null
+            },
+            "createdBy": null,
+            "deadline": "2025-12-25T00:00:00+00:00",
+            "description": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Newton Wolf",
+            "status": {
+              "@id": "/task_statuses/1",
+              "@type": "TaskStatus",
+              "createdBy": "admin",
+              "id": 1,
+              "isActive": true,
+              "name": "To do",
+              "updatedBy": "admin"
+            },
+            "timeEstimated": 28,
+            "timeSpent": 28,
+            "updatedBy": null
+          },
+          {
+            "@id": "/tasks/2",
+            "@type": "Task",
+            "assignee": {
+              "@id": "/users/1",
+              "@type": "User",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "London Renner",
+              "updatedBy": null
+            },
+            "createdBy": null,
+            "deadline": "2026-01-15T00:00:00+00:00",
+            "description": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Osvaldo Ward",
+            "status": {
+              "@id": "/task_statuses/3",
+              "@type": "TaskStatus",
+              "createdBy": "admin",
+              "id": 3,
+              "isActive": true,
+              "name": "Done",
+              "updatedBy": "admin"
+            },
+            "timeEstimated": 22,
+            "timeSpent": 16,
+            "updatedBy": null
+          },
+          {
+            "@id": "/tasks/1",
+            "@type": "Task",
+            "assignee": {
+              "@id": "/users/1",
+              "@type": "User",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "London Renner",
+              "updatedBy": null
+            },
+            "createdBy": null,
+            "deadline": "2026-01-29T00:00:00+00:00",
+            "description": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Miracle Greenfelder V",
+            "status": {
+              "@id": "/task_statuses/2",
+              "@type": "TaskStatus",
+              "createdBy": "admin",
+              "id": 2,
+              "isActive": true,
+              "name": "In progress",
+              "updatedBy": "admin"
+            },
+            "timeEstimated": 18,
+            "timeSpent": 17,
+            "updatedBy": null
+          }
+        ],
+        "type": {
+          "@id": "/project_types/1",
+          "@type": "ProjectType",
+          "createdBy": "admin",
+          "id": 1,
+          "isActive": true,
+          "name": "Internal",
+          "updatedBy": null
+        },
+        "updatedBy": "2"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "link": "<<random:1>/docs.jsonld>; rel=\"<random:2>/ns/hydra/core#apiDocumentation\"",
+        "vary": "Accept"
+      },
+      "status": 200
+    },
+    "created": {
+      "body": {
+        "@context": "/contexts/Project",
+        "@id": "/projects/31",
+        "@type": "Project",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Vivienne Jerde",
+          "updatedBy": null
+        },
+        "createdBy": "2",
+        "description": "Recorded for the parity suite",
+        "documents": [],
+        "id": 31,
+        "isActive": true,
+        "name": "Work spec project",
+        "status": {
+          "@id": "/project_statuses/1",
+          "@type": "ProjectStatus",
+          "createdBy": "admin",
+          "id": 1,
+          "isActive": true,
+          "name": "Open",
+          "updatedBy": "admin"
+        },
+        "tasks": [],
+        "type": {
+          "@id": "/project_types/1",
+          "@type": "ProjectType",
+          "createdBy": "admin",
+          "id": 1,
+          "isActive": true,
+          "name": "Internal",
+          "updatedBy": null
+        },
+        "updatedBy": "2"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "link": "<<random:1>/docs.jsonld>; rel=\"<random:2>/ns/hydra/core#apiDocumentation\"",
+        "location": "/projects/31",
+        "vary": "Accept"
+      },
+      "status": 201
+    },
+    "refused": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Can not remove entity",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "link": "<<random:1>/docs.jsonld>; rel=\"<random:2>/ns/hydra/core#apiDocumentation\""
+      },
+      "rows": {
+        "project_document": [
+          {
+            "document_id": 91,
+            "project_id": 900
+          }
+        ]
+      },
+      "status": 500
+    }
+  },
+  "replaced": {
+    "random:body.createdAt": 0,
+    "random:body.updatedAt": 0,
+    "random:body.hydra:member.*.createdAt": 0,
+    "random:body.hydra:member.*.updatedAt": 0,
+    "random:rows.project.*.created_at": 0,
+    "random:rows.project.*.updated_at": 0,
+    "random:rows.task.*.created_at": 0,
+    "random:rows.task.*.updated_at": 0,
+    "address:headers.location": 0,
+    "random:headers.link": 0,
+    "address:*.headers.location": 0,
+    "random:*.headers.link": 6
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:59:26.932Z",
+  "milliseconds": 233
+}
