@@ -226,6 +226,37 @@ describe('send', () => {
     });
     expect(web.exchanges.at(0)?.headers.authorization).toBe('Bearer abc');
   });
+
+  it('sends the added headers, and they override the ones send sets in any case', async () => {
+    const web = await serve(() => ({ body: {} }));
+    process.env.PARITY_URL = web.url;
+
+    await send('/login', {
+      method: 'POST',
+      body: { username: 'demo' },
+      token: 'abc',
+      headers: { Authorization: 'Bearer xyz', 'X-Trace': 'trace-1', 'Content-Type': 'text/plain' },
+    });
+
+    const headers = web.exchanges.at(0)?.headers;
+    expect(headers?.authorization).toBe('Bearer xyz');
+    expect(headers?.['x-trace']).toBe('trace-1');
+    expect(headers?.['content-type']).toBe('text/plain');
+  });
+
+  it('sends a raw body as it is, in place of the JSON of body', async () => {
+    const web = await serve(() => ({ body: {} }));
+    process.env.PARITY_URL = web.url;
+
+    await send('/login', {
+      method: 'POST',
+      body: { username: 'demo' },
+      rawBody: 'username=demo&password=',
+    });
+
+    expect(web.exchanges.at(0)?.body).toBe('username=demo&password=');
+    expect(web.exchanges.at(0)?.headers['content-type']).toBe('application/json');
+  });
 });
 
 describe('clockNow', () => {
