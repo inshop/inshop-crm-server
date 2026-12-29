@@ -22,6 +22,25 @@ const AREAS = [
   'platform',
 ];
 const SERVICES = ['legacy-db', 'legacy-php', 'legacy-web', 'legacy-mail'];
+// The files that define the old system and the script that proves it, with what the script imports.
+const LEGACY_SMOKE_PATHS = [
+  'compose.yaml',
+  'test/parity/legacy/',
+  'legacy-pins.json',
+  '.swarmloop.json',
+  '.swarmloop/Dockerfile',
+  'package.json',
+  'scripts/checks/legacy-smoke.mjs',
+  'scripts/checks/cli.mjs',
+  'scripts/checks/server.mjs',
+  'test/parity/clock.mjs',
+  'test/parity/http.mjs',
+  'test/parity/services.mjs',
+  'test/parity/settings.mjs',
+  'test/parity/snapshot.mjs',
+  'test/parity/snapshot.sql',
+  'test/parity/harness/mail.mjs',
+];
 
 interface Check {
   name: string;
@@ -129,6 +148,13 @@ describe('needsServices', () => {
 
   it('needs none for an entry with an empty list', () => {
     expect(needsServices({ name: 'legacy-entry', services: [] })).toBe(false);
+  });
+});
+
+describe('the legacy-smoke check', () => {
+  it('lists every file that defines the old system and the script, so none of them can drop out of its paths', () => {
+    const entry = checks.find((check) => check.name === 'legacy-smoke');
+    expect(entry?.paths).toEqual(expect.arrayContaining(LEGACY_SMOKE_PATHS));
   });
 });
 
