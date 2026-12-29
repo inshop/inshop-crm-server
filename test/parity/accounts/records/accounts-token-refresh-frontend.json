@@ -1,0 +1,2139 @@
+{
+  "value": {
+    "expired": {
+      "refresh": [
+        {
+          "body": {
+            "class": "InvalidArgumentException",
+            "detail": "The controller for URI \"/frontend/token/refresh\" is not callable: Controller \"gesdinet.jwtrefreshtoken:refresh\" does neither exist as service nor as class.",
+            "status": 500,
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/ControllerResolver.php",
+                "function": "",
+                "line": 76,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\ControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/TraceableControllerResolver.php",
+                "function": "getController",
+                "line": 36,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "ControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\TraceableControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "getController",
+                "line": 146,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "TraceableControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleRaw",
+                "line": 74,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json"
+          },
+          "status": 500
+        }
+      ],
+      "rows": [
+        {
+          "refresh_token": "<random:1>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:2>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:3>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:4>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:5>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:6>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:7>",
+          "username": "1",
+          "valid": "2000-01-01"
+        }
+      ],
+      "signIn": {
+        "body": {
+          "email": "demo",
+          "language": "en",
+          "name": "London Renner",
+          "refresh_token": "<random:7>",
+          "roles": [
+            "ROLE_ADDRESS_CREATE",
+            "ROLE_ADDRESS_DELETE",
+            "ROLE_ADDRESS_LIST",
+            "ROLE_ADDRESS_SHOW",
+            "ROLE_ADDRESS_UPDATE",
+            "ROLE_CLIENT_CREATE",
+            "ROLE_CLIENT_DELETE",
+            "ROLE_CLIENT_LIST",
+            "ROLE_CLIENT_SHOW",
+            "ROLE_CLIENT_UPDATE",
+            "ROLE_CONTACT_CREATE",
+            "ROLE_CONTACT_DELETE",
+            "ROLE_CONTACT_LIST",
+            "ROLE_CONTACT_SHOW",
+            "ROLE_CONTACT_TYPE_CREATE",
+            "ROLE_CONTACT_TYPE_DELETE",
+            "ROLE_CONTACT_TYPE_LIST",
+            "ROLE_CONTACT_TYPE_SHOW",
+            "ROLE_CONTACT_TYPE_UPDATE",
+            "ROLE_CONTACT_UPDATE",
+            "ROLE_COUNTRY_CREATE",
+            "ROLE_COUNTRY_DELETE",
+            "ROLE_COUNTRY_LIST",
+            "ROLE_COUNTRY_SHOW",
+            "ROLE_COUNTRY_UPDATE",
+            "ROLE_DOCUMENT_CREATE",
+            "ROLE_DOCUMENT_DELETE",
+            "ROLE_DOCUMENT_LIST",
+            "ROLE_DOCUMENT_SHOW",
+            "ROLE_DOCUMENT_UPDATE",
+            "ROLE_FILE_CREATE",
+            "ROLE_FILE_DELETE",
+            "ROLE_FILE_DOWNLOAD",
+            "ROLE_FILE_LIST",
+            "ROLE_FILE_SHOW",
+            "ROLE_FILE_UPDATE",
+            "ROLE_GROUP_CREATE",
+            "ROLE_GROUP_DELETE",
+            "ROLE_GROUP_LIST",
+            "ROLE_GROUP_SHOW",
+            "ROLE_GROUP_UPDATE",
+            "ROLE_HISTORY_LIST",
+            "ROLE_LABEL_CREATE",
+            "ROLE_LABEL_DELETE",
+            "ROLE_LABEL_LIST",
+            "ROLE_LABEL_SHOW",
+            "ROLE_LABEL_UPDATE",
+            "ROLE_MODULE_CREATE",
+            "ROLE_MODULE_DELETE",
+            "ROLE_MODULE_LIST",
+            "ROLE_MODULE_SHOW",
+            "ROLE_MODULE_UPDATE",
+            "ROLE_OTHER_CALENDAR",
+            "ROLE_OTHER_SEARCH",
+            "ROLE_PROJECT_CREATE",
+            "ROLE_PROJECT_DELETE",
+            "ROLE_PROJECT_LIST",
+            "ROLE_PROJECT_SHOW",
+            "ROLE_PROJECT_STATUS_CREATE",
+            "ROLE_PROJECT_STATUS_DELETE",
+            "ROLE_PROJECT_STATUS_LIST",
+            "ROLE_PROJECT_STATUS_SHOW",
+            "ROLE_PROJECT_STATUS_UPDATE",
+            "ROLE_PROJECT_TYPE_CREATE",
+            "ROLE_PROJECT_TYPE_DELETE",
+            "ROLE_PROJECT_TYPE_LIST",
+            "ROLE_PROJECT_TYPE_SHOW",
+            "ROLE_PROJECT_TYPE_UPDATE",
+            "ROLE_PROJECT_UPDATE",
+            "ROLE_ROLE_CREATE",
+            "ROLE_ROLE_DELETE",
+            "ROLE_ROLE_LIST",
+            "ROLE_ROLE_SHOW",
+            "ROLE_ROLE_UPDATE",
+            "ROLE_TASK_CREATE",
+            "ROLE_TASK_DEADLINE",
+            "ROLE_TASK_DELETE",
+            "ROLE_TASK_LIST",
+            "ROLE_TASK_SHOW",
+            "ROLE_TASK_STATUS_CREATE",
+            "ROLE_TASK_STATUS_DELETE",
+            "ROLE_TASK_STATUS_LIST",
+            "ROLE_TASK_STATUS_SHOW",
+            "ROLE_TASK_STATUS_UPDATE",
+            "ROLE_TASK_UPDATE",
+            "ROLE_USER",
+            "ROLE_USER_CREATE",
+            "ROLE_USER_DASHBOARD",
+            "ROLE_USER_DELETE",
+            "ROLE_USER_LIST",
+            "ROLE_USER_SHOW",
+            "ROLE_USER_UPDATE"
+          ],
+          "token": {
+            "token": "<token:1>",
+            "header": {
+              "typ": "JWT",
+              "alg": "RS256"
+            },
+            "claims": {
+              "roles": [],
+              "username": "demo",
+              "name": "London Renner"
+            },
+            "lifetime": 28800
+          }
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json"
+        },
+        "status": 200
+      }
+    },
+    "none": {
+      "refresh": [
+        {
+          "body": {
+            "class": "InvalidArgumentException",
+            "detail": "The controller for URI \"/frontend/token/refresh\" is not callable: Controller \"gesdinet.jwtrefreshtoken:refresh\" does neither exist as service nor as class.",
+            "status": 500,
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/ControllerResolver.php",
+                "function": "",
+                "line": 76,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\ControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/TraceableControllerResolver.php",
+                "function": "getController",
+                "line": 36,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "ControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\TraceableControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "getController",
+                "line": 146,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "TraceableControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleRaw",
+                "line": 74,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json"
+          },
+          "status": 500
+        }
+      ],
+      "rows": [
+        {
+          "refresh_token": "<random:1>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:2>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:3>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:4>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:5>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:6>",
+          "username": "1",
+          "valid": "2026-01-15"
+        }
+      ],
+      "signIn": {
+        "body": {
+          "email": "demo",
+          "language": "en",
+          "name": "London Renner",
+          "refresh_token": "<random:6>",
+          "roles": [
+            "ROLE_ADDRESS_CREATE",
+            "ROLE_ADDRESS_DELETE",
+            "ROLE_ADDRESS_LIST",
+            "ROLE_ADDRESS_SHOW",
+            "ROLE_ADDRESS_UPDATE",
+            "ROLE_CLIENT_CREATE",
+            "ROLE_CLIENT_DELETE",
+            "ROLE_CLIENT_LIST",
+            "ROLE_CLIENT_SHOW",
+            "ROLE_CLIENT_UPDATE",
+            "ROLE_CONTACT_CREATE",
+            "ROLE_CONTACT_DELETE",
+            "ROLE_CONTACT_LIST",
+            "ROLE_CONTACT_SHOW",
+            "ROLE_CONTACT_TYPE_CREATE",
+            "ROLE_CONTACT_TYPE_DELETE",
+            "ROLE_CONTACT_TYPE_LIST",
+            "ROLE_CONTACT_TYPE_SHOW",
+            "ROLE_CONTACT_TYPE_UPDATE",
+            "ROLE_CONTACT_UPDATE",
+            "ROLE_COUNTRY_CREATE",
+            "ROLE_COUNTRY_DELETE",
+            "ROLE_COUNTRY_LIST",
+            "ROLE_COUNTRY_SHOW",
+            "ROLE_COUNTRY_UPDATE",
+            "ROLE_DOCUMENT_CREATE",
+            "ROLE_DOCUMENT_DELETE",
+            "ROLE_DOCUMENT_LIST",
+            "ROLE_DOCUMENT_SHOW",
+            "ROLE_DOCUMENT_UPDATE",
+            "ROLE_FILE_CREATE",
+            "ROLE_FILE_DELETE",
+            "ROLE_FILE_DOWNLOAD",
+            "ROLE_FILE_LIST",
+            "ROLE_FILE_SHOW",
+            "ROLE_FILE_UPDATE",
+            "ROLE_GROUP_CREATE",
+            "ROLE_GROUP_DELETE",
+            "ROLE_GROUP_LIST",
+            "ROLE_GROUP_SHOW",
+            "ROLE_GROUP_UPDATE",
+            "ROLE_HISTORY_LIST",
+            "ROLE_LABEL_CREATE",
+            "ROLE_LABEL_DELETE",
+            "ROLE_LABEL_LIST",
+            "ROLE_LABEL_SHOW",
+            "ROLE_LABEL_UPDATE",
+            "ROLE_MODULE_CREATE",
+            "ROLE_MODULE_DELETE",
+            "ROLE_MODULE_LIST",
+            "ROLE_MODULE_SHOW",
+            "ROLE_MODULE_UPDATE",
+            "ROLE_OTHER_CALENDAR",
+            "ROLE_OTHER_SEARCH",
+            "ROLE_PROJECT_CREATE",
+            "ROLE_PROJECT_DELETE",
+            "ROLE_PROJECT_LIST",
+            "ROLE_PROJECT_SHOW",
+            "ROLE_PROJECT_STATUS_CREATE",
+            "ROLE_PROJECT_STATUS_DELETE",
+            "ROLE_PROJECT_STATUS_LIST",
+            "ROLE_PROJECT_STATUS_SHOW",
+            "ROLE_PROJECT_STATUS_UPDATE",
+            "ROLE_PROJECT_TYPE_CREATE",
+            "ROLE_PROJECT_TYPE_DELETE",
+            "ROLE_PROJECT_TYPE_LIST",
+            "ROLE_PROJECT_TYPE_SHOW",
+            "ROLE_PROJECT_TYPE_UPDATE",
+            "ROLE_PROJECT_UPDATE",
+            "ROLE_ROLE_CREATE",
+            "ROLE_ROLE_DELETE",
+            "ROLE_ROLE_LIST",
+            "ROLE_ROLE_SHOW",
+            "ROLE_ROLE_UPDATE",
+            "ROLE_TASK_CREATE",
+            "ROLE_TASK_DEADLINE",
+            "ROLE_TASK_DELETE",
+            "ROLE_TASK_LIST",
+            "ROLE_TASK_SHOW",
+            "ROLE_TASK_STATUS_CREATE",
+            "ROLE_TASK_STATUS_DELETE",
+            "ROLE_TASK_STATUS_LIST",
+            "ROLE_TASK_STATUS_SHOW",
+            "ROLE_TASK_STATUS_UPDATE",
+            "ROLE_TASK_UPDATE",
+            "ROLE_USER",
+            "ROLE_USER_CREATE",
+            "ROLE_USER_DASHBOARD",
+            "ROLE_USER_DELETE",
+            "ROLE_USER_LIST",
+            "ROLE_USER_SHOW",
+            "ROLE_USER_UPDATE"
+          ],
+          "token": {
+            "token": "<token:1>",
+            "header": {
+              "typ": "JWT",
+              "alg": "RS256"
+            },
+            "claims": {
+              "roles": [],
+              "username": "demo",
+              "name": "London Renner"
+            },
+            "lifetime": 28800
+          }
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json"
+        },
+        "status": 200
+      }
+    },
+    "reused": {
+      "refresh": [
+        {
+          "body": {
+            "class": "InvalidArgumentException",
+            "detail": "The controller for URI \"/frontend/token/refresh\" is not callable: Controller \"gesdinet.jwtrefreshtoken:refresh\" does neither exist as service nor as class.",
+            "status": 500,
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/ControllerResolver.php",
+                "function": "",
+                "line": 76,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\ControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/TraceableControllerResolver.php",
+                "function": "getController",
+                "line": 36,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "ControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\TraceableControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "getController",
+                "line": 146,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "TraceableControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleRaw",
+                "line": 74,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json"
+          },
+          "status": 500
+        },
+        {
+          "body": {
+            "class": "InvalidArgumentException",
+            "detail": "The controller for URI \"/frontend/token/refresh\" is not callable: Controller \"gesdinet.jwtrefreshtoken:refresh\" does neither exist as service nor as class.",
+            "status": 500,
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/ControllerResolver.php",
+                "function": "",
+                "line": 76,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\ControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/TraceableControllerResolver.php",
+                "function": "getController",
+                "line": 36,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "ControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\TraceableControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "getController",
+                "line": 146,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "TraceableControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleRaw",
+                "line": 74,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json"
+          },
+          "status": 500
+        }
+      ],
+      "rows": [
+        {
+          "refresh_token": "<random:1>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:2>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:3>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:4>",
+          "username": "1",
+          "valid": "2026-01-15"
+        }
+      ],
+      "signIn": {
+        "body": {
+          "email": "demo",
+          "language": "en",
+          "name": "London Renner",
+          "refresh_token": "<random:4>",
+          "roles": [
+            "ROLE_ADDRESS_CREATE",
+            "ROLE_ADDRESS_DELETE",
+            "ROLE_ADDRESS_LIST",
+            "ROLE_ADDRESS_SHOW",
+            "ROLE_ADDRESS_UPDATE",
+            "ROLE_CLIENT_CREATE",
+            "ROLE_CLIENT_DELETE",
+            "ROLE_CLIENT_LIST",
+            "ROLE_CLIENT_SHOW",
+            "ROLE_CLIENT_UPDATE",
+            "ROLE_CONTACT_CREATE",
+            "ROLE_CONTACT_DELETE",
+            "ROLE_CONTACT_LIST",
+            "ROLE_CONTACT_SHOW",
+            "ROLE_CONTACT_TYPE_CREATE",
+            "ROLE_CONTACT_TYPE_DELETE",
+            "ROLE_CONTACT_TYPE_LIST",
+            "ROLE_CONTACT_TYPE_SHOW",
+            "ROLE_CONTACT_TYPE_UPDATE",
+            "ROLE_CONTACT_UPDATE",
+            "ROLE_COUNTRY_CREATE",
+            "ROLE_COUNTRY_DELETE",
+            "ROLE_COUNTRY_LIST",
+            "ROLE_COUNTRY_SHOW",
+            "ROLE_COUNTRY_UPDATE",
+            "ROLE_DOCUMENT_CREATE",
+            "ROLE_DOCUMENT_DELETE",
+            "ROLE_DOCUMENT_LIST",
+            "ROLE_DOCUMENT_SHOW",
+            "ROLE_DOCUMENT_UPDATE",
+            "ROLE_FILE_CREATE",
+            "ROLE_FILE_DELETE",
+            "ROLE_FILE_DOWNLOAD",
+            "ROLE_FILE_LIST",
+            "ROLE_FILE_SHOW",
+            "ROLE_FILE_UPDATE",
+            "ROLE_GROUP_CREATE",
+            "ROLE_GROUP_DELETE",
+            "ROLE_GROUP_LIST",
+            "ROLE_GROUP_SHOW",
+            "ROLE_GROUP_UPDATE",
+            "ROLE_HISTORY_LIST",
+            "ROLE_LABEL_CREATE",
+            "ROLE_LABEL_DELETE",
+            "ROLE_LABEL_LIST",
+            "ROLE_LABEL_SHOW",
+            "ROLE_LABEL_UPDATE",
+            "ROLE_MODULE_CREATE",
+            "ROLE_MODULE_DELETE",
+            "ROLE_MODULE_LIST",
+            "ROLE_MODULE_SHOW",
+            "ROLE_MODULE_UPDATE",
+            "ROLE_OTHER_CALENDAR",
+            "ROLE_OTHER_SEARCH",
+            "ROLE_PROJECT_CREATE",
+            "ROLE_PROJECT_DELETE",
+            "ROLE_PROJECT_LIST",
+            "ROLE_PROJECT_SHOW",
+            "ROLE_PROJECT_STATUS_CREATE",
+            "ROLE_PROJECT_STATUS_DELETE",
+            "ROLE_PROJECT_STATUS_LIST",
+            "ROLE_PROJECT_STATUS_SHOW",
+            "ROLE_PROJECT_STATUS_UPDATE",
+            "ROLE_PROJECT_TYPE_CREATE",
+            "ROLE_PROJECT_TYPE_DELETE",
+            "ROLE_PROJECT_TYPE_LIST",
+            "ROLE_PROJECT_TYPE_SHOW",
+            "ROLE_PROJECT_TYPE_UPDATE",
+            "ROLE_PROJECT_UPDATE",
+            "ROLE_ROLE_CREATE",
+            "ROLE_ROLE_DELETE",
+            "ROLE_ROLE_LIST",
+            "ROLE_ROLE_SHOW",
+            "ROLE_ROLE_UPDATE",
+            "ROLE_TASK_CREATE",
+            "ROLE_TASK_DEADLINE",
+            "ROLE_TASK_DELETE",
+            "ROLE_TASK_LIST",
+            "ROLE_TASK_SHOW",
+            "ROLE_TASK_STATUS_CREATE",
+            "ROLE_TASK_STATUS_DELETE",
+            "ROLE_TASK_STATUS_LIST",
+            "ROLE_TASK_STATUS_SHOW",
+            "ROLE_TASK_STATUS_UPDATE",
+            "ROLE_TASK_UPDATE",
+            "ROLE_USER",
+            "ROLE_USER_CREATE",
+            "ROLE_USER_DASHBOARD",
+            "ROLE_USER_DELETE",
+            "ROLE_USER_LIST",
+            "ROLE_USER_SHOW",
+            "ROLE_USER_UPDATE"
+          ],
+          "token": {
+            "token": "<token:1>",
+            "header": {
+              "typ": "JWT",
+              "alg": "RS256"
+            },
+            "claims": {
+              "roles": [],
+              "username": "demo",
+              "name": "London Renner"
+            },
+            "lifetime": 28800
+          }
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json"
+        },
+        "status": 200
+      }
+    },
+    "unknown": {
+      "refresh": [
+        {
+          "body": {
+            "class": "InvalidArgumentException",
+            "detail": "The controller for URI \"/frontend/token/refresh\" is not callable: Controller \"gesdinet.jwtrefreshtoken:refresh\" does neither exist as service nor as class.",
+            "status": 500,
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/ControllerResolver.php",
+                "function": "",
+                "line": 76,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\ControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/TraceableControllerResolver.php",
+                "function": "getController",
+                "line": 36,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "ControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\TraceableControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "getController",
+                "line": 146,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "TraceableControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleRaw",
+                "line": 74,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json"
+          },
+          "status": 500
+        }
+      ],
+      "rows": [
+        {
+          "refresh_token": "<random:1>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:2>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:3>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:4>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:5>",
+          "username": "1",
+          "valid": "2026-01-15"
+        }
+      ],
+      "signIn": {
+        "body": {
+          "email": "demo",
+          "language": "en",
+          "name": "London Renner",
+          "refresh_token": "<random:5>",
+          "roles": [
+            "ROLE_ADDRESS_CREATE",
+            "ROLE_ADDRESS_DELETE",
+            "ROLE_ADDRESS_LIST",
+            "ROLE_ADDRESS_SHOW",
+            "ROLE_ADDRESS_UPDATE",
+            "ROLE_CLIENT_CREATE",
+            "ROLE_CLIENT_DELETE",
+            "ROLE_CLIENT_LIST",
+            "ROLE_CLIENT_SHOW",
+            "ROLE_CLIENT_UPDATE",
+            "ROLE_CONTACT_CREATE",
+            "ROLE_CONTACT_DELETE",
+            "ROLE_CONTACT_LIST",
+            "ROLE_CONTACT_SHOW",
+            "ROLE_CONTACT_TYPE_CREATE",
+            "ROLE_CONTACT_TYPE_DELETE",
+            "ROLE_CONTACT_TYPE_LIST",
+            "ROLE_CONTACT_TYPE_SHOW",
+            "ROLE_CONTACT_TYPE_UPDATE",
+            "ROLE_CONTACT_UPDATE",
+            "ROLE_COUNTRY_CREATE",
+            "ROLE_COUNTRY_DELETE",
+            "ROLE_COUNTRY_LIST",
+            "ROLE_COUNTRY_SHOW",
+            "ROLE_COUNTRY_UPDATE",
+            "ROLE_DOCUMENT_CREATE",
+            "ROLE_DOCUMENT_DELETE",
+            "ROLE_DOCUMENT_LIST",
+            "ROLE_DOCUMENT_SHOW",
+            "ROLE_DOCUMENT_UPDATE",
+            "ROLE_FILE_CREATE",
+            "ROLE_FILE_DELETE",
+            "ROLE_FILE_DOWNLOAD",
+            "ROLE_FILE_LIST",
+            "ROLE_FILE_SHOW",
+            "ROLE_FILE_UPDATE",
+            "ROLE_GROUP_CREATE",
+            "ROLE_GROUP_DELETE",
+            "ROLE_GROUP_LIST",
+            "ROLE_GROUP_SHOW",
+            "ROLE_GROUP_UPDATE",
+            "ROLE_HISTORY_LIST",
+            "ROLE_LABEL_CREATE",
+            "ROLE_LABEL_DELETE",
+            "ROLE_LABEL_LIST",
+            "ROLE_LABEL_SHOW",
+            "ROLE_LABEL_UPDATE",
+            "ROLE_MODULE_CREATE",
+            "ROLE_MODULE_DELETE",
+            "ROLE_MODULE_LIST",
+            "ROLE_MODULE_SHOW",
+            "ROLE_MODULE_UPDATE",
+            "ROLE_OTHER_CALENDAR",
+            "ROLE_OTHER_SEARCH",
+            "ROLE_PROJECT_CREATE",
+            "ROLE_PROJECT_DELETE",
+            "ROLE_PROJECT_LIST",
+            "ROLE_PROJECT_SHOW",
+            "ROLE_PROJECT_STATUS_CREATE",
+            "ROLE_PROJECT_STATUS_DELETE",
+            "ROLE_PROJECT_STATUS_LIST",
+            "ROLE_PROJECT_STATUS_SHOW",
+            "ROLE_PROJECT_STATUS_UPDATE",
+            "ROLE_PROJECT_TYPE_CREATE",
+            "ROLE_PROJECT_TYPE_DELETE",
+            "ROLE_PROJECT_TYPE_LIST",
+            "ROLE_PROJECT_TYPE_SHOW",
+            "ROLE_PROJECT_TYPE_UPDATE",
+            "ROLE_PROJECT_UPDATE",
+            "ROLE_ROLE_CREATE",
+            "ROLE_ROLE_DELETE",
+            "ROLE_ROLE_LIST",
+            "ROLE_ROLE_SHOW",
+            "ROLE_ROLE_UPDATE",
+            "ROLE_TASK_CREATE",
+            "ROLE_TASK_DEADLINE",
+            "ROLE_TASK_DELETE",
+            "ROLE_TASK_LIST",
+            "ROLE_TASK_SHOW",
+            "ROLE_TASK_STATUS_CREATE",
+            "ROLE_TASK_STATUS_DELETE",
+            "ROLE_TASK_STATUS_LIST",
+            "ROLE_TASK_STATUS_SHOW",
+            "ROLE_TASK_STATUS_UPDATE",
+            "ROLE_TASK_UPDATE",
+            "ROLE_USER",
+            "ROLE_USER_CREATE",
+            "ROLE_USER_DASHBOARD",
+            "ROLE_USER_DELETE",
+            "ROLE_USER_LIST",
+            "ROLE_USER_SHOW",
+            "ROLE_USER_UPDATE"
+          ],
+          "token": {
+            "token": "<token:1>",
+            "header": {
+              "typ": "JWT",
+              "alg": "RS256"
+            },
+            "claims": {
+              "roles": [],
+              "username": "demo",
+              "name": "London Renner"
+            },
+            "lifetime": 28800
+          }
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json"
+        },
+        "status": 200
+      }
+    },
+    "validForm": {
+      "refresh": [
+        {
+          "body": {
+            "class": "InvalidArgumentException",
+            "detail": "The controller for URI \"/frontend/token/refresh\" is not callable: Controller \"gesdinet.jwtrefreshtoken:refresh\" does neither exist as service nor as class.",
+            "status": 500,
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/ControllerResolver.php",
+                "function": "",
+                "line": 76,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\ControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/TraceableControllerResolver.php",
+                "function": "getController",
+                "line": 36,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "ControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\TraceableControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "getController",
+                "line": 146,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "TraceableControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleRaw",
+                "line": 74,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json"
+          },
+          "status": 500
+        }
+      ],
+      "rows": [
+        {
+          "refresh_token": "<random:1>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:2>",
+          "username": "1",
+          "valid": "2026-01-15"
+        }
+      ],
+      "signIn": {
+        "body": {
+          "email": "demo",
+          "language": "en",
+          "name": "London Renner",
+          "refresh_token": "<random:2>",
+          "roles": [
+            "ROLE_ADDRESS_CREATE",
+            "ROLE_ADDRESS_DELETE",
+            "ROLE_ADDRESS_LIST",
+            "ROLE_ADDRESS_SHOW",
+            "ROLE_ADDRESS_UPDATE",
+            "ROLE_CLIENT_CREATE",
+            "ROLE_CLIENT_DELETE",
+            "ROLE_CLIENT_LIST",
+            "ROLE_CLIENT_SHOW",
+            "ROLE_CLIENT_UPDATE",
+            "ROLE_CONTACT_CREATE",
+            "ROLE_CONTACT_DELETE",
+            "ROLE_CONTACT_LIST",
+            "ROLE_CONTACT_SHOW",
+            "ROLE_CONTACT_TYPE_CREATE",
+            "ROLE_CONTACT_TYPE_DELETE",
+            "ROLE_CONTACT_TYPE_LIST",
+            "ROLE_CONTACT_TYPE_SHOW",
+            "ROLE_CONTACT_TYPE_UPDATE",
+            "ROLE_CONTACT_UPDATE",
+            "ROLE_COUNTRY_CREATE",
+            "ROLE_COUNTRY_DELETE",
+            "ROLE_COUNTRY_LIST",
+            "ROLE_COUNTRY_SHOW",
+            "ROLE_COUNTRY_UPDATE",
+            "ROLE_DOCUMENT_CREATE",
+            "ROLE_DOCUMENT_DELETE",
+            "ROLE_DOCUMENT_LIST",
+            "ROLE_DOCUMENT_SHOW",
+            "ROLE_DOCUMENT_UPDATE",
+            "ROLE_FILE_CREATE",
+            "ROLE_FILE_DELETE",
+            "ROLE_FILE_DOWNLOAD",
+            "ROLE_FILE_LIST",
+            "ROLE_FILE_SHOW",
+            "ROLE_FILE_UPDATE",
+            "ROLE_GROUP_CREATE",
+            "ROLE_GROUP_DELETE",
+            "ROLE_GROUP_LIST",
+            "ROLE_GROUP_SHOW",
+            "ROLE_GROUP_UPDATE",
+            "ROLE_HISTORY_LIST",
+            "ROLE_LABEL_CREATE",
+            "ROLE_LABEL_DELETE",
+            "ROLE_LABEL_LIST",
+            "ROLE_LABEL_SHOW",
+            "ROLE_LABEL_UPDATE",
+            "ROLE_MODULE_CREATE",
+            "ROLE_MODULE_DELETE",
+            "ROLE_MODULE_LIST",
+            "ROLE_MODULE_SHOW",
+            "ROLE_MODULE_UPDATE",
+            "ROLE_OTHER_CALENDAR",
+            "ROLE_OTHER_SEARCH",
+            "ROLE_PROJECT_CREATE",
+            "ROLE_PROJECT_DELETE",
+            "ROLE_PROJECT_LIST",
+            "ROLE_PROJECT_SHOW",
+            "ROLE_PROJECT_STATUS_CREATE",
+            "ROLE_PROJECT_STATUS_DELETE",
+            "ROLE_PROJECT_STATUS_LIST",
+            "ROLE_PROJECT_STATUS_SHOW",
+            "ROLE_PROJECT_STATUS_UPDATE",
+            "ROLE_PROJECT_TYPE_CREATE",
+            "ROLE_PROJECT_TYPE_DELETE",
+            "ROLE_PROJECT_TYPE_LIST",
+            "ROLE_PROJECT_TYPE_SHOW",
+            "ROLE_PROJECT_TYPE_UPDATE",
+            "ROLE_PROJECT_UPDATE",
+            "ROLE_ROLE_CREATE",
+            "ROLE_ROLE_DELETE",
+            "ROLE_ROLE_LIST",
+            "ROLE_ROLE_SHOW",
+            "ROLE_ROLE_UPDATE",
+            "ROLE_TASK_CREATE",
+            "ROLE_TASK_DEADLINE",
+            "ROLE_TASK_DELETE",
+            "ROLE_TASK_LIST",
+            "ROLE_TASK_SHOW",
+            "ROLE_TASK_STATUS_CREATE",
+            "ROLE_TASK_STATUS_DELETE",
+            "ROLE_TASK_STATUS_LIST",
+            "ROLE_TASK_STATUS_SHOW",
+            "ROLE_TASK_STATUS_UPDATE",
+            "ROLE_TASK_UPDATE",
+            "ROLE_USER",
+            "ROLE_USER_CREATE",
+            "ROLE_USER_DASHBOARD",
+            "ROLE_USER_DELETE",
+            "ROLE_USER_LIST",
+            "ROLE_USER_SHOW",
+            "ROLE_USER_UPDATE"
+          ],
+          "token": {
+            "token": "<token:1>",
+            "header": {
+              "typ": "JWT",
+              "alg": "RS256"
+            },
+            "claims": {
+              "roles": [],
+              "username": "demo",
+              "name": "London Renner"
+            },
+            "lifetime": 28800
+          }
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json"
+        },
+        "status": 200
+      }
+    },
+    "validJson": {
+      "refresh": [
+        {
+          "body": {
+            "class": "InvalidArgumentException",
+            "detail": "The controller for URI \"/frontend/token/refresh\" is not callable: Controller \"gesdinet.jwtrefreshtoken:refresh\" does neither exist as service nor as class.",
+            "status": 500,
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/ControllerResolver.php",
+                "function": "",
+                "line": 76,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\ControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/TraceableControllerResolver.php",
+                "function": "getController",
+                "line": 36,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "ControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\TraceableControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "getController",
+                "line": 146,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "TraceableControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleRaw",
+                "line": 74,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json"
+          },
+          "status": 500
+        }
+      ],
+      "rows": [
+        {
+          "refresh_token": "<random:1>",
+          "username": "1",
+          "valid": "2026-01-15"
+        }
+      ],
+      "signIn": {
+        "body": {
+          "email": "demo",
+          "language": "en",
+          "name": "London Renner",
+          "refresh_token": "<random:1>",
+          "roles": [
+            "ROLE_ADDRESS_CREATE",
+            "ROLE_ADDRESS_DELETE",
+            "ROLE_ADDRESS_LIST",
+            "ROLE_ADDRESS_SHOW",
+            "ROLE_ADDRESS_UPDATE",
+            "ROLE_CLIENT_CREATE",
+            "ROLE_CLIENT_DELETE",
+            "ROLE_CLIENT_LIST",
+            "ROLE_CLIENT_SHOW",
+            "ROLE_CLIENT_UPDATE",
+            "ROLE_CONTACT_CREATE",
+            "ROLE_CONTACT_DELETE",
+            "ROLE_CONTACT_LIST",
+            "ROLE_CONTACT_SHOW",
+            "ROLE_CONTACT_TYPE_CREATE",
+            "ROLE_CONTACT_TYPE_DELETE",
+            "ROLE_CONTACT_TYPE_LIST",
+            "ROLE_CONTACT_TYPE_SHOW",
+            "ROLE_CONTACT_TYPE_UPDATE",
+            "ROLE_CONTACT_UPDATE",
+            "ROLE_COUNTRY_CREATE",
+            "ROLE_COUNTRY_DELETE",
+            "ROLE_COUNTRY_LIST",
+            "ROLE_COUNTRY_SHOW",
+            "ROLE_COUNTRY_UPDATE",
+            "ROLE_DOCUMENT_CREATE",
+            "ROLE_DOCUMENT_DELETE",
+            "ROLE_DOCUMENT_LIST",
+            "ROLE_DOCUMENT_SHOW",
+            "ROLE_DOCUMENT_UPDATE",
+            "ROLE_FILE_CREATE",
+            "ROLE_FILE_DELETE",
+            "ROLE_FILE_DOWNLOAD",
+            "ROLE_FILE_LIST",
+            "ROLE_FILE_SHOW",
+            "ROLE_FILE_UPDATE",
+            "ROLE_GROUP_CREATE",
+            "ROLE_GROUP_DELETE",
+            "ROLE_GROUP_LIST",
+            "ROLE_GROUP_SHOW",
+            "ROLE_GROUP_UPDATE",
+            "ROLE_HISTORY_LIST",
+            "ROLE_LABEL_CREATE",
+            "ROLE_LABEL_DELETE",
+            "ROLE_LABEL_LIST",
+            "ROLE_LABEL_SHOW",
+            "ROLE_LABEL_UPDATE",
+            "ROLE_MODULE_CREATE",
+            "ROLE_MODULE_DELETE",
+            "ROLE_MODULE_LIST",
+            "ROLE_MODULE_SHOW",
+            "ROLE_MODULE_UPDATE",
+            "ROLE_OTHER_CALENDAR",
+            "ROLE_OTHER_SEARCH",
+            "ROLE_PROJECT_CREATE",
+            "ROLE_PROJECT_DELETE",
+            "ROLE_PROJECT_LIST",
+            "ROLE_PROJECT_SHOW",
+            "ROLE_PROJECT_STATUS_CREATE",
+            "ROLE_PROJECT_STATUS_DELETE",
+            "ROLE_PROJECT_STATUS_LIST",
+            "ROLE_PROJECT_STATUS_SHOW",
+            "ROLE_PROJECT_STATUS_UPDATE",
+            "ROLE_PROJECT_TYPE_CREATE",
+            "ROLE_PROJECT_TYPE_DELETE",
+            "ROLE_PROJECT_TYPE_LIST",
+            "ROLE_PROJECT_TYPE_SHOW",
+            "ROLE_PROJECT_TYPE_UPDATE",
+            "ROLE_PROJECT_UPDATE",
+            "ROLE_ROLE_CREATE",
+            "ROLE_ROLE_DELETE",
+            "ROLE_ROLE_LIST",
+            "ROLE_ROLE_SHOW",
+            "ROLE_ROLE_UPDATE",
+            "ROLE_TASK_CREATE",
+            "ROLE_TASK_DEADLINE",
+            "ROLE_TASK_DELETE",
+            "ROLE_TASK_LIST",
+            "ROLE_TASK_SHOW",
+            "ROLE_TASK_STATUS_CREATE",
+            "ROLE_TASK_STATUS_DELETE",
+            "ROLE_TASK_STATUS_LIST",
+            "ROLE_TASK_STATUS_SHOW",
+            "ROLE_TASK_STATUS_UPDATE",
+            "ROLE_TASK_UPDATE",
+            "ROLE_USER",
+            "ROLE_USER_CREATE",
+            "ROLE_USER_DASHBOARD",
+            "ROLE_USER_DELETE",
+            "ROLE_USER_LIST",
+            "ROLE_USER_SHOW",
+            "ROLE_USER_UPDATE"
+          ],
+          "token": {
+            "token": "<token:1>",
+            "header": {
+              "typ": "JWT",
+              "alg": "RS256"
+            },
+            "claims": {
+              "roles": [],
+              "username": "demo",
+              "name": "London Renner"
+            },
+            "lifetime": 28800
+          }
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json"
+        },
+        "status": 200
+      }
+    },
+    "validQuery": {
+      "refresh": [
+        {
+          "body": {
+            "class": "InvalidArgumentException",
+            "detail": "The controller for URI \"/frontend/token/refresh\" is not callable: Controller \"gesdinet.jwtrefreshtoken:refresh\" does neither exist as service nor as class.",
+            "status": 500,
+            "title": "An error occurred",
+            "trace": [
+              {
+                "args": [],
+                "class": "",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/ControllerResolver.php",
+                "function": "",
+                "line": 76,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\ControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/Controller/TraceableControllerResolver.php",
+                "function": "getController",
+                "line": 36,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "ControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Controller\\TraceableControllerResolver",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "getController",
+                "line": 146,
+                "namespace": "Symfony\\Component\\HttpKernel\\Controller",
+                "short_class": "TraceableControllerResolver",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/HttpKernel.php",
+                "function": "handleRaw",
+                "line": 74,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ],
+                  [
+                    "integer",
+                    1
+                  ],
+                  [
+                    "boolean",
+                    true
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\HttpKernel",
+                "file": "/var/www/vendor/symfony/http-kernel/Kernel.php",
+                "function": "handle",
+                "line": 184,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "HttpKernel",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "object",
+                    "Symfony\\Component\\HttpFoundation\\Request"
+                  ]
+                ],
+                "class": "Symfony\\Component\\HttpKernel\\Kernel",
+                "file": "/var/www/vendor/symfony/runtime/Runner/Symfony/HttpKernelRunner.php",
+                "function": "handle",
+                "line": 35,
+                "namespace": "Symfony\\Component\\HttpKernel",
+                "short_class": "Kernel",
+                "type": "->"
+              },
+              {
+                "args": [],
+                "class": "Symfony\\Component\\Runtime\\Runner\\Symfony\\HttpKernelRunner",
+                "file": "/var/www/vendor/autoload_runtime.php",
+                "function": "run",
+                "line": 29,
+                "namespace": "Symfony\\Component\\Runtime\\Runner\\Symfony",
+                "short_class": "HttpKernelRunner",
+                "type": "->"
+              },
+              {
+                "args": [
+                  [
+                    "string",
+                    "/var/www/vendor/autoload_runtime.php"
+                  ]
+                ],
+                "class": "",
+                "file": "/var/www/public/index.php",
+                "function": "require_once",
+                "line": 5,
+                "namespace": "",
+                "short_class": "",
+                "type": ""
+              }
+            ],
+            "type": "https://tools.ietf.org/html/rfc2616#section-10"
+          },
+          "headers": {
+            "cache-control": "no-cache, private",
+            "content-type": "application/json"
+          },
+          "status": 500
+        }
+      ],
+      "rows": [
+        {
+          "refresh_token": "<random:1>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:2>",
+          "username": "1",
+          "valid": "2026-01-15"
+        },
+        {
+          "refresh_token": "<random:3>",
+          "username": "1",
+          "valid": "2026-01-15"
+        }
+      ],
+      "signIn": {
+        "body": {
+          "email": "demo",
+          "language": "en",
+          "name": "London Renner",
+          "refresh_token": "<random:3>",
+          "roles": [
+            "ROLE_ADDRESS_CREATE",
+            "ROLE_ADDRESS_DELETE",
+            "ROLE_ADDRESS_LIST",
+            "ROLE_ADDRESS_SHOW",
+            "ROLE_ADDRESS_UPDATE",
+            "ROLE_CLIENT_CREATE",
+            "ROLE_CLIENT_DELETE",
+            "ROLE_CLIENT_LIST",
+            "ROLE_CLIENT_SHOW",
+            "ROLE_CLIENT_UPDATE",
+            "ROLE_CONTACT_CREATE",
+            "ROLE_CONTACT_DELETE",
+            "ROLE_CONTACT_LIST",
+            "ROLE_CONTACT_SHOW",
+            "ROLE_CONTACT_TYPE_CREATE",
+            "ROLE_CONTACT_TYPE_DELETE",
+            "ROLE_CONTACT_TYPE_LIST",
+            "ROLE_CONTACT_TYPE_SHOW",
+            "ROLE_CONTACT_TYPE_UPDATE",
+            "ROLE_CONTACT_UPDATE",
+            "ROLE_COUNTRY_CREATE",
+            "ROLE_COUNTRY_DELETE",
+            "ROLE_COUNTRY_LIST",
+            "ROLE_COUNTRY_SHOW",
+            "ROLE_COUNTRY_UPDATE",
+            "ROLE_DOCUMENT_CREATE",
+            "ROLE_DOCUMENT_DELETE",
+            "ROLE_DOCUMENT_LIST",
+            "ROLE_DOCUMENT_SHOW",
+            "ROLE_DOCUMENT_UPDATE",
+            "ROLE_FILE_CREATE",
+            "ROLE_FILE_DELETE",
+            "ROLE_FILE_DOWNLOAD",
+            "ROLE_FILE_LIST",
+            "ROLE_FILE_SHOW",
+            "ROLE_FILE_UPDATE",
+            "ROLE_GROUP_CREATE",
+            "ROLE_GROUP_DELETE",
+            "ROLE_GROUP_LIST",
+            "ROLE_GROUP_SHOW",
+            "ROLE_GROUP_UPDATE",
+            "ROLE_HISTORY_LIST",
+            "ROLE_LABEL_CREATE",
+            "ROLE_LABEL_DELETE",
+            "ROLE_LABEL_LIST",
+            "ROLE_LABEL_SHOW",
+            "ROLE_LABEL_UPDATE",
+            "ROLE_MODULE_CREATE",
+            "ROLE_MODULE_DELETE",
+            "ROLE_MODULE_LIST",
+            "ROLE_MODULE_SHOW",
+            "ROLE_MODULE_UPDATE",
+            "ROLE_OTHER_CALENDAR",
+            "ROLE_OTHER_SEARCH",
+            "ROLE_PROJECT_CREATE",
+            "ROLE_PROJECT_DELETE",
+            "ROLE_PROJECT_LIST",
+            "ROLE_PROJECT_SHOW",
+            "ROLE_PROJECT_STATUS_CREATE",
+            "ROLE_PROJECT_STATUS_DELETE",
+            "ROLE_PROJECT_STATUS_LIST",
+            "ROLE_PROJECT_STATUS_SHOW",
+            "ROLE_PROJECT_STATUS_UPDATE",
+            "ROLE_PROJECT_TYPE_CREATE",
+            "ROLE_PROJECT_TYPE_DELETE",
+            "ROLE_PROJECT_TYPE_LIST",
+            "ROLE_PROJECT_TYPE_SHOW",
+            "ROLE_PROJECT_TYPE_UPDATE",
+            "ROLE_PROJECT_UPDATE",
+            "ROLE_ROLE_CREATE",
+            "ROLE_ROLE_DELETE",
+            "ROLE_ROLE_LIST",
+            "ROLE_ROLE_SHOW",
+            "ROLE_ROLE_UPDATE",
+            "ROLE_TASK_CREATE",
+            "ROLE_TASK_DEADLINE",
+            "ROLE_TASK_DELETE",
+            "ROLE_TASK_LIST",
+            "ROLE_TASK_SHOW",
+            "ROLE_TASK_STATUS_CREATE",
+            "ROLE_TASK_STATUS_DELETE",
+            "ROLE_TASK_STATUS_LIST",
+            "ROLE_TASK_STATUS_SHOW",
+            "ROLE_TASK_STATUS_UPDATE",
+            "ROLE_TASK_UPDATE",
+            "ROLE_USER",
+            "ROLE_USER_CREATE",
+            "ROLE_USER_DASHBOARD",
+            "ROLE_USER_DELETE",
+            "ROLE_USER_LIST",
+            "ROLE_USER_SHOW",
+            "ROLE_USER_UPDATE"
+          ],
+          "token": {
+            "token": "<token:1>",
+            "header": {
+              "typ": "JWT",
+              "alg": "RS256"
+            },
+            "claims": {
+              "roles": [],
+              "username": "demo",
+              "name": "London Renner"
+            },
+            "lifetime": 28800
+          }
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/json"
+        },
+        "status": 200
+      }
+    }
+  },
+  "replaced": {
+    "token:*.signIn.body.token": 7,
+    "random:*.signIn.body.refresh_token": 7,
+    "random:*.rows.*.refresh_token": 28,
+    "random:*.refresh.*.body.detail": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T02:31:15.871Z",
+  "milliseconds": 5837
+}

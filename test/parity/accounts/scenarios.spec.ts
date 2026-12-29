@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { row } from '../harness/row.mjs';
 import { send } from '../http.mjs';
 import { restoreSnapshot } from '../snapshot.mjs';
-import { answer, loginRules, makeAccount, signIn, timeRule } from './session.js';
+import { answer, loginRules, makeAccount, signIn, userListRules } from './session.js';
 
 // A sign-in writes rows, so each test starts from the restored snapshot, and the accounts a test
 // needs are made after the restore.
@@ -21,14 +21,7 @@ describe('the accounts scenarios', () => {
         return { signIn: answer(signed), users: answer(users) };
       },
       {
-        rules: [
-          ...loginRules('signIn'),
-          timeRule('users.body.hydra:member.*.createdAt'),
-          timeRule('users.body.hydra:member.*.updatedAt'),
-          timeRule('users.body.hydra:member.*.groups.*.createdAt'),
-          timeRule('users.body.hydra:member.*.groups.*.updatedAt'),
-          { field: 'users.body.hydra:member.*.password', form: 'hash' },
-        ],
+        rules: [...loginRules('signIn'), ...userListRules('users')],
         unordered: ['signIn.body.roles', 'signIn.body.token.claims.roles'],
       },
     );
