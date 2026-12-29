@@ -1,0 +1,77 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/Project",
+      "@id": "/projects/31",
+      "@type": "Project",
+      "client": {
+        "@id": "/clients/1",
+        "@type": "Client",
+        "createdAt": "2026-01-06T01:59:46+00:00",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "name": "Vivienne Jerde",
+        "updatedAt": "2026-01-15T12:00:01+00:00",
+        "updatedBy": null
+      },
+      "createdAt": "<random:1>",
+      "createdBy": "2",
+      "description": "Recorded for the parity suite",
+      "documents": [],
+      "id": 31,
+      "isActive": true,
+      "name": "Work spec project",
+      "status": {
+        "@id": "/project_statuses/1",
+        "@type": "ProjectStatus",
+        "createdAt": "2018-06-17T10:46:22+00:00",
+        "createdBy": "admin",
+        "id": 1,
+        "isActive": true,
+        "name": "Open",
+        "updatedAt": "2018-06-17T10:46:22+00:00",
+        "updatedBy": "admin"
+      },
+      "tasks": [],
+      "type": {
+        "@id": "/project_types/1",
+        "@type": "ProjectType",
+        "createdAt": "2018-07-19T20:31:09+00:00",
+        "createdBy": "admin",
+        "id": 1,
+        "isActive": true,
+        "name": "Internal",
+        "updatedAt": "2018-07-19T20:31:12+00:00",
+        "updatedBy": null
+      },
+      "updatedAt": "<random:1>",
+      "updatedBy": "2"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "link": "<<random:2>/docs.jsonld>; rel=\"<random:3>/ns/hydra/core#apiDocumentation\"",
+      "location": "/projects/31",
+      "vary": "Accept"
+    },
+    "status": 201
+  },
+  "replaced": {
+    "random:body.createdAt": 1,
+    "random:body.updatedAt": 1,
+    "random:body.hydra:member.*.createdAt": 0,
+    "random:body.hydra:member.*.updatedAt": 0,
+    "random:rows.project.*.created_at": 0,
+    "random:rows.project.*.updated_at": 0,
+    "random:rows.task.*.created_at": 0,
+    "random:rows.task.*.updated_at": 0,
+    "address:headers.location": 0,
+    "random:headers.link": 2,
+    "address:*.headers.location": 0,
+    "random:*.headers.link": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:58:52.422Z",
+  "milliseconds": 55
+}

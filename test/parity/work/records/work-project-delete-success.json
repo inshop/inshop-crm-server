@@ -1,0 +1,28 @@
+{
+  "value": {
+    "body": "",
+    "headers": {
+      "cache-control": "no-cache, private",
+      "link": "<<random:1>/docs.jsonld>; rel=\"<random:2>/ns/hydra/core#apiDocumentation\"",
+      "vary": "Accept"
+    },
+    "status": 204
+  },
+  "replaced": {
+    "random:body.createdAt": 0,
+    "random:body.updatedAt": 0,
+    "random:body.hydra:member.*.createdAt": 0,
+    "random:body.hydra:member.*.updatedAt": 0,
+    "random:rows.project.*.created_at": 0,
+    "random:rows.project.*.updated_at": 0,
+    "random:rows.task.*.created_at": 0,
+    "random:rows.task.*.updated_at": 0,
+    "address:headers.location": 0,
+    "random:headers.link": 2,
+    "address:*.headers.location": 0,
+    "random:*.headers.link": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:59:18.462Z",
+  "milliseconds": 77
+}
