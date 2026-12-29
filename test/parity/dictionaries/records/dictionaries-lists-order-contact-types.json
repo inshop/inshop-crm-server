@@ -1,0 +1,1348 @@
+{
+  "value": {
+    "order created asc": {
+      "members": [
+        [
+          1,
+          "Phone"
+        ],
+        [
+          5,
+          "WWW"
+        ],
+        [
+          3,
+          "Fax"
+        ],
+        [
+          4,
+          "Email"
+        ],
+        [
+          2,
+          "Mobile"
+        ],
+        [
+          6,
+          "Bulk 01"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5BcreatedAt%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5BcreatedAt%5D=asc&page=1",
+        "hydra:last": "/contact_types?order%5BcreatedAt%5D=asc&page=2",
+        "hydra:next": "/contact_types?order%5BcreatedAt%5D=asc&page=2"
+      }
+    },
+    "order created desc": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5BcreatedAt%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5BcreatedAt%5D=desc&page=1",
+        "hydra:last": "/contact_types?order%5BcreatedAt%5D=desc&page=2",
+        "hydra:next": "/contact_types?order%5BcreatedAt%5D=desc&page=2"
+      }
+    },
+    "order direction text": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5Bname%5D=sideways&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5Bname%5D=sideways&page=1",
+        "hydra:last": "/contact_types?order%5Bname%5D=sideways&page=2",
+        "hydra:next": "/contact_types?order%5Bname%5D=sideways&page=2"
+      }
+    },
+    "order id asc": {
+      "members": [
+        [
+          1,
+          "Phone"
+        ],
+        [
+          2,
+          "Mobile"
+        ],
+        [
+          3,
+          "Fax"
+        ],
+        [
+          4,
+          "Email"
+        ],
+        [
+          5,
+          "WWW"
+        ],
+        [
+          6,
+          "Bulk 01"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5Bid%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5Bid%5D=asc&page=1",
+        "hydra:last": "/contact_types?order%5Bid%5D=asc&page=2",
+        "hydra:next": "/contact_types?order%5Bid%5D=asc&page=2"
+      }
+    },
+    "order id desc": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5Bid%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5Bid%5D=desc&page=1",
+        "hydra:last": "/contact_types?order%5Bid%5D=desc&page=2",
+        "hydra:next": "/contact_types?order%5Bid%5D=desc&page=2"
+      }
+    },
+    "order name asc": {
+      "members": [
+        [
+          6,
+          "Bulk 01"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5Bname%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5Bname%5D=asc&page=1",
+        "hydra:last": "/contact_types?order%5Bname%5D=asc&page=2",
+        "hydra:next": "/contact_types?order%5Bname%5D=asc&page=2"
+      }
+    },
+    "order name desc": {
+      "members": [
+        [
+          5,
+          "WWW"
+        ],
+        [
+          1,
+          "Phone"
+        ],
+        [
+          2,
+          "Mobile"
+        ],
+        [
+          3,
+          "Fax"
+        ],
+        [
+          4,
+          "Email"
+        ],
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5Bname%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5Bname%5D=desc&page=1",
+        "hydra:last": "/contact_types?order%5Bname%5D=desc&page=2",
+        "hydra:next": "/contact_types?order%5Bname%5D=desc&page=2"
+      }
+    },
+    "order undeclared property": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5Bfoo%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5Bfoo%5D=asc&page=1",
+        "hydra:last": "/contact_types?order%5Bfoo%5D=asc&page=2",
+        "hydra:next": "/contact_types?order%5Bfoo%5D=asc&page=2"
+      }
+    },
+    "order updated asc": {
+      "members": [
+        [
+          1,
+          "Phone"
+        ],
+        [
+          5,
+          "WWW"
+        ],
+        [
+          3,
+          "Fax"
+        ],
+        [
+          4,
+          "Email"
+        ],
+        [
+          2,
+          "Mobile"
+        ],
+        [
+          6,
+          "Bulk 01"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5BupdatedAt%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5BupdatedAt%5D=asc&page=1",
+        "hydra:last": "/contact_types?order%5BupdatedAt%5D=asc&page=2",
+        "hydra:next": "/contact_types?order%5BupdatedAt%5D=asc&page=2"
+      }
+    },
+    "order updated desc": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/contact_types?order%5BupdatedAt%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?order%5BupdatedAt%5D=desc&page=1",
+        "hydra:last": "/contact_types?order%5BupdatedAt%5D=desc&page=2",
+        "hydra:next": "/contact_types?order%5BupdatedAt%5D=desc&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:51:45.732Z",
+  "milliseconds": 527
+}

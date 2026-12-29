@@ -1,0 +1,324 @@
+{
+  "value": {
+    "create": {
+      "answer": {
+        "body": {
+          "@context": "/contexts/TaskStatus",
+          "@id": "/task_statuses/5",
+          "@type": "TaskStatus",
+          "createdAt": "2026-01-15T<clock>+00:00",
+          "createdBy": "1",
+          "id": 5,
+          "isActive": true,
+          "name": "Blocked",
+          "updatedAt": "2026-01-15T<clock>+00:00",
+          "updatedBy": "1"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/ld+json; charset=utf-8",
+          "location": "/task_statuses/5"
+        },
+        "status": 201
+      },
+      "history": [
+        {
+          "action": "create",
+          "data": "a:3:{s:2:\"id\";s:1:\"5\";s:4:\"name\";s:7:\"Blocked\";s:8:\"isActive\";s:3:\"yes\";}",
+          "id": 428,
+          "logged_at": "2026-01-15T<clock>",
+          "object_class": "App\\Entity\\TaskStatus",
+          "object_id": "5",
+          "username": "demo",
+          "version": "2026-01-15 <clock>"
+        }
+      ],
+      "table": [
+        {
+          "created_at": "2018-06-17T09:06:06",
+          "created_by": "admin",
+          "id": 1,
+          "is_active": true,
+          "name": "To do",
+          "updated_at": "2018-06-17T09:06:06",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2018-06-17T09:03:09",
+          "created_by": "admin",
+          "id": 2,
+          "is_active": true,
+          "name": "In progress",
+          "updated_at": "2018-06-17T09:03:09",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2018-06-17T09:02:45",
+          "created_by": "admin",
+          "id": 3,
+          "is_active": true,
+          "name": "Done",
+          "updated_at": "2018-06-17T09:02:45",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2020-01-01T10:00:00",
+          "created_by": "1",
+          "id": 4,
+          "is_active": true,
+          "name": "Blocked",
+          "updated_at": "2020-01-01T10:00:00",
+          "updated_by": "1"
+        },
+        {
+          "created_at": "2026-01-15T<clock>",
+          "created_by": "1",
+          "id": 5,
+          "is_active": true,
+          "name": "Blocked",
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": "1"
+        }
+      ]
+    },
+    "delete": {
+      "answer": {
+        "body": "",
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": null,
+          "location": null
+        },
+        "status": 204
+      },
+      "history": [
+        {
+          "action": "remove",
+          "data": "a:1:{s:4:\"name\";s:15:\"Renamed (ID: 4)\";}",
+          "id": 430,
+          "logged_at": "2026-01-15T<clock>",
+          "object_class": "App\\Entity\\TaskStatus",
+          "object_id": null,
+          "username": "demo",
+          "version": "2026-01-15 <clock>"
+        }
+      ],
+      "table": [
+        {
+          "created_at": "2018-06-17T09:06:06",
+          "created_by": "admin",
+          "id": 1,
+          "is_active": true,
+          "name": "To do",
+          "updated_at": "2018-06-17T09:06:06",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2018-06-17T09:03:09",
+          "created_by": "admin",
+          "id": 2,
+          "is_active": true,
+          "name": "In progress",
+          "updated_at": "2018-06-17T09:03:09",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2018-06-17T09:02:45",
+          "created_by": "admin",
+          "id": 3,
+          "is_active": true,
+          "name": "Done",
+          "updated_at": "2018-06-17T09:02:45",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2026-01-15T<clock>",
+          "created_by": "1",
+          "id": 5,
+          "is_active": true,
+          "name": "Blocked",
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": "1"
+        }
+      ]
+    },
+    "refusedWrite": {
+      "answer": {
+        "body": {
+          "@context": "/contexts/ConstraintViolationList",
+          "@type": "ConstraintViolationList",
+          "hydra:description": "name: This value should not be blank.",
+          "hydra:title": "An error occurred",
+          "violations": [
+            {
+              "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+              "message": "This value should not be blank.",
+              "propertyPath": "name"
+            }
+          ]
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/ld+json; charset=utf-8",
+          "location": null
+        },
+        "status": 422
+      },
+      "history": [],
+      "table": [
+        {
+          "created_at": "2018-06-17T09:06:06",
+          "created_by": "admin",
+          "id": 1,
+          "is_active": true,
+          "name": "To do",
+          "updated_at": "2018-06-17T09:06:06",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2018-06-17T09:03:09",
+          "created_by": "admin",
+          "id": 2,
+          "is_active": true,
+          "name": "In progress",
+          "updated_at": "2018-06-17T09:03:09",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2018-06-17T09:02:45",
+          "created_by": "admin",
+          "id": 3,
+          "is_active": true,
+          "name": "Done",
+          "updated_at": "2018-06-17T09:02:45",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2026-01-15T<clock>",
+          "created_by": "1",
+          "id": 5,
+          "is_active": true,
+          "name": "Blocked",
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": "1"
+        }
+      ]
+    },
+    "update": {
+      "answer": {
+        "body": {
+          "@context": "/contexts/TaskStatus",
+          "@id": "/task_statuses/4",
+          "@type": "TaskStatus",
+          "createdAt": "2020-01-01T10:00:00+00:00",
+          "createdBy": "1",
+          "id": 4,
+          "isActive": true,
+          "name": "Renamed",
+          "updatedAt": "2026-01-15T<clock>+00:00",
+          "updatedBy": "1"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/ld+json; charset=utf-8",
+          "location": null
+        },
+        "status": 200
+      },
+      "history": [
+        {
+          "action": "update",
+          "data": "a:1:{s:4:\"name\";s:7:\"Renamed\";}",
+          "id": 429,
+          "logged_at": "2026-01-15T<clock>",
+          "object_class": "App\\Entity\\TaskStatus",
+          "object_id": "4",
+          "username": "demo",
+          "version": "2026-01-15 <clock>"
+        }
+      ],
+      "table": [
+        {
+          "created_at": "2018-06-17T09:06:06",
+          "created_by": "admin",
+          "id": 1,
+          "is_active": true,
+          "name": "To do",
+          "updated_at": "2018-06-17T09:06:06",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2018-06-17T09:03:09",
+          "created_by": "admin",
+          "id": 2,
+          "is_active": true,
+          "name": "In progress",
+          "updated_at": "2018-06-17T09:03:09",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2018-06-17T09:02:45",
+          "created_by": "admin",
+          "id": 3,
+          "is_active": true,
+          "name": "Done",
+          "updated_at": "2018-06-17T09:02:45",
+          "updated_by": "admin"
+        },
+        {
+          "created_at": "2020-01-01T10:00:00",
+          "created_by": "1",
+          "id": 4,
+          "is_active": true,
+          "name": "Renamed",
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": "1"
+        },
+        {
+          "created_at": "2026-01-15T<clock>",
+          "created_by": "1",
+          "id": 5,
+          "is_active": true,
+          "name": "Blocked",
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": "1"
+        }
+      ]
+    }
+  },
+  "replaced": {
+    "clock:createdAt": 0,
+    "clock:updatedAt": 0,
+    "clock:created_at": 0,
+    "clock:updated_at": 0,
+    "clock:logged_at": 0,
+    "clock:version": 0,
+    "clock:*.createdAt": 0,
+    "clock:*.updatedAt": 0,
+    "clock:*.created_at": 0,
+    "clock:*.updated_at": 0,
+    "clock:*.logged_at": 0,
+    "clock:*.version": 0,
+    "clock:*.*.createdAt": 0,
+    "clock:*.*.updatedAt": 0,
+    "clock:*.*.created_at": 0,
+    "clock:*.*.updated_at": 0,
+    "clock:*.*.logged_at": 0,
+    "clock:*.*.version": 0,
+    "clock:*.*.*.createdAt": 1,
+    "clock:*.*.*.updatedAt": 2,
+    "clock:*.*.*.created_at": 4,
+    "clock:*.*.*.updated_at": 5,
+    "clock:*.*.*.logged_at": 3,
+    "clock:*.*.*.version": 3,
+    "clock:*.*.*.*.createdAt": 0,
+    "clock:*.*.*.*.updatedAt": 0,
+    "clock:*.*.*.*.created_at": 0,
+    "clock:*.*.*.*.updated_at": 0,
+    "clock:*.*.*.*.logged_at": 0,
+    "clock:*.*.*.*.version": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:55:54.210Z",
+  "milliseconds": 965
+}

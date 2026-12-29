@@ -2,9 +2,10 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
+import { clockNow } from '../parity/clock.mjs';
 import { compare } from '../parity/harness/compare.mjs';
 import { coverage } from '../parity/harness/coverage.mjs';
-import { normalise } from '../parity/harness/normalise.mjs';
+import { normalise, timeRules } from '../parity/harness/normalise.mjs';
 import { applyMarker, baseUrl, commits, recordMode, targetOf } from '../parity/settings.mjs';
 import { runCommand } from '../support/command.js';
 import { jwt } from '../support/token.js';
@@ -349,6 +350,12 @@ describe('the normaliser', () => {
     ).toThrow('the rule of a is random and names no pattern');
   });
 
+  it('refuses a clock rule with no pattern, naming its field', () => {
+    expect(() =>
+      normalise({ a: 'x' }, { rules: [{ field: 'a', form: 'clock' }] }, ADDRESS),
+    ).toThrow('the rule of a is clock and names no pattern');
+  });
+
   it.each([
     ['a Headers object', { h: new Headers({ a: 'b' }) }, 'the value at "h"'],
     ['an undefined value', { u: undefined }, 'the value at "u"'],
@@ -356,6 +363,57 @@ describe('the normaliser', () => {
     ['a Map', { m: new Map() }, 'the value at "m"'],
   ])('refuses %s, naming its path', (_name, seen, path) => {
     expect(() => normalise(seen, {}, ADDRESS)).toThrow(path);
+  });
+});
+
+describe('the clock rules of the time fields', () => {
+  const day = clockNow().toISOString().slice(0, 10);
+
+  it('gives two times of day on the clock day equal values', () => {
+    const first = normalise(
+      { createdAt: `${day}T09:00:00+00:00` },
+      { rules: timeRules() },
+      ADDRESS,
+    );
+    const second = normalise(
+      { createdAt: `${day}T17:30:00+00:00` },
+      { rules: timeRules() },
+      ADDRESS,
+    );
+    expect(first.value).toStrictEqual({ createdAt: `${day}T<clock>+00:00` });
+    expect(second.value).toStrictEqual(first.value);
+    expect(first.replaced).toMatchObject({ 'clock:createdAt': 1 });
+  });
+
+  it('keeps a time on the next day exact, so it differs from one on the clock day', () => {
+    const today = normalise(
+      { updatedAt: `${day}T09:00:00+00:00` },
+      { rules: timeRules() },
+      ADDRESS,
+    );
+    const nextDay = normalise(
+      { updatedAt: '2026-01-16T09:00:00+00:00' },
+      { rules: timeRules() },
+      ADDRESS,
+    );
+    expect(nextDay.value).not.toStrictEqual(today.value);
+    expect(nextDay.value).toStrictEqual({ updatedAt: '2026-01-16T09:00:00+00:00' });
+  });
+
+  it('keeps the exact time of a seeded record on an earlier day', () => {
+    const seeded = normalise({ createdAt: '2020-01-01 10:00:00' }, { rules: timeRules() }, ADDRESS);
+    const other = normalise({ createdAt: '2020-01-01 11:00:00' }, { rules: timeRules() }, ADDRESS);
+    expect(seeded.value).toStrictEqual({ createdAt: '2020-01-01 10:00:00' });
+    expect(other.value).not.toStrictEqual(seeded.value);
+  });
+
+  it('covers a time field inside a list item', () => {
+    const { value } = normalise(
+      { rows: [{ version: `${day} 08:15:00` }] },
+      { rules: timeRules() },
+      ADDRESS,
+    );
+    expect(value).toStrictEqual({ rows: [{ version: `${day} <clock>` }] });
   });
 });
 

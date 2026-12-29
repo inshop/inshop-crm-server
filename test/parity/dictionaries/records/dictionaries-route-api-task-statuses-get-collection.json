@@ -1,0 +1,356 @@
+{
+  "value": {
+    "demo": {
+      "body": {
+        "@context": "/contexts/TaskStatus",
+        "@id": "/task_statuses",
+        "@type": "hydra:Collection",
+        "hydra:member": [
+          {
+            "@id": "/task_statuses/3",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:02:45+00:00",
+            "createdBy": "admin",
+            "id": 3,
+            "isActive": true,
+            "name": "Done",
+            "updatedAt": "2018-06-17T09:02:45+00:00",
+            "updatedBy": "admin"
+          },
+          {
+            "@id": "/task_statuses/2",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:03:09+00:00",
+            "createdBy": "admin",
+            "id": 2,
+            "isActive": true,
+            "name": "In progress",
+            "updatedAt": "2018-06-17T09:03:09+00:00",
+            "updatedBy": "admin"
+          },
+          {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          }
+        ],
+        "hydra:search": {
+          "@type": "hydra:IriTemplate",
+          "hydra:mapping": [
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id[]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "name"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "order[id]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "order[name]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "order[createdAt]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "order[updatedAt]"
+            }
+          ],
+          "hydra:template": "/task_statuses{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,order[id],order[name],order[createdAt],order[updatedAt]}",
+          "hydra:variableRepresentation": "BasicRepresentation"
+        },
+        "hydra:totalItems": 3
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": null
+      },
+      "status": 200
+    },
+    "noToken": {
+      "body": {
+        "code": 401,
+        "message": "JWT Token not found"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/json",
+        "location": null
+      },
+      "status": 401
+    },
+    "success": {
+      "body": {
+        "@context": "/contexts/TaskStatus",
+        "@id": "/task_statuses",
+        "@type": "hydra:Collection",
+        "hydra:member": [
+          {
+            "@id": "/task_statuses/3",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:02:45+00:00",
+            "createdBy": "admin",
+            "id": 3,
+            "isActive": true,
+            "name": "Done",
+            "updatedAt": "2018-06-17T09:02:45+00:00",
+            "updatedBy": "admin"
+          },
+          {
+            "@id": "/task_statuses/2",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:03:09+00:00",
+            "createdBy": "admin",
+            "id": 2,
+            "isActive": true,
+            "name": "In progress",
+            "updatedAt": "2018-06-17T09:03:09+00:00",
+            "updatedBy": "admin"
+          },
+          {
+            "@id": "/task_statuses/1",
+            "@type": "TaskStatus",
+            "createdAt": "2018-06-17T09:06:06+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "To do",
+            "updatedAt": "2018-06-17T09:06:06+00:00",
+            "updatedBy": "admin"
+          }
+        ],
+        "hydra:search": {
+          "@type": "hydra:IriTemplate",
+          "hydra:mapping": [
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id[]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "name"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "order[id]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "order[name]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "order[createdAt]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "order[updatedAt]"
+            }
+          ],
+          "hydra:template": "/task_statuses{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,order[id],order[name],order[createdAt],order[updatedAt]}",
+          "hydra:variableRepresentation": "BasicRepresentation"
+        },
+        "hydra:totalItems": 3
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": null
+      },
+      "status": 200
+    },
+    "wrongFormat": {
+      "body": {
+        "detail": "Format \"xml\" is not supported",
+        "title": "An error occurred",
+        "type": "https://tools.ietf.org/html/rfc2616#section-10"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/problem+json; charset=utf-8",
+        "location": null
+      },
+      "status": 404
+    }
+  },
+  "replaced": {
+    "clock:createdAt": 0,
+    "clock:updatedAt": 0,
+    "clock:created_at": 0,
+    "clock:updated_at": 0,
+    "clock:logged_at": 0,
+    "clock:version": 0,
+    "clock:*.createdAt": 0,
+    "clock:*.updatedAt": 0,
+    "clock:*.created_at": 0,
+    "clock:*.updated_at": 0,
+    "clock:*.logged_at": 0,
+    "clock:*.version": 0,
+    "clock:*.*.createdAt": 0,
+    "clock:*.*.updatedAt": 0,
+    "clock:*.*.created_at": 0,
+    "clock:*.*.updated_at": 0,
+    "clock:*.*.logged_at": 0,
+    "clock:*.*.version": 0,
+    "clock:*.*.*.createdAt": 0,
+    "clock:*.*.*.updatedAt": 0,
+    "clock:*.*.*.created_at": 0,
+    "clock:*.*.*.updated_at": 0,
+    "clock:*.*.*.logged_at": 0,
+    "clock:*.*.*.version": 0,
+    "clock:*.*.*.*.createdAt": 0,
+    "clock:*.*.*.*.updatedAt": 0,
+    "clock:*.*.*.*.created_at": 0,
+    "clock:*.*.*.*.updated_at": 0,
+    "clock:*.*.*.*.logged_at": 0,
+    "clock:*.*.*.*.version": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:54:20.621Z",
+  "milliseconds": 653
+}

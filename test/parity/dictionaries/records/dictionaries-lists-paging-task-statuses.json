@@ -1,0 +1,873 @@
+{
+  "value": {
+    "default page": {
+      "members": [
+        [
+          34,
+          "Bulk 31"
+        ],
+        [
+          33,
+          "Bulk 30"
+        ],
+        [
+          32,
+          "Bulk 29"
+        ],
+        [
+          31,
+          "Bulk 28"
+        ],
+        [
+          30,
+          "Bulk 27"
+        ],
+        [
+          29,
+          "Bulk 26"
+        ],
+        [
+          28,
+          "Bulk 25"
+        ],
+        [
+          27,
+          "Bulk 24"
+        ],
+        [
+          26,
+          "Bulk 23"
+        ],
+        [
+          25,
+          "Bulk 22"
+        ],
+        [
+          24,
+          "Bulk 21"
+        ],
+        [
+          23,
+          "Bulk 20"
+        ],
+        [
+          22,
+          "Bulk 19"
+        ],
+        [
+          21,
+          "Bulk 18"
+        ],
+        [
+          20,
+          "Bulk 17"
+        ],
+        [
+          19,
+          "Bulk 16"
+        ],
+        [
+          18,
+          "Bulk 15"
+        ],
+        [
+          17,
+          "Bulk 14"
+        ],
+        [
+          16,
+          "Bulk 13"
+        ],
+        [
+          15,
+          "Bulk 12"
+        ],
+        [
+          14,
+          "Bulk 11"
+        ],
+        [
+          13,
+          "Bulk 10"
+        ],
+        [
+          12,
+          "Bulk 09"
+        ],
+        [
+          11,
+          "Bulk 08"
+        ],
+        [
+          10,
+          "Bulk 07"
+        ],
+        [
+          9,
+          "Bulk 06"
+        ],
+        [
+          8,
+          "Bulk 05"
+        ],
+        [
+          7,
+          "Bulk 04"
+        ],
+        [
+          6,
+          "Bulk 03"
+        ],
+        [
+          5,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 34,
+      "view": {
+        "@id": "/task_statuses?page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/task_statuses?page=1",
+        "hydra:last": "/task_statuses?page=2",
+        "hydra:next": "/task_statuses?page=2"
+      }
+    },
+    "items per page 0": {
+      "members": [
+        [
+          34,
+          "Bulk 31"
+        ],
+        [
+          33,
+          "Bulk 30"
+        ],
+        [
+          32,
+          "Bulk 29"
+        ],
+        [
+          31,
+          "Bulk 28"
+        ],
+        [
+          30,
+          "Bulk 27"
+        ],
+        [
+          29,
+          "Bulk 26"
+        ],
+        [
+          28,
+          "Bulk 25"
+        ],
+        [
+          27,
+          "Bulk 24"
+        ],
+        [
+          26,
+          "Bulk 23"
+        ],
+        [
+          25,
+          "Bulk 22"
+        ],
+        [
+          24,
+          "Bulk 21"
+        ],
+        [
+          23,
+          "Bulk 20"
+        ],
+        [
+          22,
+          "Bulk 19"
+        ],
+        [
+          21,
+          "Bulk 18"
+        ],
+        [
+          20,
+          "Bulk 17"
+        ],
+        [
+          19,
+          "Bulk 16"
+        ],
+        [
+          18,
+          "Bulk 15"
+        ],
+        [
+          17,
+          "Bulk 14"
+        ],
+        [
+          16,
+          "Bulk 13"
+        ],
+        [
+          15,
+          "Bulk 12"
+        ],
+        [
+          14,
+          "Bulk 11"
+        ],
+        [
+          13,
+          "Bulk 10"
+        ],
+        [
+          12,
+          "Bulk 09"
+        ],
+        [
+          11,
+          "Bulk 08"
+        ],
+        [
+          10,
+          "Bulk 07"
+        ],
+        [
+          9,
+          "Bulk 06"
+        ],
+        [
+          8,
+          "Bulk 05"
+        ],
+        [
+          7,
+          "Bulk 04"
+        ],
+        [
+          6,
+          "Bulk 03"
+        ],
+        [
+          5,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 34,
+      "view": {
+        "@id": "/task_statuses?items_per_page=0&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/task_statuses?items_per_page=0&page=1",
+        "hydra:last": "/task_statuses?items_per_page=0&page=2",
+        "hydra:next": "/task_statuses?items_per_page=0&page=2"
+      }
+    },
+    "items per page 1000": {
+      "members": [
+        [
+          34,
+          "Bulk 31"
+        ],
+        [
+          33,
+          "Bulk 30"
+        ],
+        [
+          32,
+          "Bulk 29"
+        ],
+        [
+          31,
+          "Bulk 28"
+        ],
+        [
+          30,
+          "Bulk 27"
+        ],
+        [
+          29,
+          "Bulk 26"
+        ],
+        [
+          28,
+          "Bulk 25"
+        ],
+        [
+          27,
+          "Bulk 24"
+        ],
+        [
+          26,
+          "Bulk 23"
+        ],
+        [
+          25,
+          "Bulk 22"
+        ],
+        [
+          24,
+          "Bulk 21"
+        ],
+        [
+          23,
+          "Bulk 20"
+        ],
+        [
+          22,
+          "Bulk 19"
+        ],
+        [
+          21,
+          "Bulk 18"
+        ],
+        [
+          20,
+          "Bulk 17"
+        ],
+        [
+          19,
+          "Bulk 16"
+        ],
+        [
+          18,
+          "Bulk 15"
+        ],
+        [
+          17,
+          "Bulk 14"
+        ],
+        [
+          16,
+          "Bulk 13"
+        ],
+        [
+          15,
+          "Bulk 12"
+        ],
+        [
+          14,
+          "Bulk 11"
+        ],
+        [
+          13,
+          "Bulk 10"
+        ],
+        [
+          12,
+          "Bulk 09"
+        ],
+        [
+          11,
+          "Bulk 08"
+        ],
+        [
+          10,
+          "Bulk 07"
+        ],
+        [
+          9,
+          "Bulk 06"
+        ],
+        [
+          8,
+          "Bulk 05"
+        ],
+        [
+          7,
+          "Bulk 04"
+        ],
+        [
+          6,
+          "Bulk 03"
+        ],
+        [
+          5,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 34,
+      "view": {
+        "@id": "/task_statuses?items_per_page=1000&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/task_statuses?items_per_page=1000&page=1",
+        "hydra:last": "/task_statuses?items_per_page=1000&page=2",
+        "hydra:next": "/task_statuses?items_per_page=1000&page=2"
+      }
+    },
+    "items per page 2": {
+      "members": [
+        [
+          34,
+          "Bulk 31"
+        ],
+        [
+          33,
+          "Bulk 30"
+        ],
+        [
+          32,
+          "Bulk 29"
+        ],
+        [
+          31,
+          "Bulk 28"
+        ],
+        [
+          30,
+          "Bulk 27"
+        ],
+        [
+          29,
+          "Bulk 26"
+        ],
+        [
+          28,
+          "Bulk 25"
+        ],
+        [
+          27,
+          "Bulk 24"
+        ],
+        [
+          26,
+          "Bulk 23"
+        ],
+        [
+          25,
+          "Bulk 22"
+        ],
+        [
+          24,
+          "Bulk 21"
+        ],
+        [
+          23,
+          "Bulk 20"
+        ],
+        [
+          22,
+          "Bulk 19"
+        ],
+        [
+          21,
+          "Bulk 18"
+        ],
+        [
+          20,
+          "Bulk 17"
+        ],
+        [
+          19,
+          "Bulk 16"
+        ],
+        [
+          18,
+          "Bulk 15"
+        ],
+        [
+          17,
+          "Bulk 14"
+        ],
+        [
+          16,
+          "Bulk 13"
+        ],
+        [
+          15,
+          "Bulk 12"
+        ],
+        [
+          14,
+          "Bulk 11"
+        ],
+        [
+          13,
+          "Bulk 10"
+        ],
+        [
+          12,
+          "Bulk 09"
+        ],
+        [
+          11,
+          "Bulk 08"
+        ],
+        [
+          10,
+          "Bulk 07"
+        ],
+        [
+          9,
+          "Bulk 06"
+        ],
+        [
+          8,
+          "Bulk 05"
+        ],
+        [
+          7,
+          "Bulk 04"
+        ],
+        [
+          6,
+          "Bulk 03"
+        ],
+        [
+          5,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 34,
+      "view": {
+        "@id": "/task_statuses?items_per_page=2&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/task_statuses?items_per_page=2&page=1",
+        "hydra:last": "/task_statuses?items_per_page=2&page=2",
+        "hydra:next": "/task_statuses?items_per_page=2&page=2"
+      }
+    },
+    "items per page text": {
+      "members": [
+        [
+          34,
+          "Bulk 31"
+        ],
+        [
+          33,
+          "Bulk 30"
+        ],
+        [
+          32,
+          "Bulk 29"
+        ],
+        [
+          31,
+          "Bulk 28"
+        ],
+        [
+          30,
+          "Bulk 27"
+        ],
+        [
+          29,
+          "Bulk 26"
+        ],
+        [
+          28,
+          "Bulk 25"
+        ],
+        [
+          27,
+          "Bulk 24"
+        ],
+        [
+          26,
+          "Bulk 23"
+        ],
+        [
+          25,
+          "Bulk 22"
+        ],
+        [
+          24,
+          "Bulk 21"
+        ],
+        [
+          23,
+          "Bulk 20"
+        ],
+        [
+          22,
+          "Bulk 19"
+        ],
+        [
+          21,
+          "Bulk 18"
+        ],
+        [
+          20,
+          "Bulk 17"
+        ],
+        [
+          19,
+          "Bulk 16"
+        ],
+        [
+          18,
+          "Bulk 15"
+        ],
+        [
+          17,
+          "Bulk 14"
+        ],
+        [
+          16,
+          "Bulk 13"
+        ],
+        [
+          15,
+          "Bulk 12"
+        ],
+        [
+          14,
+          "Bulk 11"
+        ],
+        [
+          13,
+          "Bulk 10"
+        ],
+        [
+          12,
+          "Bulk 09"
+        ],
+        [
+          11,
+          "Bulk 08"
+        ],
+        [
+          10,
+          "Bulk 07"
+        ],
+        [
+          9,
+          "Bulk 06"
+        ],
+        [
+          8,
+          "Bulk 05"
+        ],
+        [
+          7,
+          "Bulk 04"
+        ],
+        [
+          6,
+          "Bulk 03"
+        ],
+        [
+          5,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 34,
+      "view": {
+        "@id": "/task_statuses?items_per_page=abc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/task_statuses?items_per_page=abc&page=1",
+        "hydra:last": "/task_statuses?items_per_page=abc&page=2",
+        "hydra:next": "/task_statuses?items_per_page=abc&page=2"
+      }
+    },
+    "name, order and page together": {
+      "members": [
+        [
+          34,
+          "Bulk 31"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 31,
+      "view": {
+        "@id": "/task_statuses?name=bulk&order%5Bname%5D=asc&items_per_page=5&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/task_statuses?name=bulk&order%5Bname%5D=asc&items_per_page=5&page=1",
+        "hydra:last": "/task_statuses?name=bulk&order%5Bname%5D=asc&items_per_page=5&page=2",
+        "hydra:previous": "/task_statuses?name=bulk&order%5Bname%5D=asc&items_per_page=5&page=1"
+      }
+    },
+    "page 2": {
+      "members": [
+        [
+          4,
+          "Bulk 01"
+        ],
+        [
+          3,
+          "Done"
+        ],
+        [
+          2,
+          "In progress"
+        ],
+        [
+          1,
+          "To do"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 34,
+      "view": {
+        "@id": "/task_statuses?page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/task_statuses?page=1",
+        "hydra:last": "/task_statuses?page=2",
+        "hydra:previous": "/task_statuses?page=1"
+      }
+    },
+    "page past the end": {
+      "members": [],
+      "refusal": null,
+      "status": 200,
+      "total": 34,
+      "view": {
+        "@id": "/task_statuses?page=99",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/task_statuses?page=1",
+        "hydra:last": "/task_statuses?page=2",
+        "hydra:previous": "/task_statuses?page=98"
+      }
+    },
+    "unknown filter": {
+      "members": [
+        [
+          34,
+          "Bulk 31"
+        ],
+        [
+          33,
+          "Bulk 30"
+        ],
+        [
+          32,
+          "Bulk 29"
+        ],
+        [
+          31,
+          "Bulk 28"
+        ],
+        [
+          30,
+          "Bulk 27"
+        ],
+        [
+          29,
+          "Bulk 26"
+        ],
+        [
+          28,
+          "Bulk 25"
+        ],
+        [
+          27,
+          "Bulk 24"
+        ],
+        [
+          26,
+          "Bulk 23"
+        ],
+        [
+          25,
+          "Bulk 22"
+        ],
+        [
+          24,
+          "Bulk 21"
+        ],
+        [
+          23,
+          "Bulk 20"
+        ],
+        [
+          22,
+          "Bulk 19"
+        ],
+        [
+          21,
+          "Bulk 18"
+        ],
+        [
+          20,
+          "Bulk 17"
+        ],
+        [
+          19,
+          "Bulk 16"
+        ],
+        [
+          18,
+          "Bulk 15"
+        ],
+        [
+          17,
+          "Bulk 14"
+        ],
+        [
+          16,
+          "Bulk 13"
+        ],
+        [
+          15,
+          "Bulk 12"
+        ],
+        [
+          14,
+          "Bulk 11"
+        ],
+        [
+          13,
+          "Bulk 10"
+        ],
+        [
+          12,
+          "Bulk 09"
+        ],
+        [
+          11,
+          "Bulk 08"
+        ],
+        [
+          10,
+          "Bulk 07"
+        ],
+        [
+          9,
+          "Bulk 06"
+        ],
+        [
+          8,
+          "Bulk 05"
+        ],
+        [
+          7,
+          "Bulk 04"
+        ],
+        [
+          6,
+          "Bulk 03"
+        ],
+        [
+          5,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 34,
+      "view": {
+        "@id": "/task_statuses?foo=bar&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/task_statuses?foo=bar&page=1",
+        "hydra:last": "/task_statuses?foo=bar&page=2",
+        "hydra:next": "/task_statuses?foo=bar&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:52:43.643Z",
+  "milliseconds": 202
+}

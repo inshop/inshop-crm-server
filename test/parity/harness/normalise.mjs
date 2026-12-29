@@ -1,21 +1,53 @@
 import { Buffer } from 'node:buffer';
+import { clockNow } from '../clock.mjs';
 import { isRecord, joinPath, matchesField } from './values.mjs';
 
 // The one normaliser of the parity harness, for both targets. It makes what a capture saw plain
 // data, and replaces the values that cannot be fixed (a token, a salted hash, the address of the
-// target, an opaque random token) by numbered placeholders, so both targets compare the same way.
-const FORMS = ['token', 'hash', 'address', 'random'];
+// target, an opaque random token, a time of day) by placeholders, so both targets compare the same
+// way. A numbered placeholder keeps which values are equal; a clock placeholder keeps no number,
+// since two times of day that coincide in one run need not coincide in the next.
+const FORMS = ['token', 'hash', 'address', 'random', 'clock'];
 // The forms replaced inside a string, by the text they match, and not as a whole value.
-const IN_TEXT = ['address', 'random'];
+const IN_TEXT = ['address', 'random', 'clock'];
+// The forms whose rule names a pattern, which matches the text the rule replaces.
+const PATTERN_FORMS = ['random', 'clock'];
 const HASH = /^\$(?:2[aby]|argon2[a-z]*)\$/;
 const JWT = /^[\w-]+\.[\w-]+\.[\w-]+$/;
 
 /**
- * A rule names one field. A `random` rule also names its `pattern`, a regular expression that
- * matches the token itself, so a lookbehind can pick it out of a link or a mail body.
- * @typedef {{ field: string, form: 'token' | 'hash' | 'address' | 'random', pattern?: string }} Rule
+ * A rule names one field. A `random` or `clock` rule also names its `pattern`, a regular expression
+ * that matches the token itself, so a lookbehind can pick it out of a link or a mail body.
+ * @typedef {{ field: string, form: 'token' | 'hash' | 'address' | 'random' | 'clock', pattern?: string }} Rule
  * @typedef {{ rules?: Rule[], unordered?: string[] }} Options
  */
+
+// The time fields of the old API's answers, its table columns and its history: a value at any path
+// depth of a capture that ends in one of these names holds a time.
+const TIME_FIELDS = ['createdAt', 'updatedAt', 'created_at', 'updated_at', 'logged_at', 'version'];
+
+// The time of day of a date-time string on the given day ("2026-01-15T12:00:00+00:00" or
+// "2026-01-15 12:00:00"). The lookbehind keeps the date, so a time on another day is not matched.
+function timeOfDayOn(day) {
+  return `(?<=${day}[T ])\\d{2}:\\d{2}:\\d{2}`;
+}
+
+/**
+ * The rules of the time fields: a time of day on the clock's day is a clock placeholder, since the
+ * services write it while the clock is fixed. A time on another day, such as a record the seed holds
+ * in the past, is compared exactly. Depths 0 to 4 cover the captures of the areas.
+ * @returns {Rule[]}
+ */
+export function timeRules() {
+  const pattern = timeOfDayOn(clockNow().toISOString().slice(0, 10));
+  return Array.from({ length: 5 }, (_, depth) => depth).flatMap((depth) =>
+    TIME_FIELDS.map((field) => ({
+      field: [...Array(depth).fill('*'), field].join('.'),
+      form: 'clock',
+      pattern,
+    })),
+  );
+}
 
 // Returns the normalised value and, for every rule, how many values it replaced, keyed by its
 // form and field. A list named as unordered is sorted before the numbering.
@@ -30,8 +62,8 @@ export function normalise(seen, { rules = [], unordered = [] }, address) {
     if (!FORMS.includes(rule.form)) {
       throw new Error(`the rule of ${rule.field} names no form: ${rule.form}`);
     }
-    if (rule.form === 'random' && typeof rule.pattern !== 'string') {
-      throw new Error(`the rule of ${rule.field} is random and names no pattern`);
+    if (PATTERN_FORMS.includes(rule.form) && typeof rule.pattern !== 'string') {
+      throw new Error(`the rule of ${rule.field} is ${rule.form} and names no pattern`);
     }
   }
   const plain = plainAt(seen, '');
@@ -112,7 +144,7 @@ function sortKeyAt(value, path, ctx) {
       Object.keys(value).map((key) => [key, sortKeyAt(value[key], joinPath(path, key), ctx)]),
     );
   }
-  const text = inTextAt(value, path, ctx, () => 0);
+  const text = inTextAt(value, path, ctx, (rule) => placeholderOf(rule, 0));
   const hit = ruleFor(ctx, path, text);
   return hit === undefined ? text : hit.found.render(0);
 }
@@ -129,7 +161,8 @@ function replaceAt(value, path, ctx) {
   }
   const text = inTextAt(value, path, ctx, (rule, match) => {
     ctx.state.replaced[keyOf(rule)] += 1;
-    return numberFor(ctx.state, rule.form, match);
+    const number = rule.form === 'clock' ? 0 : numberFor(ctx.state, rule.form, match);
+    return placeholderOf(rule, number);
   });
   const hit = ruleFor(ctx, path, text);
   if (hit === undefined) {
@@ -139,22 +172,23 @@ function replaceAt(value, path, ctx) {
   return hit.found.render(numberFor(ctx.state, hit.rule.form, hit.found.key));
 }
 
-// Replaces each match of a random or address rule of this path inside the string, by its
-// placeholder, `<random:n>` or `<address:n>`, where numberOf gives its number. The match is the
-// token or the address itself, so a link or an error text keeps its other text. A value that is
-// not a string, or holds no match, stays.
-function inTextAt(value, path, ctx, numberOf) {
+// The placeholder of a match of an in-text rule: a clock time has none, and every other form has the
+// number its match gets, so equal matches share it.
+function placeholderOf(rule, number) {
+  return rule.form === 'clock' ? '<clock>' : `<${rule.form}:${String(number)}>`;
+}
+
+// Replaces each match of an in-text rule of this path inside the string by the placeholder that
+// onMatch gives it. The match is the token or the address itself, so a link or an error text keeps
+// its other text. A value that is not a string, or holds no match, stays.
+function inTextAt(value, path, ctx, onMatch) {
   if (typeof value !== 'string') {
     return value;
   }
   return ctx.rules
     .filter((rule) => IN_TEXT.includes(rule.form) && matchesField(rule.field, path))
     .reduce(
-      (text, rule) =>
-        text.replace(
-          textPattern(rule, ctx),
-          (match) => `<${rule.form}:${String(numberOf(rule, match))}>`,
-        ),
+      (text, rule) => text.replace(textPattern(rule, ctx), (match) => onMatch(rule, match)),
       value,
     );
 }
@@ -172,8 +206,8 @@ function escapeRegExp(text) {
   return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
-// The first rule whose field is this path and whose form the value has. A random or address rule
-// is applied inside the string by inTextAt, so it has no whole-value form.
+// The first rule whose field is this path and whose form the value has. A random, clock or address
+// rule is applied inside the string by inTextAt, so it has no whole-value form and is skipped here.
 function ruleFor({ rules }, path, value) {
   for (const rule of rules) {
     if (!matchesField(rule.field, path) || IN_TEXT.includes(rule.form)) {

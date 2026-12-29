@@ -1,0 +1,273 @@
+{
+  "value": {
+    "address": {
+      "body": {
+        "@context": "/contexts/Address",
+        "@id": "/addresses/51",
+        "@type": "Address",
+        "apartment": null,
+        "building": "1",
+        "city": "Riga",
+        "client": {
+          "@id": "/clients/11",
+          "@type": "Client",
+          "createdAt": "2026-01-15T<clock>+00:00",
+          "createdBy": "1",
+          "id": 11,
+          "isActive": true,
+          "name": "Value listed",
+          "updatedAt": "2026-01-15T<clock>+00:00",
+          "updatedBy": "1"
+        },
+        "comment": null,
+        "country": {
+          "@id": "/countries/6",
+          "@type": "Country",
+          "createdAt": "2026-01-15T<clock>+00:00",
+          "createdBy": "1",
+          "id": 6,
+          "isActive": true,
+          "name": "Atlantis",
+          "updatedAt": "2026-01-15T<clock>+00:00",
+          "updatedBy": "1"
+        },
+        "createdAt": "2026-01-15T<clock>+00:00",
+        "createdBy": "1",
+        "district": null,
+        "id": 51,
+        "isActive": true,
+        "postCode": null,
+        "region": null,
+        "street": "Main",
+        "updatedAt": "2026-01-15T<clock>+00:00",
+        "updatedBy": "1"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/addresses/51"
+      },
+      "status": 201
+    },
+    "client": {
+      "body": {
+        "@context": "/contexts/Client",
+        "@id": "/clients/11",
+        "@type": "Client",
+        "addresses": [],
+        "contacts": [],
+        "createdAt": "2026-01-15T<clock>+00:00",
+        "createdBy": "1",
+        "description": null,
+        "id": 11,
+        "isActive": true,
+        "labels": [],
+        "name": "Value listed",
+        "projects": [],
+        "updatedAt": "2026-01-15T<clock>+00:00",
+        "updatedBy": "1",
+        "username": "value-listed@example.test"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/clients/11"
+      },
+      "status": 201
+    },
+    "created": {
+      "body": {
+        "@context": "/contexts/Country",
+        "@id": "/countries/6",
+        "@type": "Country",
+        "createdAt": "2026-01-15T<clock>+00:00",
+        "createdBy": "1",
+        "id": 6,
+        "isActive": true,
+        "name": "Atlantis",
+        "updatedAt": "2026-01-15T<clock>+00:00",
+        "updatedBy": "1"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/countries/6"
+      },
+      "status": 201
+    },
+    "listed": {
+      "body": {
+        "@context": "/contexts/Country",
+        "@id": "/countries",
+        "@type": "hydra:Collection",
+        "hydra:member": [
+          {
+            "@id": "/countries/6",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": "1",
+            "id": 6,
+            "isActive": true,
+            "name": "Atlantis",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": "1"
+          }
+        ],
+        "hydra:search": {
+          "@type": "hydra:IriTemplate",
+          "hydra:mapping": [
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id[]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "name"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "order[id]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "order[name]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "order[createdAt]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "order[updatedAt]"
+            }
+          ],
+          "hydra:template": "/countries{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,order[id],order[name],order[createdAt],order[updatedAt]}",
+          "hydra:variableRepresentation": "BasicRepresentation"
+        },
+        "hydra:totalItems": 1,
+        "hydra:view": {
+          "@id": "/countries?name=Atlantis",
+          "@type": "hydra:PartialCollectionView"
+        }
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": null
+      },
+      "status": 200
+    },
+    "stored": [
+      {
+        "building": "1",
+        "city": "Riga",
+        "client_id": 11,
+        "country_id": 6,
+        "id": 51,
+        "street": "Main",
+        "username": "value-listed@example.test"
+      }
+    ]
+  },
+  "replaced": {
+    "clock:createdAt": 0,
+    "clock:updatedAt": 0,
+    "clock:created_at": 0,
+    "clock:updated_at": 0,
+    "clock:logged_at": 0,
+    "clock:version": 0,
+    "clock:*.createdAt": 0,
+    "clock:*.updatedAt": 0,
+    "clock:*.created_at": 0,
+    "clock:*.updated_at": 0,
+    "clock:*.logged_at": 0,
+    "clock:*.version": 0,
+    "clock:*.*.createdAt": 3,
+    "clock:*.*.updatedAt": 3,
+    "clock:*.*.created_at": 0,
+    "clock:*.*.updated_at": 0,
+    "clock:*.*.logged_at": 0,
+    "clock:*.*.version": 0,
+    "clock:*.*.*.createdAt": 2,
+    "clock:*.*.*.updatedAt": 2,
+    "clock:*.*.*.created_at": 0,
+    "clock:*.*.*.updated_at": 0,
+    "clock:*.*.*.logged_at": 0,
+    "clock:*.*.*.version": 0,
+    "clock:*.*.*.*.createdAt": 1,
+    "clock:*.*.*.*.updatedAt": 1,
+    "clock:*.*.*.*.created_at": 0,
+    "clock:*.*.*.*.updated_at": 0,
+    "clock:*.*.*.*.logged_at": 0,
+    "clock:*.*.*.*.version": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:55:57.055Z",
+  "milliseconds": 389
+}

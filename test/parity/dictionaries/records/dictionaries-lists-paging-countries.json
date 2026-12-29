@@ -1,0 +1,881 @@
+{
+  "value": {
+    "default page": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/countries?page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?page=1",
+        "hydra:last": "/countries?page=2",
+        "hydra:next": "/countries?page=2"
+      }
+    },
+    "items per page 0": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/countries?items_per_page=0&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?items_per_page=0&page=1",
+        "hydra:last": "/countries?items_per_page=0&page=2",
+        "hydra:next": "/countries?items_per_page=0&page=2"
+      }
+    },
+    "items per page 1000": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/countries?items_per_page=1000&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?items_per_page=1000&page=1",
+        "hydra:last": "/countries?items_per_page=1000&page=2",
+        "hydra:next": "/countries?items_per_page=1000&page=2"
+      }
+    },
+    "items per page 2": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/countries?items_per_page=2&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?items_per_page=2&page=1",
+        "hydra:last": "/countries?items_per_page=2&page=2",
+        "hydra:next": "/countries?items_per_page=2&page=2"
+      }
+    },
+    "items per page text": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/countries?items_per_page=abc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?items_per_page=abc&page=1",
+        "hydra:last": "/countries?items_per_page=abc&page=2",
+        "hydra:next": "/countries?items_per_page=abc&page=2"
+      }
+    },
+    "name, order and page together": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 31,
+      "view": {
+        "@id": "/countries?name=bulk&order%5Bname%5D=asc&items_per_page=5&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?name=bulk&order%5Bname%5D=asc&items_per_page=5&page=1",
+        "hydra:last": "/countries?name=bulk&order%5Bname%5D=asc&items_per_page=5&page=2",
+        "hydra:previous": "/countries?name=bulk&order%5Bname%5D=asc&items_per_page=5&page=1"
+      }
+    },
+    "page 2": {
+      "members": [
+        [
+          6,
+          "Bulk 01"
+        ],
+        [
+          5,
+          "Kuwait"
+        ],
+        [
+          4,
+          "Kazakhstan"
+        ],
+        [
+          3,
+          "Mayotte"
+        ],
+        [
+          2,
+          "Mongolia"
+        ],
+        [
+          1,
+          "Liechtenstein"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/countries?page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?page=1",
+        "hydra:last": "/countries?page=2",
+        "hydra:previous": "/countries?page=1"
+      }
+    },
+    "page past the end": {
+      "members": [],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/countries?page=99",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?page=1",
+        "hydra:last": "/countries?page=2",
+        "hydra:previous": "/countries?page=98"
+      }
+    },
+    "unknown filter": {
+      "members": [
+        [
+          36,
+          "Bulk 31"
+        ],
+        [
+          35,
+          "Bulk 30"
+        ],
+        [
+          34,
+          "Bulk 29"
+        ],
+        [
+          33,
+          "Bulk 28"
+        ],
+        [
+          32,
+          "Bulk 27"
+        ],
+        [
+          31,
+          "Bulk 26"
+        ],
+        [
+          30,
+          "Bulk 25"
+        ],
+        [
+          29,
+          "Bulk 24"
+        ],
+        [
+          28,
+          "Bulk 23"
+        ],
+        [
+          27,
+          "Bulk 22"
+        ],
+        [
+          26,
+          "Bulk 21"
+        ],
+        [
+          25,
+          "Bulk 20"
+        ],
+        [
+          24,
+          "Bulk 19"
+        ],
+        [
+          23,
+          "Bulk 18"
+        ],
+        [
+          22,
+          "Bulk 17"
+        ],
+        [
+          21,
+          "Bulk 16"
+        ],
+        [
+          20,
+          "Bulk 15"
+        ],
+        [
+          19,
+          "Bulk 14"
+        ],
+        [
+          18,
+          "Bulk 13"
+        ],
+        [
+          17,
+          "Bulk 12"
+        ],
+        [
+          16,
+          "Bulk 11"
+        ],
+        [
+          15,
+          "Bulk 10"
+        ],
+        [
+          14,
+          "Bulk 09"
+        ],
+        [
+          13,
+          "Bulk 08"
+        ],
+        [
+          12,
+          "Bulk 07"
+        ],
+        [
+          11,
+          "Bulk 06"
+        ],
+        [
+          10,
+          "Bulk 05"
+        ],
+        [
+          9,
+          "Bulk 04"
+        ],
+        [
+          8,
+          "Bulk 03"
+        ],
+        [
+          7,
+          "Bulk 02"
+        ]
+      ],
+      "refusal": null,
+      "status": 200,
+      "total": 36,
+      "view": {
+        "@id": "/countries?foo=bar&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?foo=bar&page=1",
+        "hydra:last": "/countries?foo=bar&page=2",
+        "hydra:next": "/countries?foo=bar&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:51:54.642Z",
+  "milliseconds": 1286
+}

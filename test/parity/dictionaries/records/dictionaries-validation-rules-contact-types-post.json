@@ -1,0 +1,60 @@
+{
+  "value": {
+    "empty body": {
+      "status": 422,
+      "violations": [
+        {
+          "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+          "message": "This value should not be blank.",
+          "propertyPath": "name"
+        }
+      ]
+    },
+    "isActive false": {
+      "status": 201,
+      "violations": null
+    },
+    "isActive text": {
+      "status": 400,
+      "violations": null
+    },
+    "name 255 characters": {
+      "status": 201,
+      "violations": null
+    },
+    "name 256 characters": {
+      "status": 500,
+      "violations": null
+    },
+    "name a number": {
+      "status": 400,
+      "violations": null
+    },
+    "name blank": {
+      "status": 422,
+      "violations": [
+        {
+          "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+          "message": "This value should not be blank.",
+          "propertyPath": "name"
+        }
+      ]
+    },
+    "name spaces": {
+      "status": 201,
+      "violations": null
+    },
+    "unknown field": {
+      "status": 201,
+      "violations": null
+    },
+    "valid": {
+      "status": 201,
+      "violations": null
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:55:29.868Z",
+  "milliseconds": 382
+}

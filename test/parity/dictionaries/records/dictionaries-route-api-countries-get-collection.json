@@ -1,0 +1,400 @@
+{
+  "value": {
+    "demo": {
+      "body": {
+        "@context": "/contexts/Country",
+        "@id": "/countries",
+        "@type": "hydra:Collection",
+        "hydra:member": [
+          {
+            "@id": "/countries/5",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Kuwait",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/countries/4",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Kazakhstan",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Mayotte",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/countries/2",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Mongolia",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/countries/1",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Liechtenstein",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          }
+        ],
+        "hydra:search": {
+          "@type": "hydra:IriTemplate",
+          "hydra:mapping": [
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id[]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "name"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "order[id]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "order[name]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "order[createdAt]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "order[updatedAt]"
+            }
+          ],
+          "hydra:template": "/countries{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,order[id],order[name],order[createdAt],order[updatedAt]}",
+          "hydra:variableRepresentation": "BasicRepresentation"
+        },
+        "hydra:totalItems": 5
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": null
+      },
+      "status": 200
+    },
+    "noToken": {
+      "body": {
+        "code": 401,
+        "message": "JWT Token not found"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/json",
+        "location": null
+      },
+      "status": 401
+    },
+    "success": {
+      "body": {
+        "@context": "/contexts/Country",
+        "@id": "/countries",
+        "@type": "hydra:Collection",
+        "hydra:member": [
+          {
+            "@id": "/countries/5",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Kuwait",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/countries/4",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Kazakhstan",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Mayotte",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/countries/2",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Mongolia",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/countries/1",
+            "@type": "Country",
+            "createdAt": "2026-01-15T<clock>+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Liechtenstein",
+            "updatedAt": "2026-01-15T<clock>+00:00",
+            "updatedBy": null
+          }
+        ],
+        "hydra:search": {
+          "@type": "hydra:IriTemplate",
+          "hydra:mapping": [
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "createdAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_before]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "updatedAt[strictly_after]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "id[]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "name"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "id",
+              "required": false,
+              "variable": "order[id]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "name",
+              "required": false,
+              "variable": "order[name]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "createdAt",
+              "required": false,
+              "variable": "order[createdAt]"
+            },
+            {
+              "@type": "IriTemplateMapping",
+              "property": "updatedAt",
+              "required": false,
+              "variable": "order[updatedAt]"
+            }
+          ],
+          "hydra:template": "/countries{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,order[id],order[name],order[createdAt],order[updatedAt]}",
+          "hydra:variableRepresentation": "BasicRepresentation"
+        },
+        "hydra:totalItems": 5
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": null
+      },
+      "status": 200
+    },
+    "wrongFormat": {
+      "body": {
+        "detail": "Format \"xml\" is not supported",
+        "title": "An error occurred",
+        "type": "https://tools.ietf.org/html/rfc2616#section-10"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/problem+json; charset=utf-8",
+        "location": null
+      },
+      "status": 404
+    }
+  },
+  "replaced": {
+    "clock:createdAt": 0,
+    "clock:updatedAt": 0,
+    "clock:created_at": 0,
+    "clock:updated_at": 0,
+    "clock:logged_at": 0,
+    "clock:version": 0,
+    "clock:*.createdAt": 0,
+    "clock:*.updatedAt": 0,
+    "clock:*.created_at": 0,
+    "clock:*.updated_at": 0,
+    "clock:*.logged_at": 0,
+    "clock:*.version": 0,
+    "clock:*.*.createdAt": 0,
+    "clock:*.*.updatedAt": 0,
+    "clock:*.*.created_at": 0,
+    "clock:*.*.updated_at": 0,
+    "clock:*.*.logged_at": 0,
+    "clock:*.*.version": 0,
+    "clock:*.*.*.createdAt": 0,
+    "clock:*.*.*.updatedAt": 0,
+    "clock:*.*.*.created_at": 0,
+    "clock:*.*.*.updated_at": 0,
+    "clock:*.*.*.logged_at": 0,
+    "clock:*.*.*.version": 0,
+    "clock:*.*.*.*.createdAt": 10,
+    "clock:*.*.*.*.updatedAt": 10,
+    "clock:*.*.*.*.created_at": 0,
+    "clock:*.*.*.*.updated_at": 0,
+    "clock:*.*.*.*.logged_at": 0,
+    "clock:*.*.*.*.version": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:53:05.770Z",
+  "milliseconds": 82
+}

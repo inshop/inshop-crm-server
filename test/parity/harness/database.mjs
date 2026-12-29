@@ -1,34 +1,16 @@
 import { targetOf } from '../settings.mjs';
 import { runIn } from '../services.mjs';
 
-// Reads rows of the old API's database through legacy-db, in one psql call. PostgreSQL answers the
-// rows as one JSON array, so each row is an object, and a date or a timestamp comes back as a string.
+// The one path to the old API's database through legacy-db, in one psql call per statement. Each call
+// stops at its first error, and a failure throws with the error output.
 /**
- * @param {string} sql one query, with or without a trailing semicolon
- * @returns {Promise<Record<string, unknown>[]>}
- */
-export async function rows(sql) {
-  // The query ends on its own line, so a trailing `--` comment in sql cannot swallow the `) q`.
-  const body = sql.trim().replace(/;$/, '');
-  return JSON.parse(await psql(`select coalesce(json_agg(q), '[]') from (\n${body}\n) q`));
-}
-
-// Sends one write or statement to the old API's database, for a scenario's setup, through the same
-// psql call as rows. It throws with psql's error output when the statement fails.
-/**
- * @param {string} sql one statement, with or without a trailing semicolon
- * @returns {Promise<void>}
+ * @param {string} sql one statement or script, run as one psql command
+ * @returns {Promise<string>} what psql printed
  */
 export async function execute(sql) {
-  await psql(sql);
-}
-
-// Runs one statement through psql in legacy-db and returns its output, and refuses the new target
-// before any command runs.
-async function psql(sql) {
   if (targetOf() === 'new') {
     throw new Error(
-      'PARITY_TARGET=new has no database yet: a database query needs the legacy target',
+      'PARITY_TARGET=new has no database yet: a database call needs the legacy target',
     );
   }
   const result = await runIn('legacy-db', [
@@ -47,4 +29,16 @@ async function psql(sql) {
     throw new Error(`psql exited ${String(result.exitCode)}: ${result.stderr.trim()}`);
   }
   return result.stdout;
+}
+
+// Reads rows of the old API's database. PostgreSQL answers the rows as one JSON array, so each row
+// is an object, and a date or a timestamp comes back as a string.
+/**
+ * @param {string} sql one query, with or without a trailing semicolon
+ * @returns {Promise<Record<string, unknown>[]>}
+ */
+export async function rows(sql) {
+  // The query ends on its own line, so a trailing `--` comment in sql cannot swallow the `) q`.
+  const body = sql.trim().replace(/;$/, '');
+  return JSON.parse(await execute(`select coalesce(json_agg(q), '[]') from (\n${body}\n) q`));
 }

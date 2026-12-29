@@ -1,0 +1,202 @@
+{
+  "value": {
+    "created": {
+      "body": {
+        "@context": "/contexts/ContactType",
+        "@id": "/contact_types/6",
+        "@type": "ContactType",
+        "createdAt": "2026-01-15T<clock>+00:00",
+        "createdBy": "1",
+        "id": 6,
+        "isActive": true,
+        "name": "Pager",
+        "updatedAt": "2026-01-15T<clock>+00:00",
+        "updatedBy": "1"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/contact_types/6"
+      },
+      "status": 201
+    },
+    "empty": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "The content-type \"\" is not supported. Supported MIME types are \"application/ld+json\", \"application/json\", \"text/html\".",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": null
+      },
+      "status": 415
+    },
+    "history": [
+      {
+        "action": "create",
+        "data": "a:3:{s:2:\"id\";s:1:\"6\";s:4:\"name\";s:5:\"Pager\";s:8:\"isActive\";s:3:\"yes\";}",
+        "id": 428,
+        "logged_at": "2026-01-15T<clock>",
+        "object_class": "App\\Entity\\ContactType",
+        "object_id": "6",
+        "username": "demo",
+        "version": "2026-01-15 <clock>"
+      }
+    ],
+    "invalid": {
+      "body": {
+        "@context": "/contexts/ConstraintViolationList",
+        "@type": "ConstraintViolationList",
+        "hydra:description": "name: This value should not be blank.",
+        "hydra:title": "An error occurred",
+        "violations": [
+          {
+            "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+            "message": "This value should not be blank.",
+            "propertyPath": "name"
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": null
+      },
+      "status": 422
+    },
+    "noToken": {
+      "body": {
+        "code": 401,
+        "message": "JWT Token not found"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/json",
+        "location": null
+      },
+      "status": 401
+    },
+    "table": [
+      {
+        "created_at": "2018-06-16T11:56:28",
+        "created_by": null,
+        "id": 1,
+        "is_active": true,
+        "name": "Phone",
+        "updated_at": "2018-06-16T11:56:28",
+        "updated_by": null
+      },
+      {
+        "created_at": "2018-06-16T11:56:39",
+        "created_by": null,
+        "id": 2,
+        "is_active": true,
+        "name": "Mobile",
+        "updated_at": "2018-06-16T11:56:39",
+        "updated_by": null
+      },
+      {
+        "created_at": "2018-06-16T11:56:39",
+        "created_by": null,
+        "id": 3,
+        "is_active": true,
+        "name": "Fax",
+        "updated_at": "2018-06-16T11:56:39",
+        "updated_by": null
+      },
+      {
+        "created_at": "2018-06-16T11:56:39",
+        "created_by": null,
+        "id": 4,
+        "is_active": true,
+        "name": "Email",
+        "updated_at": "2018-06-16T11:56:39",
+        "updated_by": null
+      },
+      {
+        "created_at": "2018-06-16T11:56:28",
+        "created_by": null,
+        "id": 5,
+        "is_active": true,
+        "name": "WWW",
+        "updated_at": "2018-06-16T11:56:28",
+        "updated_by": null
+      },
+      {
+        "created_at": "2026-01-15T<clock>",
+        "created_by": "1",
+        "id": 6,
+        "is_active": true,
+        "name": "Pager",
+        "updated_at": "2026-01-15T<clock>",
+        "updated_by": "1"
+      }
+    ],
+    "wrongFormat": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Invalid IRI \"not an object\".",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": null
+      },
+      "status": 400
+    },
+    "wrongType": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "The type of the \"name\" attribute must be \"string\", \"integer\" given.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": null
+      },
+      "status": 400
+    }
+  },
+  "replaced": {
+    "clock:createdAt": 0,
+    "clock:updatedAt": 0,
+    "clock:created_at": 0,
+    "clock:updated_at": 0,
+    "clock:logged_at": 0,
+    "clock:version": 0,
+    "clock:*.createdAt": 0,
+    "clock:*.updatedAt": 0,
+    "clock:*.created_at": 0,
+    "clock:*.updated_at": 0,
+    "clock:*.logged_at": 0,
+    "clock:*.version": 0,
+    "clock:*.*.createdAt": 1,
+    "clock:*.*.updatedAt": 1,
+    "clock:*.*.created_at": 1,
+    "clock:*.*.updated_at": 1,
+    "clock:*.*.logged_at": 1,
+    "clock:*.*.version": 1,
+    "clock:*.*.*.createdAt": 0,
+    "clock:*.*.*.updatedAt": 0,
+    "clock:*.*.*.created_at": 0,
+    "clock:*.*.*.updated_at": 0,
+    "clock:*.*.*.logged_at": 0,
+    "clock:*.*.*.version": 0,
+    "clock:*.*.*.*.createdAt": 0,
+    "clock:*.*.*.*.updatedAt": 0,
+    "clock:*.*.*.*.created_at": 0,
+    "clock:*.*.*.*.updated_at": 0,
+    "clock:*.*.*.*.logged_at": 0,
+    "clock:*.*.*.*.version": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:52:55.177Z",
+  "milliseconds": 2214
+}

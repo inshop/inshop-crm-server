@@ -1,0 +1,617 @@
+{
+  "value": {
+    "unused": {
+      "answer": {
+        "body": "",
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": null,
+          "location": null
+        },
+        "status": 204
+      },
+      "history": [
+        {
+          "action": "remove",
+          "data": "a:1:{s:4:\"name\";s:13:\"Pager (ID: 6)\";}",
+          "id": 428,
+          "logged_at": "2026-01-15T<clock>",
+          "object_class": "App\\Entity\\ContactType",
+          "object_id": null,
+          "username": "demo",
+          "version": "2026-01-15 <clock>"
+        }
+      ],
+      "holds": [
+        {
+          "client_id": 1,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 1,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "(312) 617-9823"
+        },
+        {
+          "client_id": 1,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 2,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "gerda23@gmail.com"
+        },
+        {
+          "client_id": 2,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 3,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+15517016613"
+        },
+        {
+          "client_id": 2,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 4,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "velda87@yahoo.com"
+        },
+        {
+          "client_id": 3,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 5,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+1-559-419-1285"
+        },
+        {
+          "client_id": 3,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 6,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "cesar15@gmail.com"
+        },
+        {
+          "client_id": 4,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 7,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "845.683.3009"
+        },
+        {
+          "client_id": 4,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 8,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "eino53@koelpin.org"
+        },
+        {
+          "client_id": 5,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 9,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "1-971-629-2309"
+        },
+        {
+          "client_id": 5,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 10,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "wvon@gmail.com"
+        },
+        {
+          "client_id": 6,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 11,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "(434) 252-8646"
+        },
+        {
+          "client_id": 6,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 12,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "rhiannon90@rowe.biz"
+        },
+        {
+          "client_id": 7,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 13,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+1-425-679-7465"
+        },
+        {
+          "client_id": 7,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 14,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "arianna.dickens@smith.com"
+        },
+        {
+          "client_id": 8,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 15,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+1.820.384.1015"
+        },
+        {
+          "client_id": 8,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 16,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "lowe.abigail@collins.info"
+        },
+        {
+          "client_id": 9,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 17,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "1-913-990-2227"
+        },
+        {
+          "client_id": 9,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 18,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "kallie.okon@gmail.com"
+        },
+        {
+          "client_id": 10,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 19,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+1-513-540-9843"
+        },
+        {
+          "client_id": 10,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 20,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "marjory.harber@homenick.com"
+        }
+      ],
+      "table": [
+        {
+          "created_at": "2018-06-16T11:56:28",
+          "created_by": null,
+          "id": 1,
+          "is_active": true,
+          "name": "Phone",
+          "updated_at": "2018-06-16T11:56:28",
+          "updated_by": null
+        },
+        {
+          "created_at": "2018-06-16T11:56:39",
+          "created_by": null,
+          "id": 2,
+          "is_active": true,
+          "name": "Mobile",
+          "updated_at": "2018-06-16T11:56:39",
+          "updated_by": null
+        },
+        {
+          "created_at": "2018-06-16T11:56:39",
+          "created_by": null,
+          "id": 3,
+          "is_active": true,
+          "name": "Fax",
+          "updated_at": "2018-06-16T11:56:39",
+          "updated_by": null
+        },
+        {
+          "created_at": "2018-06-16T11:56:39",
+          "created_by": null,
+          "id": 4,
+          "is_active": true,
+          "name": "Email",
+          "updated_at": "2018-06-16T11:56:39",
+          "updated_by": null
+        },
+        {
+          "created_at": "2018-06-16T11:56:28",
+          "created_by": null,
+          "id": 5,
+          "is_active": true,
+          "name": "WWW",
+          "updated_at": "2018-06-16T11:56:28",
+          "updated_by": null
+        }
+      ]
+    },
+    "used": {
+      "answer": {
+        "body": {
+          "@context": "/contexts/Error",
+          "@type": "hydra:Error",
+          "hydra:description": "An exception occurred while executing a query: SQLSTATE[23503]: Foreign key violation: 7 ERROR:  update or delete on table \"contact_type\" violates foreign key constraint \"fk_4c62e6385f63ad12\" on table \"contact\"\nDETAIL:  Key (id)=(1) is still referenced from table \"contact\".",
+          "hydra:title": "An error occurred"
+        },
+        "headers": {
+          "cache-control": "no-cache, private",
+          "content-type": "application/ld+json; charset=utf-8",
+          "location": null
+        },
+        "status": 500
+      },
+      "history": [],
+      "holds": [
+        {
+          "client_id": 1,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 1,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "(312) 617-9823"
+        },
+        {
+          "client_id": 1,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 2,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "gerda23@gmail.com"
+        },
+        {
+          "client_id": 2,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 3,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+15517016613"
+        },
+        {
+          "client_id": 2,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 4,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "velda87@yahoo.com"
+        },
+        {
+          "client_id": 3,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 5,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+1-559-419-1285"
+        },
+        {
+          "client_id": 3,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 6,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "cesar15@gmail.com"
+        },
+        {
+          "client_id": 4,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 7,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "845.683.3009"
+        },
+        {
+          "client_id": 4,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 8,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "eino53@koelpin.org"
+        },
+        {
+          "client_id": 5,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 9,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "1-971-629-2309"
+        },
+        {
+          "client_id": 5,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 10,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "wvon@gmail.com"
+        },
+        {
+          "client_id": 6,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 11,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "(434) 252-8646"
+        },
+        {
+          "client_id": 6,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 12,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "rhiannon90@rowe.biz"
+        },
+        {
+          "client_id": 7,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 13,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+1-425-679-7465"
+        },
+        {
+          "client_id": 7,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 14,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "arianna.dickens@smith.com"
+        },
+        {
+          "client_id": 8,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 15,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+1.820.384.1015"
+        },
+        {
+          "client_id": 8,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 16,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "lowe.abigail@collins.info"
+        },
+        {
+          "client_id": 9,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 17,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "1-913-990-2227"
+        },
+        {
+          "client_id": 9,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 18,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "kallie.okon@gmail.com"
+        },
+        {
+          "client_id": 10,
+          "contact_type_id": 1,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 19,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "+1-513-540-9843"
+        },
+        {
+          "client_id": 10,
+          "contact_type_id": 2,
+          "created_at": "2026-01-15T<clock>",
+          "created_by": null,
+          "id": 20,
+          "is_active": true,
+          "updated_at": "2026-01-15T<clock>",
+          "updated_by": null,
+          "value": "marjory.harber@homenick.com"
+        }
+      ],
+      "table": [
+        {
+          "created_at": "2018-06-16T11:56:28",
+          "created_by": null,
+          "id": 1,
+          "is_active": true,
+          "name": "Phone",
+          "updated_at": "2018-06-16T11:56:28",
+          "updated_by": null
+        },
+        {
+          "created_at": "2018-06-16T11:56:39",
+          "created_by": null,
+          "id": 2,
+          "is_active": true,
+          "name": "Mobile",
+          "updated_at": "2018-06-16T11:56:39",
+          "updated_by": null
+        },
+        {
+          "created_at": "2018-06-16T11:56:39",
+          "created_by": null,
+          "id": 3,
+          "is_active": true,
+          "name": "Fax",
+          "updated_at": "2018-06-16T11:56:39",
+          "updated_by": null
+        },
+        {
+          "created_at": "2018-06-16T11:56:39",
+          "created_by": null,
+          "id": 4,
+          "is_active": true,
+          "name": "Email",
+          "updated_at": "2018-06-16T11:56:39",
+          "updated_by": null
+        },
+        {
+          "created_at": "2018-06-16T11:56:28",
+          "created_by": null,
+          "id": 5,
+          "is_active": true,
+          "name": "WWW",
+          "updated_at": "2018-06-16T11:56:28",
+          "updated_by": null
+        }
+      ]
+    }
+  },
+  "replaced": {
+    "clock:createdAt": 0,
+    "clock:updatedAt": 0,
+    "clock:created_at": 0,
+    "clock:updated_at": 0,
+    "clock:logged_at": 0,
+    "clock:version": 0,
+    "clock:*.createdAt": 0,
+    "clock:*.updatedAt": 0,
+    "clock:*.created_at": 0,
+    "clock:*.updated_at": 0,
+    "clock:*.logged_at": 0,
+    "clock:*.version": 0,
+    "clock:*.*.createdAt": 0,
+    "clock:*.*.updatedAt": 0,
+    "clock:*.*.created_at": 0,
+    "clock:*.*.updated_at": 0,
+    "clock:*.*.logged_at": 0,
+    "clock:*.*.version": 0,
+    "clock:*.*.*.createdAt": 0,
+    "clock:*.*.*.updatedAt": 0,
+    "clock:*.*.*.created_at": 40,
+    "clock:*.*.*.updated_at": 40,
+    "clock:*.*.*.logged_at": 1,
+    "clock:*.*.*.version": 1,
+    "clock:*.*.*.*.createdAt": 0,
+    "clock:*.*.*.*.updatedAt": 0,
+    "clock:*.*.*.*.created_at": 0,
+    "clock:*.*.*.*.updated_at": 0,
+    "clock:*.*.*.*.logged_at": 0,
+    "clock:*.*.*.*.version": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:55:14.697Z",
+  "milliseconds": 424
+}
