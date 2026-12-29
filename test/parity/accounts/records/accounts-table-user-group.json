@@ -1,0 +1,116 @@
+{
+  "value": {
+    "rows": [
+      {
+        "group_id": 1,
+        "user_id": 1
+      },
+      {
+        "group_id": 6,
+        "user_id": 2
+      },
+      {
+        "group_id": 7,
+        "user_id": 2
+      }
+    ],
+    "statuses": [
+      {
+        "label": "create module A",
+        "status": 201
+      },
+      {
+        "label": "create module C",
+        "status": 201
+      },
+      {
+        "label": "create role A",
+        "status": 201
+      },
+      {
+        "label": "create role B",
+        "status": 201
+      },
+      {
+        "label": "create role C",
+        "status": 201
+      },
+      {
+        "label": "create group A",
+        "status": 201
+      },
+      {
+        "label": "create group B",
+        "status": 201
+      },
+      {
+        "label": "rename module A",
+        "status": 200
+      },
+      {
+        "label": "rename role A",
+        "status": 200
+      },
+      {
+        "label": "remove role B from group A",
+        "status": 200
+      },
+      {
+        "label": "link user A to groups A and B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user C",
+        "status": 200
+      },
+      {
+        "label": "rename group D",
+        "status": 200
+      },
+      {
+        "label": "delete user B without groups",
+        "status": 204
+      },
+      {
+        "label": "delete user C without groups",
+        "status": 204
+      },
+      {
+        "label": "delete module C without roles",
+        "status": 204
+      },
+      {
+        "label": "delete role C in group B",
+        "status": 204
+      },
+      {
+        "label": "delete group D with user D and no roles",
+        "status": 204
+      },
+      {
+        "label": "delete user A with groups",
+        "status": 500
+      },
+      {
+        "label": "delete group A with roles",
+        "status": 500
+      },
+      {
+        "label": "delete module A with roles",
+        "status": 500
+      }
+    ]
+  },
+  "replaced": {
+    "hash:rows.*.password": 0,
+    "time:rows.*.created_at": 0,
+    "time:rows.*.updated_at": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:07:39.436Z",
+  "milliseconds": 2384
+}

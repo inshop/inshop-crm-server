@@ -1,0 +1,1127 @@
+{
+  "value": {
+    "rows": [
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 1,
+        "is_active": true,
+        "module_id": 1,
+        "name": "List",
+        "role": "ROLE_ADDRESS_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 2,
+        "is_active": true,
+        "module_id": 1,
+        "name": "Create",
+        "role": "ROLE_ADDRESS_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 3,
+        "is_active": true,
+        "module_id": 1,
+        "name": "Show",
+        "role": "ROLE_ADDRESS_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 4,
+        "is_active": true,
+        "module_id": 1,
+        "name": "Update",
+        "role": "ROLE_ADDRESS_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 5,
+        "is_active": true,
+        "module_id": 1,
+        "name": "Delete",
+        "role": "ROLE_ADDRESS_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 6,
+        "is_active": true,
+        "module_id": 2,
+        "name": "List",
+        "role": "ROLE_CLIENT_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 7,
+        "is_active": true,
+        "module_id": 2,
+        "name": "Create",
+        "role": "ROLE_CLIENT_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 8,
+        "is_active": true,
+        "module_id": 2,
+        "name": "Show",
+        "role": "ROLE_CLIENT_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 9,
+        "is_active": true,
+        "module_id": 2,
+        "name": "Update",
+        "role": "ROLE_CLIENT_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 10,
+        "is_active": true,
+        "module_id": 2,
+        "name": "Delete",
+        "role": "ROLE_CLIENT_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 11,
+        "is_active": true,
+        "module_id": 3,
+        "name": "List",
+        "role": "ROLE_CONTACT_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 12,
+        "is_active": true,
+        "module_id": 3,
+        "name": "Create",
+        "role": "ROLE_CONTACT_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 13,
+        "is_active": true,
+        "module_id": 3,
+        "name": "Show",
+        "role": "ROLE_CONTACT_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 14,
+        "is_active": true,
+        "module_id": 3,
+        "name": "Update",
+        "role": "ROLE_CONTACT_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 15,
+        "is_active": true,
+        "module_id": 3,
+        "name": "Delete",
+        "role": "ROLE_CONTACT_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 16,
+        "is_active": true,
+        "module_id": 4,
+        "name": "List",
+        "role": "ROLE_CONTACT_TYPE_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 17,
+        "is_active": true,
+        "module_id": 4,
+        "name": "Create",
+        "role": "ROLE_CONTACT_TYPE_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 18,
+        "is_active": true,
+        "module_id": 4,
+        "name": "Show",
+        "role": "ROLE_CONTACT_TYPE_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 19,
+        "is_active": true,
+        "module_id": 4,
+        "name": "Update",
+        "role": "ROLE_CONTACT_TYPE_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 20,
+        "is_active": true,
+        "module_id": 4,
+        "name": "Delete",
+        "role": "ROLE_CONTACT_TYPE_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 21,
+        "is_active": true,
+        "module_id": 5,
+        "name": "List",
+        "role": "ROLE_COUNTRY_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 22,
+        "is_active": true,
+        "module_id": 5,
+        "name": "Create",
+        "role": "ROLE_COUNTRY_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 23,
+        "is_active": true,
+        "module_id": 5,
+        "name": "Show",
+        "role": "ROLE_COUNTRY_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 24,
+        "is_active": true,
+        "module_id": 5,
+        "name": "Update",
+        "role": "ROLE_COUNTRY_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 25,
+        "is_active": true,
+        "module_id": 5,
+        "name": "Delete",
+        "role": "ROLE_COUNTRY_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 26,
+        "is_active": true,
+        "module_id": 6,
+        "name": "List",
+        "role": "ROLE_DOCUMENT_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 27,
+        "is_active": true,
+        "module_id": 6,
+        "name": "Create",
+        "role": "ROLE_DOCUMENT_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 28,
+        "is_active": true,
+        "module_id": 6,
+        "name": "Show",
+        "role": "ROLE_DOCUMENT_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 29,
+        "is_active": true,
+        "module_id": 6,
+        "name": "Update",
+        "role": "ROLE_DOCUMENT_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 30,
+        "is_active": true,
+        "module_id": 6,
+        "name": "Delete",
+        "role": "ROLE_DOCUMENT_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 31,
+        "is_active": true,
+        "module_id": 7,
+        "name": "List",
+        "role": "ROLE_LABEL_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 32,
+        "is_active": true,
+        "module_id": 7,
+        "name": "Create",
+        "role": "ROLE_LABEL_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 33,
+        "is_active": true,
+        "module_id": 7,
+        "name": "Show",
+        "role": "ROLE_LABEL_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 34,
+        "is_active": true,
+        "module_id": 7,
+        "name": "Update",
+        "role": "ROLE_LABEL_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 35,
+        "is_active": true,
+        "module_id": 7,
+        "name": "Delete",
+        "role": "ROLE_LABEL_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 36,
+        "is_active": true,
+        "module_id": 8,
+        "name": "List",
+        "role": "ROLE_FILE_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 37,
+        "is_active": true,
+        "module_id": 8,
+        "name": "Create",
+        "role": "ROLE_FILE_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 38,
+        "is_active": true,
+        "module_id": 8,
+        "name": "Show",
+        "role": "ROLE_FILE_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 39,
+        "is_active": true,
+        "module_id": 8,
+        "name": "Update",
+        "role": "ROLE_FILE_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 40,
+        "is_active": true,
+        "module_id": 8,
+        "name": "Delete",
+        "role": "ROLE_FILE_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 41,
+        "is_active": true,
+        "module_id": 8,
+        "name": "Download",
+        "role": "ROLE_FILE_DOWNLOAD",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 42,
+        "is_active": true,
+        "module_id": 9,
+        "name": "List",
+        "role": "ROLE_GROUP_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 43,
+        "is_active": true,
+        "module_id": 9,
+        "name": "Create",
+        "role": "ROLE_GROUP_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 44,
+        "is_active": true,
+        "module_id": 9,
+        "name": "Show",
+        "role": "ROLE_GROUP_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 45,
+        "is_active": true,
+        "module_id": 9,
+        "name": "Update",
+        "role": "ROLE_GROUP_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 46,
+        "is_active": true,
+        "module_id": 9,
+        "name": "Delete",
+        "role": "ROLE_GROUP_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 47,
+        "is_active": true,
+        "module_id": 10,
+        "name": "List",
+        "role": "ROLE_HISTORY_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 48,
+        "is_active": true,
+        "module_id": 11,
+        "name": "List",
+        "role": "ROLE_MODULE_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 49,
+        "is_active": true,
+        "module_id": 11,
+        "name": "Create",
+        "role": "ROLE_MODULE_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 50,
+        "is_active": true,
+        "module_id": 11,
+        "name": "Show",
+        "role": "ROLE_MODULE_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 51,
+        "is_active": true,
+        "module_id": 11,
+        "name": "Update",
+        "role": "ROLE_MODULE_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 52,
+        "is_active": true,
+        "module_id": 11,
+        "name": "Delete",
+        "role": "ROLE_MODULE_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 53,
+        "is_active": true,
+        "module_id": 12,
+        "name": "List",
+        "role": "ROLE_PROJECT_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 54,
+        "is_active": true,
+        "module_id": 12,
+        "name": "Create",
+        "role": "ROLE_PROJECT_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 55,
+        "is_active": true,
+        "module_id": 12,
+        "name": "Show",
+        "role": "ROLE_PROJECT_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 56,
+        "is_active": true,
+        "module_id": 12,
+        "name": "Update",
+        "role": "ROLE_PROJECT_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 57,
+        "is_active": true,
+        "module_id": 12,
+        "name": "Delete",
+        "role": "ROLE_PROJECT_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 58,
+        "is_active": true,
+        "module_id": 13,
+        "name": "List",
+        "role": "ROLE_PROJECT_STATUS_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 59,
+        "is_active": true,
+        "module_id": 13,
+        "name": "Create",
+        "role": "ROLE_PROJECT_STATUS_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 60,
+        "is_active": true,
+        "module_id": 13,
+        "name": "Show",
+        "role": "ROLE_PROJECT_STATUS_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 61,
+        "is_active": true,
+        "module_id": 13,
+        "name": "Update",
+        "role": "ROLE_PROJECT_STATUS_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 62,
+        "is_active": true,
+        "module_id": 13,
+        "name": "Delete",
+        "role": "ROLE_PROJECT_STATUS_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 63,
+        "is_active": true,
+        "module_id": 14,
+        "name": "List",
+        "role": "ROLE_PROJECT_TYPE_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 64,
+        "is_active": true,
+        "module_id": 14,
+        "name": "Create",
+        "role": "ROLE_PROJECT_TYPE_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 65,
+        "is_active": true,
+        "module_id": 14,
+        "name": "Show",
+        "role": "ROLE_PROJECT_TYPE_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 66,
+        "is_active": true,
+        "module_id": 14,
+        "name": "Update",
+        "role": "ROLE_PROJECT_TYPE_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 67,
+        "is_active": true,
+        "module_id": 14,
+        "name": "Delete",
+        "role": "ROLE_PROJECT_TYPE_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 68,
+        "is_active": true,
+        "module_id": 15,
+        "name": "List",
+        "role": "ROLE_ROLE_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 69,
+        "is_active": true,
+        "module_id": 15,
+        "name": "Create",
+        "role": "ROLE_ROLE_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 70,
+        "is_active": true,
+        "module_id": 15,
+        "name": "Show",
+        "role": "ROLE_ROLE_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 71,
+        "is_active": true,
+        "module_id": 15,
+        "name": "Update",
+        "role": "ROLE_ROLE_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 72,
+        "is_active": true,
+        "module_id": 15,
+        "name": "Delete",
+        "role": "ROLE_ROLE_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 73,
+        "is_active": true,
+        "module_id": 16,
+        "name": "List",
+        "role": "ROLE_TASK_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 74,
+        "is_active": true,
+        "module_id": 16,
+        "name": "Create",
+        "role": "ROLE_TASK_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 75,
+        "is_active": true,
+        "module_id": 16,
+        "name": "Show",
+        "role": "ROLE_TASK_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 76,
+        "is_active": true,
+        "module_id": 16,
+        "name": "Update",
+        "role": "ROLE_TASK_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 77,
+        "is_active": true,
+        "module_id": 16,
+        "name": "Delete",
+        "role": "ROLE_TASK_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 78,
+        "is_active": true,
+        "module_id": 16,
+        "name": "Deadline",
+        "role": "ROLE_TASK_DEADLINE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 79,
+        "is_active": true,
+        "module_id": 17,
+        "name": "List",
+        "role": "ROLE_TASK_STATUS_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 80,
+        "is_active": true,
+        "module_id": 17,
+        "name": "Create",
+        "role": "ROLE_TASK_STATUS_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 81,
+        "is_active": true,
+        "module_id": 17,
+        "name": "Show",
+        "role": "ROLE_TASK_STATUS_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 82,
+        "is_active": true,
+        "module_id": 17,
+        "name": "Update",
+        "role": "ROLE_TASK_STATUS_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 83,
+        "is_active": true,
+        "module_id": 17,
+        "name": "Delete",
+        "role": "ROLE_TASK_STATUS_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 84,
+        "is_active": true,
+        "module_id": 18,
+        "name": "List",
+        "role": "ROLE_USER_LIST",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 85,
+        "is_active": true,
+        "module_id": 18,
+        "name": "Create",
+        "role": "ROLE_USER_CREATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 86,
+        "is_active": true,
+        "module_id": 18,
+        "name": "Show",
+        "role": "ROLE_USER_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 87,
+        "is_active": true,
+        "module_id": 18,
+        "name": "Update",
+        "role": "ROLE_USER_UPDATE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 88,
+        "is_active": true,
+        "module_id": 18,
+        "name": "Delete",
+        "role": "ROLE_USER_DELETE",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 89,
+        "is_active": true,
+        "module_id": 18,
+        "name": "Dashboard",
+        "role": "ROLE_USER_DASHBOARD",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 90,
+        "is_active": true,
+        "module_id": 19,
+        "name": "Search",
+        "role": "ROLE_OTHER_SEARCH",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": null,
+        "id": 91,
+        "is_active": true,
+        "module_id": 19,
+        "name": "Calendar",
+        "role": "ROLE_OTHER_CALENDAR",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "<time>",
+        "created_by": "1",
+        "id": 92,
+        "is_active": true,
+        "module_id": 20,
+        "name": "Scenario list renamed",
+        "role": "ROLE_SCENARIO_LIST",
+        "updated_at": "<time>",
+        "updated_by": "1"
+      },
+      {
+        "created_at": "<time>",
+        "created_by": "1",
+        "id": 93,
+        "is_active": true,
+        "module_id": 20,
+        "name": "Scenario show",
+        "role": "ROLE_SCENARIO_SHOW",
+        "updated_at": "2000-01-01T00:00:00",
+        "updated_by": "1"
+      }
+    ],
+    "statuses": [
+      {
+        "label": "create module A",
+        "status": 201
+      },
+      {
+        "label": "create module C",
+        "status": 201
+      },
+      {
+        "label": "create role A",
+        "status": 201
+      },
+      {
+        "label": "create role B",
+        "status": 201
+      },
+      {
+        "label": "create role C",
+        "status": 201
+      },
+      {
+        "label": "create group A",
+        "status": 201
+      },
+      {
+        "label": "create group B",
+        "status": 201
+      },
+      {
+        "label": "rename module A",
+        "status": 200
+      },
+      {
+        "label": "rename role A",
+        "status": 200
+      },
+      {
+        "label": "remove role B from group A",
+        "status": 200
+      },
+      {
+        "label": "link user A to groups A and B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user C",
+        "status": 200
+      },
+      {
+        "label": "rename group D",
+        "status": 200
+      },
+      {
+        "label": "delete user B without groups",
+        "status": 204
+      },
+      {
+        "label": "delete user C without groups",
+        "status": 204
+      },
+      {
+        "label": "delete module C without roles",
+        "status": 204
+      },
+      {
+        "label": "delete role C in group B",
+        "status": 204
+      },
+      {
+        "label": "delete group D with user D and no roles",
+        "status": 204
+      },
+      {
+        "label": "delete user A with groups",
+        "status": 500
+      },
+      {
+        "label": "delete group A with roles",
+        "status": 500
+      },
+      {
+        "label": "delete module A with roles",
+        "status": 500
+      }
+    ]
+  },
+  "replaced": {
+    "hash:rows.*.password": 0,
+    "time:rows.*.created_at": 93,
+    "time:rows.*.updated_at": 1
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:07:32.061Z",
+  "milliseconds": 2242
+}

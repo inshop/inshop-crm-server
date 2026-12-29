@@ -1,0 +1,472 @@
+{
+  "value": {
+    "rows": [
+      {
+        "group_id": 1,
+        "role_id": 1
+      },
+      {
+        "group_id": 1,
+        "role_id": 2
+      },
+      {
+        "group_id": 1,
+        "role_id": 3
+      },
+      {
+        "group_id": 1,
+        "role_id": 4
+      },
+      {
+        "group_id": 1,
+        "role_id": 5
+      },
+      {
+        "group_id": 1,
+        "role_id": 6
+      },
+      {
+        "group_id": 1,
+        "role_id": 7
+      },
+      {
+        "group_id": 1,
+        "role_id": 8
+      },
+      {
+        "group_id": 1,
+        "role_id": 9
+      },
+      {
+        "group_id": 1,
+        "role_id": 10
+      },
+      {
+        "group_id": 1,
+        "role_id": 11
+      },
+      {
+        "group_id": 1,
+        "role_id": 12
+      },
+      {
+        "group_id": 1,
+        "role_id": 13
+      },
+      {
+        "group_id": 1,
+        "role_id": 14
+      },
+      {
+        "group_id": 1,
+        "role_id": 15
+      },
+      {
+        "group_id": 1,
+        "role_id": 16
+      },
+      {
+        "group_id": 1,
+        "role_id": 17
+      },
+      {
+        "group_id": 1,
+        "role_id": 18
+      },
+      {
+        "group_id": 1,
+        "role_id": 19
+      },
+      {
+        "group_id": 1,
+        "role_id": 20
+      },
+      {
+        "group_id": 1,
+        "role_id": 21
+      },
+      {
+        "group_id": 1,
+        "role_id": 22
+      },
+      {
+        "group_id": 1,
+        "role_id": 23
+      },
+      {
+        "group_id": 1,
+        "role_id": 24
+      },
+      {
+        "group_id": 1,
+        "role_id": 25
+      },
+      {
+        "group_id": 1,
+        "role_id": 26
+      },
+      {
+        "group_id": 1,
+        "role_id": 27
+      },
+      {
+        "group_id": 1,
+        "role_id": 28
+      },
+      {
+        "group_id": 1,
+        "role_id": 29
+      },
+      {
+        "group_id": 1,
+        "role_id": 30
+      },
+      {
+        "group_id": 1,
+        "role_id": 31
+      },
+      {
+        "group_id": 1,
+        "role_id": 32
+      },
+      {
+        "group_id": 1,
+        "role_id": 33
+      },
+      {
+        "group_id": 1,
+        "role_id": 34
+      },
+      {
+        "group_id": 1,
+        "role_id": 35
+      },
+      {
+        "group_id": 1,
+        "role_id": 36
+      },
+      {
+        "group_id": 1,
+        "role_id": 37
+      },
+      {
+        "group_id": 1,
+        "role_id": 38
+      },
+      {
+        "group_id": 1,
+        "role_id": 39
+      },
+      {
+        "group_id": 1,
+        "role_id": 40
+      },
+      {
+        "group_id": 1,
+        "role_id": 41
+      },
+      {
+        "group_id": 1,
+        "role_id": 42
+      },
+      {
+        "group_id": 1,
+        "role_id": 43
+      },
+      {
+        "group_id": 1,
+        "role_id": 44
+      },
+      {
+        "group_id": 1,
+        "role_id": 45
+      },
+      {
+        "group_id": 1,
+        "role_id": 46
+      },
+      {
+        "group_id": 1,
+        "role_id": 47
+      },
+      {
+        "group_id": 1,
+        "role_id": 48
+      },
+      {
+        "group_id": 1,
+        "role_id": 49
+      },
+      {
+        "group_id": 1,
+        "role_id": 50
+      },
+      {
+        "group_id": 1,
+        "role_id": 51
+      },
+      {
+        "group_id": 1,
+        "role_id": 52
+      },
+      {
+        "group_id": 1,
+        "role_id": 53
+      },
+      {
+        "group_id": 1,
+        "role_id": 54
+      },
+      {
+        "group_id": 1,
+        "role_id": 55
+      },
+      {
+        "group_id": 1,
+        "role_id": 56
+      },
+      {
+        "group_id": 1,
+        "role_id": 57
+      },
+      {
+        "group_id": 1,
+        "role_id": 58
+      },
+      {
+        "group_id": 1,
+        "role_id": 59
+      },
+      {
+        "group_id": 1,
+        "role_id": 60
+      },
+      {
+        "group_id": 1,
+        "role_id": 61
+      },
+      {
+        "group_id": 1,
+        "role_id": 62
+      },
+      {
+        "group_id": 1,
+        "role_id": 63
+      },
+      {
+        "group_id": 1,
+        "role_id": 64
+      },
+      {
+        "group_id": 1,
+        "role_id": 65
+      },
+      {
+        "group_id": 1,
+        "role_id": 66
+      },
+      {
+        "group_id": 1,
+        "role_id": 67
+      },
+      {
+        "group_id": 1,
+        "role_id": 68
+      },
+      {
+        "group_id": 1,
+        "role_id": 69
+      },
+      {
+        "group_id": 1,
+        "role_id": 70
+      },
+      {
+        "group_id": 1,
+        "role_id": 71
+      },
+      {
+        "group_id": 1,
+        "role_id": 72
+      },
+      {
+        "group_id": 1,
+        "role_id": 73
+      },
+      {
+        "group_id": 1,
+        "role_id": 74
+      },
+      {
+        "group_id": 1,
+        "role_id": 75
+      },
+      {
+        "group_id": 1,
+        "role_id": 76
+      },
+      {
+        "group_id": 1,
+        "role_id": 77
+      },
+      {
+        "group_id": 1,
+        "role_id": 78
+      },
+      {
+        "group_id": 1,
+        "role_id": 79
+      },
+      {
+        "group_id": 1,
+        "role_id": 80
+      },
+      {
+        "group_id": 1,
+        "role_id": 81
+      },
+      {
+        "group_id": 1,
+        "role_id": 82
+      },
+      {
+        "group_id": 1,
+        "role_id": 83
+      },
+      {
+        "group_id": 1,
+        "role_id": 84
+      },
+      {
+        "group_id": 1,
+        "role_id": 85
+      },
+      {
+        "group_id": 1,
+        "role_id": 86
+      },
+      {
+        "group_id": 1,
+        "role_id": 87
+      },
+      {
+        "group_id": 1,
+        "role_id": 88
+      },
+      {
+        "group_id": 1,
+        "role_id": 89
+      },
+      {
+        "group_id": 1,
+        "role_id": 90
+      },
+      {
+        "group_id": 1,
+        "role_id": 91
+      },
+      {
+        "group_id": 6,
+        "role_id": 92
+      }
+    ],
+    "statuses": [
+      {
+        "label": "create module A",
+        "status": 201
+      },
+      {
+        "label": "create module C",
+        "status": 201
+      },
+      {
+        "label": "create role A",
+        "status": 201
+      },
+      {
+        "label": "create role B",
+        "status": 201
+      },
+      {
+        "label": "create role C",
+        "status": 201
+      },
+      {
+        "label": "create group A",
+        "status": 201
+      },
+      {
+        "label": "create group B",
+        "status": 201
+      },
+      {
+        "label": "rename module A",
+        "status": 200
+      },
+      {
+        "label": "rename role A",
+        "status": 200
+      },
+      {
+        "label": "remove role B from group A",
+        "status": 200
+      },
+      {
+        "label": "link user A to groups A and B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user B",
+        "status": 200
+      },
+      {
+        "label": "remove every group from user C",
+        "status": 200
+      },
+      {
+        "label": "rename group D",
+        "status": 200
+      },
+      {
+        "label": "delete user B without groups",
+        "status": 204
+      },
+      {
+        "label": "delete user C without groups",
+        "status": 204
+      },
+      {
+        "label": "delete module C without roles",
+        "status": 204
+      },
+      {
+        "label": "delete role C in group B",
+        "status": 204
+      },
+      {
+        "label": "delete group D with user D and no roles",
+        "status": 204
+      },
+      {
+        "label": "delete user A with groups",
+        "status": 500
+      },
+      {
+        "label": "delete group A with roles",
+        "status": 500
+      },
+      {
+        "label": "delete module A with roles",
+        "status": 500
+      }
+    ]
+  },
+  "replaced": {
+    "hash:rows.*.password": 0,
+    "time:rows.*.created_at": 0,
+    "time:rows.*.updated_at": 0
+  },
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T04:07:26.435Z",
+  "milliseconds": 2281
+}
