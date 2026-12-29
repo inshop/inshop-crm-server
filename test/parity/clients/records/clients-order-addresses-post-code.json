@@ -1,0 +1,274 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "id": 32,
+          "postCode": "01577"
+        },
+        {
+          "id": 10,
+          "postCode": "03245"
+        },
+        {
+          "id": 43,
+          "postCode": "04206"
+        },
+        {
+          "id": 46,
+          "postCode": "11120-5859"
+        },
+        {
+          "id": 36,
+          "postCode": "13710"
+        },
+        {
+          "id": 50,
+          "postCode": "16486"
+        },
+        {
+          "id": 15,
+          "postCode": "18175"
+        },
+        {
+          "id": 12,
+          "postCode": "19440"
+        },
+        {
+          "id": 8,
+          "postCode": "19995"
+        },
+        {
+          "id": 5,
+          "postCode": "25592-6024"
+        },
+        {
+          "id": 24,
+          "postCode": "27109"
+        },
+        {
+          "id": 30,
+          "postCode": "34999-9084"
+        },
+        {
+          "id": 28,
+          "postCode": "35483-3336"
+        },
+        {
+          "id": 34,
+          "postCode": "35498-9290"
+        },
+        {
+          "id": 20,
+          "postCode": "35616"
+        },
+        {
+          "id": 45,
+          "postCode": "36054-8494"
+        },
+        {
+          "id": 48,
+          "postCode": "36783-7581"
+        },
+        {
+          "id": 16,
+          "postCode": "36798"
+        },
+        {
+          "id": 33,
+          "postCode": "37335"
+        },
+        {
+          "id": 1,
+          "postCode": "39472"
+        },
+        {
+          "id": 4,
+          "postCode": "39686"
+        },
+        {
+          "id": 19,
+          "postCode": "40708-1362"
+        },
+        {
+          "id": 13,
+          "postCode": "40903"
+        },
+        {
+          "id": 44,
+          "postCode": "41465-5394"
+        },
+        {
+          "id": 27,
+          "postCode": "41485"
+        },
+        {
+          "id": 26,
+          "postCode": "44887-3052"
+        },
+        {
+          "id": 11,
+          "postCode": "48028-9998"
+        },
+        {
+          "id": 6,
+          "postCode": "53339"
+        },
+        {
+          "id": 29,
+          "postCode": "54045"
+        },
+        {
+          "id": 21,
+          "postCode": "57920-3351"
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5BpostCode%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5BpostCode%5D=asc&page=1",
+        "hydra:last": "/addresses?order%5BpostCode%5D=asc&page=2",
+        "hydra:next": "/addresses?order%5BpostCode%5D=asc&page=2"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "id": 3,
+          "postCode": "99192-3992"
+        },
+        {
+          "id": 35,
+          "postCode": "96727"
+        },
+        {
+          "id": 40,
+          "postCode": "92104-1814"
+        },
+        {
+          "id": 31,
+          "postCode": "91459-0274"
+        },
+        {
+          "id": 18,
+          "postCode": "91441-1016"
+        },
+        {
+          "id": 41,
+          "postCode": "90559-2093"
+        },
+        {
+          "id": 25,
+          "postCode": "87895-3737"
+        },
+        {
+          "id": 14,
+          "postCode": "87432-3578"
+        },
+        {
+          "id": 7,
+          "postCode": "83328"
+        },
+        {
+          "id": 23,
+          "postCode": "80406"
+        },
+        {
+          "id": 42,
+          "postCode": "79988-4639"
+        },
+        {
+          "id": 17,
+          "postCode": "76465-6734"
+        },
+        {
+          "id": 38,
+          "postCode": "75024"
+        },
+        {
+          "id": 9,
+          "postCode": "74122-9551"
+        },
+        {
+          "id": 39,
+          "postCode": "66680"
+        },
+        {
+          "id": 2,
+          "postCode": "66298"
+        },
+        {
+          "id": 22,
+          "postCode": "65331-9730"
+        },
+        {
+          "id": 37,
+          "postCode": "64390"
+        },
+        {
+          "id": 47,
+          "postCode": "62656"
+        },
+        {
+          "id": 49,
+          "postCode": "59502-3664"
+        },
+        {
+          "id": 21,
+          "postCode": "57920-3351"
+        },
+        {
+          "id": 29,
+          "postCode": "54045"
+        },
+        {
+          "id": 6,
+          "postCode": "53339"
+        },
+        {
+          "id": 11,
+          "postCode": "48028-9998"
+        },
+        {
+          "id": 26,
+          "postCode": "44887-3052"
+        },
+        {
+          "id": 27,
+          "postCode": "41485"
+        },
+        {
+          "id": 44,
+          "postCode": "41465-5394"
+        },
+        {
+          "id": 13,
+          "postCode": "40903"
+        },
+        {
+          "id": 19,
+          "postCode": "40708-1362"
+        },
+        {
+          "id": 4,
+          "postCode": "39686"
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5BpostCode%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5BpostCode%5D=desc&page=1",
+        "hydra:last": "/addresses?order%5BpostCode%5D=desc&page=2",
+        "hydra:next": "/addresses?order%5BpostCode%5D=desc&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:18:00.666Z",
+  "milliseconds": 132
+}

@@ -1,0 +1,274 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "comment": "Ardith Prohaska",
+          "id": 25
+        },
+        {
+          "comment": "Avery Glover",
+          "id": 46
+        },
+        {
+          "comment": "Chaya Shanahan",
+          "id": 6
+        },
+        {
+          "comment": "Colin Mosciski",
+          "id": 24
+        },
+        {
+          "comment": "Dale Macejkovic",
+          "id": 47
+        },
+        {
+          "comment": "Dana Medhurst",
+          "id": 17
+        },
+        {
+          "comment": "Deondre Lindgren",
+          "id": 44
+        },
+        {
+          "comment": "Dimitri Dach",
+          "id": 23
+        },
+        {
+          "comment": "Dr. Furman Sporer DDS",
+          "id": 19
+        },
+        {
+          "comment": "Dr. Karli Osinski I",
+          "id": 35
+        },
+        {
+          "comment": "Dr. Owen Schumm",
+          "id": 2
+        },
+        {
+          "comment": "Eliezer Toy",
+          "id": 20
+        },
+        {
+          "comment": "Grace Little",
+          "id": 49
+        },
+        {
+          "comment": "Harrison Tremblay",
+          "id": 28
+        },
+        {
+          "comment": "Howard Streich",
+          "id": 12
+        },
+        {
+          "comment": "Jamil Medhurst",
+          "id": 50
+        },
+        {
+          "comment": "Jarrod Harris",
+          "id": 16
+        },
+        {
+          "comment": "Jess Kuhn II",
+          "id": 22
+        },
+        {
+          "comment": "Johnpaul Buckridge",
+          "id": 40
+        },
+        {
+          "comment": "Judson Schumm",
+          "id": 7
+        },
+        {
+          "comment": "Justus Hegmann",
+          "id": 26
+        },
+        {
+          "comment": "Justyn Ruecker",
+          "id": 43
+        },
+        {
+          "comment": "Kaci Eichmann",
+          "id": 1
+        },
+        {
+          "comment": "Kaci Homenick",
+          "id": 5
+        },
+        {
+          "comment": "Kathlyn Veum",
+          "id": 32
+        },
+        {
+          "comment": "Kristian Nolan",
+          "id": 33
+        },
+        {
+          "comment": "Lane Torp",
+          "id": 48
+        },
+        {
+          "comment": "Letha Lindgren V",
+          "id": 11
+        },
+        {
+          "comment": "Lilla Lakin PhD",
+          "id": 37
+        },
+        {
+          "comment": "Lloyd Wehner Sr.",
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bcomment%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bcomment%5D=asc&page=1",
+        "hydra:last": "/addresses?order%5Bcomment%5D=asc&page=2",
+        "hydra:next": "/addresses?order%5Bcomment%5D=asc&page=2"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "comment": "Trudie Gislason",
+          "id": 3
+        },
+        {
+          "comment": "Tressie Schuppe",
+          "id": 13
+        },
+        {
+          "comment": "Tremaine Wunsch MD",
+          "id": 38
+        },
+        {
+          "comment": "Savanah Klein",
+          "id": 15
+        },
+        {
+          "comment": "Rosemarie Hayes",
+          "id": 45
+        },
+        {
+          "comment": "Rosa Koelpin",
+          "id": 34
+        },
+        {
+          "comment": "Prof. Charlene McDermott III",
+          "id": 41
+        },
+        {
+          "comment": "Nikki Gaylord",
+          "id": 42
+        },
+        {
+          "comment": "Nicklaus Hand",
+          "id": 30
+        },
+        {
+          "comment": "Ms. Retha Steuber MD",
+          "id": 4
+        },
+        {
+          "comment": "Ms. Kimberly Berge",
+          "id": 29
+        },
+        {
+          "comment": "Ms. Bryana Haley DVM",
+          "id": 36
+        },
+        {
+          "comment": "Mrs. Cristal Schumm Sr.",
+          "id": 39
+        },
+        {
+          "comment": "Mrs. Alysson Walsh Sr.",
+          "id": 27
+        },
+        {
+          "comment": "Miss Natasha Ankunding",
+          "id": 8
+        },
+        {
+          "comment": "Miss Mikayla Haley PhD",
+          "id": 9
+        },
+        {
+          "comment": "Miss Baby Cruickshank",
+          "id": 10
+        },
+        {
+          "comment": "Maurine Thompson",
+          "id": 31
+        },
+        {
+          "comment": "Mateo Stamm",
+          "id": 21
+        },
+        {
+          "comment": "Lois Schumm",
+          "id": 18
+        },
+        {
+          "comment": "Lloyd Wehner Sr.",
+          "id": 14
+        },
+        {
+          "comment": "Lilla Lakin PhD",
+          "id": 37
+        },
+        {
+          "comment": "Letha Lindgren V",
+          "id": 11
+        },
+        {
+          "comment": "Lane Torp",
+          "id": 48
+        },
+        {
+          "comment": "Kristian Nolan",
+          "id": 33
+        },
+        {
+          "comment": "Kathlyn Veum",
+          "id": 32
+        },
+        {
+          "comment": "Kaci Homenick",
+          "id": 5
+        },
+        {
+          "comment": "Kaci Eichmann",
+          "id": 1
+        },
+        {
+          "comment": "Justyn Ruecker",
+          "id": 43
+        },
+        {
+          "comment": "Justus Hegmann",
+          "id": 26
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bcomment%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bcomment%5D=desc&page=1",
+        "hydra:last": "/addresses?order%5Bcomment%5D=desc&page=2",
+        "hydra:next": "/addresses?order%5Bcomment%5D=desc&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:18:20.351Z",
+  "milliseconds": 390
+}

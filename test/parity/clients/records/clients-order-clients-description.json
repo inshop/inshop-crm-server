@@ -1,0 +1,108 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "description": "Accusantium non sed quo fugit mollitia. Quis iure enim ut sequi. Necessitatibus nobis sed quo vel facilis.",
+          "id": 10
+        },
+        {
+          "description": "Dignissimos iusto earum minima dolorem. Sapiente harum est dolorum. Molestiae sed alias beatae quaerat. Et deleniti qui fugit minima.",
+          "id": 4
+        },
+        {
+          "description": "Et aut aut ex impedit. Sed dolor voluptatibus rem quis quae. Quaerat voluptate nisi aliquid quia eius fugiat. Ipsam consequatur minima quaerat vitae sit. Tempora doloribus tempora dolorem corporis.",
+          "id": 6
+        },
+        {
+          "description": "Facere error ratione illo eos. Quia aut nemo aut. Porro repellat cupiditate ipsum. Aspernatur velit ut neque perferendis sint. Tempora sint quae sapiente nobis est molestiae.",
+          "id": 8
+        },
+        {
+          "description": "Labore aut vel aut dolor impedit expedita eius. Est qui vero qui beatae nam doloremque recusandae.",
+          "id": 5
+        },
+        {
+          "description": "Maxime sint recusandae quis omnis iste hic ipsam. In ipsum iusto ab qui mollitia ipsum et. Mollitia harum voluptate quod a tenetur cum possimus ipsum. Ex quis est unde aliquam quas.",
+          "id": 7
+        },
+        {
+          "description": "Possimus eaque totam voluptas veritatis. Nihil quidem aliquid consequuntur aut aut qui alias.",
+          "id": 2
+        },
+        {
+          "description": "Quae et et necessitatibus qui sed. Sed itaque at inventore et voluptatem.",
+          "id": 3
+        },
+        {
+          "description": "Sit distinctio aut itaque voluptatibus quasi. Quos et eum rerum. Odio dolorem rerum enim dolorem nam eum facere. Quibusdam tempore ut laborum omnis facilis quia sapiente incidunt.",
+          "id": 9
+        },
+        {
+          "description": "Voluptates velit voluptate vel reprehenderit voluptates corporis. Aliquam mollitia quam distinctio voluptas tempore rem.",
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?order%5Bdescription%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "description": "Voluptates velit voluptate vel reprehenderit voluptates corporis. Aliquam mollitia quam distinctio voluptas tempore rem.",
+          "id": 1
+        },
+        {
+          "description": "Sit distinctio aut itaque voluptatibus quasi. Quos et eum rerum. Odio dolorem rerum enim dolorem nam eum facere. Quibusdam tempore ut laborum omnis facilis quia sapiente incidunt.",
+          "id": 9
+        },
+        {
+          "description": "Quae et et necessitatibus qui sed. Sed itaque at inventore et voluptatem.",
+          "id": 3
+        },
+        {
+          "description": "Possimus eaque totam voluptas veritatis. Nihil quidem aliquid consequuntur aut aut qui alias.",
+          "id": 2
+        },
+        {
+          "description": "Maxime sint recusandae quis omnis iste hic ipsam. In ipsum iusto ab qui mollitia ipsum et. Mollitia harum voluptate quod a tenetur cum possimus ipsum. Ex quis est unde aliquam quas.",
+          "id": 7
+        },
+        {
+          "description": "Labore aut vel aut dolor impedit expedita eius. Est qui vero qui beatae nam doloremque recusandae.",
+          "id": 5
+        },
+        {
+          "description": "Facere error ratione illo eos. Quia aut nemo aut. Porro repellat cupiditate ipsum. Aspernatur velit ut neque perferendis sint. Tempora sint quae sapiente nobis est molestiae.",
+          "id": 8
+        },
+        {
+          "description": "Et aut aut ex impedit. Sed dolor voluptatibus rem quis quae. Quaerat voluptate nisi aliquid quia eius fugiat. Ipsam consequatur minima quaerat vitae sit. Tempora doloribus tempora dolorem corporis.",
+          "id": 6
+        },
+        {
+          "description": "Dignissimos iusto earum minima dolorem. Sapiente harum est dolorum. Molestiae sed alias beatae quaerat. Et deleniti qui fugit minima.",
+          "id": 4
+        },
+        {
+          "description": "Accusantium non sed quo fugit mollitia. Quis iure enim ut sequi. Necessitatibus nobis sed quo vel facilis.",
+          "id": 10
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?order%5Bdescription%5D=desc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:17:26.948Z",
+  "milliseconds": 354
+}

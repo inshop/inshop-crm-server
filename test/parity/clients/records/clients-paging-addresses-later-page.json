@@ -1,0 +1,28 @@
+{
+  "value": {
+    "later page": {
+      "members": [
+        {
+          "id": 48
+        },
+        {
+          "id": 47
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?itemsPerPage=2&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?itemsPerPage=2&page=1",
+        "hydra:last": "/addresses?itemsPerPage=2&page=25",
+        "hydra:next": "/addresses?itemsPerPage=2&page=3",
+        "hydra:previous": "/addresses?itemsPerPage=2&page=1"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:21:05.809Z",
+  "milliseconds": 47
+}

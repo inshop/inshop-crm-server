@@ -1,0 +1,58 @@
+{
+  "value": {
+    "allButNeeded": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Access Denied.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 403
+    },
+    "anonymous": {
+      "body": {
+        "code": 401,
+        "message": "JWT Token not found"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/json"
+      },
+      "status": 401
+    },
+    "onlyNeeded": {
+      "body": {
+        "@context": "/contexts/Client",
+        "@id": "/clients/11",
+        "@type": "Client",
+        "addresses": [],
+        "contacts": [],
+        "createdAt": "2026-01-15",
+        "createdBy": "3",
+        "description": null,
+        "id": 11,
+        "isActive": true,
+        "labels": [],
+        "name": "Rights client",
+        "projects": [],
+        "updatedAt": "2026-01-15",
+        "updatedBy": "3",
+        "username": "rights@example.test"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/clients/11"
+      },
+      "status": 201
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:13:55.745Z",
+  "milliseconds": 1201
+}

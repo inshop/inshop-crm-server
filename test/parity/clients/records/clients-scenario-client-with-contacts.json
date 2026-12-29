@@ -1,0 +1,335 @@
+{
+  "value": {
+    "changedAddress": {
+      "body": {
+        "@context": "/contexts/Address",
+        "@id": "/addresses/51",
+        "@type": "Address",
+        "apartment": null,
+        "building": "1",
+        "city": "Changed city",
+        "client": {
+          "@id": "/clients/11",
+          "@type": "Client",
+          "createdAt": "2026-01-15",
+          "createdBy": "1",
+          "id": 11,
+          "isActive": true,
+          "name": "Flow client",
+          "updatedAt": "2026-01-15",
+          "updatedBy": "1"
+        },
+        "comment": null,
+        "country": {
+          "@id": "/countries/1",
+          "@type": "Country",
+          "createdAt": "2026-01-15T12:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Liechtenstein",
+          "updatedAt": "2026-01-15T12:00:00+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": "1",
+        "district": null,
+        "id": 51,
+        "isActive": true,
+        "postCode": null,
+        "region": null,
+        "street": "Flow street",
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    },
+    "changedContact": {
+      "body": {
+        "@context": "/contexts/Contact",
+        "@id": "/contacts/21",
+        "@type": "Contact",
+        "client": {
+          "@id": "/clients/11",
+          "@type": "Client",
+          "createdAt": "2026-01-15",
+          "createdBy": "1",
+          "id": 11,
+          "isActive": true,
+          "name": "Flow client",
+          "updatedAt": "2026-01-15",
+          "updatedBy": "1"
+        },
+        "contactType": {
+          "@id": "/contact_types/4",
+          "@type": "ContactType",
+          "createdAt": "2018-06-16T11:56:39+00:00",
+          "createdBy": null,
+          "id": 4,
+          "isActive": true,
+          "name": "Email",
+          "updatedAt": "2018-06-16T11:56:39+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": "1",
+        "id": 21,
+        "isActive": true,
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1",
+        "value": "flow-changed@example.test"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    },
+    "createdAddress": {
+      "body": {
+        "@context": "/contexts/Address",
+        "@id": "/addresses/51",
+        "@type": "Address",
+        "apartment": null,
+        "building": "1",
+        "city": "Flow city",
+        "client": {
+          "@id": "/clients/11",
+          "@type": "Client",
+          "createdAt": "2026-01-15",
+          "createdBy": "1",
+          "id": 11,
+          "isActive": true,
+          "name": "Flow client",
+          "updatedAt": "2026-01-15",
+          "updatedBy": "1"
+        },
+        "comment": null,
+        "country": {
+          "@id": "/countries/1",
+          "@type": "Country",
+          "createdAt": "2026-01-15T12:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Liechtenstein",
+          "updatedAt": "2026-01-15T12:00:00+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": "1",
+        "district": null,
+        "id": 51,
+        "isActive": true,
+        "postCode": null,
+        "region": null,
+        "street": "Flow street",
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/addresses/51"
+      },
+      "status": 201
+    },
+    "createdClient": {
+      "body": {
+        "@context": "/contexts/Client",
+        "@id": "/clients/11",
+        "@type": "Client",
+        "addresses": [],
+        "contacts": [],
+        "createdAt": "2026-01-15",
+        "createdBy": "1",
+        "description": null,
+        "id": 11,
+        "isActive": true,
+        "labels": [],
+        "name": "Flow client",
+        "projects": [],
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1",
+        "username": "flow@example.test"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/clients/11"
+      },
+      "status": 201
+    },
+    "createdContact": {
+      "body": {
+        "@context": "/contexts/Contact",
+        "@id": "/contacts/21",
+        "@type": "Contact",
+        "client": {
+          "@id": "/clients/11",
+          "@type": "Client",
+          "createdAt": "2026-01-15",
+          "createdBy": "1",
+          "id": 11,
+          "isActive": true,
+          "name": "Flow client",
+          "updatedAt": "2026-01-15",
+          "updatedBy": "1"
+        },
+        "contactType": {
+          "@id": "/contact_types/4",
+          "@type": "ContactType",
+          "createdAt": "2018-06-16T11:56:39+00:00",
+          "createdBy": null,
+          "id": 4,
+          "isActive": true,
+          "name": "Email",
+          "updatedAt": "2018-06-16T11:56:39+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": "1",
+        "id": 21,
+        "isActive": true,
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1",
+        "value": "flow@example.test"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/contacts/21"
+      },
+      "status": 201
+    },
+    "deletedAddress": {
+      "body": "",
+      "headers": {
+        "cache-control": "no-cache, private"
+      },
+      "status": 204
+    },
+    "deletedClient": {
+      "body": "",
+      "headers": {
+        "cache-control": "no-cache, private"
+      },
+      "status": 204
+    },
+    "deletedContact": {
+      "body": "",
+      "headers": {
+        "cache-control": "no-cache, private"
+      },
+      "status": 204
+    },
+    "readAddresses": {
+      "members": [
+        {
+          "city": "Changed city",
+          "id": 51
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": null
+    },
+    "readClient": {
+      "body": {
+        "@context": "/contexts/Client",
+        "@id": "/clients/11",
+        "@type": "Client",
+        "addresses": [
+          {
+            "@id": "/addresses/51",
+            "@type": "Address",
+            "apartment": null,
+            "building": "1",
+            "city": "Changed city",
+            "comment": null,
+            "country": {
+              "@id": "/countries/1",
+              "@type": "Country",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Liechtenstein",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15",
+            "createdBy": "1",
+            "district": null,
+            "id": 51,
+            "isActive": true,
+            "postCode": null,
+            "region": null,
+            "street": "Flow street",
+            "updatedAt": "2026-01-15",
+            "updatedBy": "1"
+          }
+        ],
+        "contacts": [
+          {
+            "@id": "/contacts/21",
+            "@type": "Contact",
+            "contactType": {
+              "@id": "/contact_types/4",
+              "@type": "ContactType",
+              "createdAt": "2018-06-16T11:56:39+00:00",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "name": "Email",
+              "updatedAt": "2018-06-16T11:56:39+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15",
+            "createdBy": "1",
+            "id": 21,
+            "isActive": true,
+            "updatedAt": "2026-01-15",
+            "updatedBy": "1",
+            "value": "flow-changed@example.test"
+          }
+        ],
+        "createdAt": "2026-01-15",
+        "createdBy": "1",
+        "description": null,
+        "id": 11,
+        "isActive": true,
+        "labels": [],
+        "name": "Flow client",
+        "projects": [],
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1",
+        "username": "flow@example.test"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    },
+    "readContacts": {
+      "members": [
+        {
+          "id": 21,
+          "value": "flow-changed@example.test"
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": null
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:21:52.857Z",
+  "milliseconds": 928
+}

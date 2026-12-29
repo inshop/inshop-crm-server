@@ -1,0 +1,1120 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/Document",
+      "@id": "/clients/1/documents",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/documents/9",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Delores Miller",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mustafa Davis",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Hope Pagac",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/9",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Lourdes Smitham",
+              "size": "23693031054",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 9,
+          "isActive": true,
+          "name": "SlateBlue",
+          "projects": [],
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/8",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Delores Miller",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mustafa Davis",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Hope Pagac",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/12",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Jamir O'Conner",
+              "size": "84911130586",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 8,
+          "isActive": true,
+          "name": "Navy",
+          "projects": [],
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/7",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Delores Miller",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mustafa Davis",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Hope Pagac",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/20",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 20,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Freida Kuvalis",
+              "size": "94253553447",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 7,
+          "isActive": true,
+          "name": "BurlyWood",
+          "projects": [],
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/6",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Delores Miller",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mustafa Davis",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Hope Pagac",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/7",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Dr. Julia Hamill MD",
+              "size": "112781895528",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 6,
+          "isActive": true,
+          "name": "Purple",
+          "projects": [],
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/5",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Delores Miller",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mustafa Davis",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Hope Pagac",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/11",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Payton Bergnaum MD",
+              "size": "106413974378",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 5,
+          "isActive": true,
+          "name": "Maroon",
+          "projects": [],
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/4",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Delores Miller",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mustafa Davis",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Hope Pagac",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/4",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Aaliyah Satterfield",
+              "size": "82694492819",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 4,
+          "isActive": true,
+          "name": "Maroon",
+          "projects": [],
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/3",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Delores Miller",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mustafa Davis",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Hope Pagac",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/12",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Jamir O'Conner",
+              "size": "84911130586",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 3,
+          "isActive": true,
+          "name": "MediumOrchid",
+          "projects": [],
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/2",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Delores Miller",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mustafa Davis",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Hope Pagac",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/3",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Breanne Tillman",
+              "size": "38049456867",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 2,
+          "isActive": true,
+          "name": "PapayaWhip",
+          "projects": [],
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/1",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Delores Miller",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mustafa Davis",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Hope Pagac",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/12",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Jamir O'Conner",
+              "size": "84911130586",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 1,
+          "isActive": true,
+          "name": "White",
+          "projects": [],
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client",
+            "required": false,
+            "variable": "client"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client",
+            "required": false,
+            "variable": "client[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/clients/1/documents{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,client,client[],order[id],order[name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 9
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:15:27.466Z",
+  "milliseconds": 73
+}

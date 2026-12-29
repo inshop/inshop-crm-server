@@ -1,0 +1,302 @@
+{
+  "value": {
+    "changed": {
+      "body": {
+        "@context": "/contexts/Client",
+        "@id": "/clients/1",
+        "@type": "Client",
+        "addresses": [
+          {
+            "@id": "/addresses/49",
+            "@type": "Address",
+            "apartment": "71",
+            "building": "152",
+            "city": "Baileyborough",
+            "comment": "Grace Little",
+            "country": {
+              "@id": "/countries/1",
+              "@type": "Country",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Liechtenstein",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "district": "928 Bartoletti Trail Suite 067\nHaleyberg, NE 97383-0614",
+            "id": 49,
+            "isActive": true,
+            "postCode": "59502-3664",
+            "region": "30638 Prohaska Springs Apt. 396\nStanport, FL 94436",
+            "street": "184 Yundt Oval",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/addresses/41",
+            "@type": "Address",
+            "apartment": "147",
+            "building": "140",
+            "city": "East Frances",
+            "comment": "Prof. Charlene McDermott III",
+            "country": {
+              "@id": "/countries/3",
+              "@type": "Country",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Mayotte",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "district": "373 Rodriguez Radial Suite 706\nNorth Maverickstad, VA 80707-4853",
+            "id": 41,
+            "isActive": true,
+            "postCode": "90559-2093",
+            "region": "5460 Sallie Divide\nBlockville, SD 03525",
+            "street": "358 Alessia Station Suite 296",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/addresses/31",
+            "@type": "Address",
+            "apartment": "105",
+            "building": "125",
+            "city": "Pfannerstilltown",
+            "comment": "Maurine Thompson",
+            "country": {
+              "@id": "/countries/3",
+              "@type": "Country",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Mayotte",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "district": "21018 Kamron Gardens Suite 496\nPort Ivy, UT 31646",
+            "id": 31,
+            "isActive": true,
+            "postCode": "91459-0274",
+            "region": "51559 Hermann Forest\nRueckerland, ID 20964-1850",
+            "street": "3429 Kozey Isle",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/addresses/14",
+            "@type": "Address",
+            "apartment": "81",
+            "building": "84",
+            "city": "New Cordell",
+            "comment": "Lloyd Wehner Sr.",
+            "country": {
+              "@id": "/countries/4",
+              "@type": "Country",
+              "createdAt": "2026-01-15T12:00:00+00:00",
+              "createdBy": null,
+              "id": 4,
+              "isActive": true,
+              "name": "Kazakhstan",
+              "updatedAt": "2026-01-15T12:00:00+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "district": "254 Monahan Lakes Suite 771\nKertzmannview, OK 75226",
+            "id": 14,
+            "isActive": true,
+            "postCode": "87432-3578",
+            "region": "5881 Pearlie Views Apt. 510\nJalonberg, IL 82833-4049",
+            "street": "872 Torphy Rapids Suite 552",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          }
+        ],
+        "contacts": [
+          {
+            "@id": "/contacts/2",
+            "@type": "Contact",
+            "contactType": {
+              "@id": "/contact_types/2",
+              "@type": "ContactType",
+              "createdAt": "2018-06-16T11:56:39+00:00",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "name": "Mobile",
+              "updatedAt": "2018-06-16T11:56:39+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null,
+            "value": "gerda23@gmail.com"
+          },
+          {
+            "@id": "/contacts/1",
+            "@type": "Contact",
+            "contactType": {
+              "@id": "/contact_types/1",
+              "@type": "ContactType",
+              "createdAt": "2018-06-16T11:56:28+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Phone",
+              "updatedAt": "2018-06-16T11:56:28+00:00",
+              "updatedBy": null
+            },
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null,
+            "value": "(312) 617-9823"
+          }
+        ],
+        "createdAt": "2026-01-06",
+        "createdBy": null,
+        "description": "Voluptates velit voluptate vel reprehenderit voluptates corporis. Aliquam mollitia quam distinctio voluptas tempore rem.",
+        "id": 1,
+        "isActive": true,
+        "labels": [],
+        "name": "Timed client",
+        "projects": [
+          {
+            "@id": "/projects/3",
+            "@type": "Project",
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Delores Miller",
+            "status": {
+              "@id": "/project_statuses/3",
+              "@type": "ProjectStatus",
+              "createdAt": "2018-06-17T10:26:45+00:00",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Closed",
+              "updatedAt": "2018-06-17T10:27:48+00:00",
+              "updatedBy": null
+            },
+            "type": {
+              "@id": "/project_types/3",
+              "@type": "ProjectType",
+              "createdAt": "2018-07-19T20:31:09+00:00",
+              "createdBy": "admin",
+              "id": 3,
+              "isActive": true,
+              "name": "Other",
+              "updatedAt": "2018-07-19T20:31:12+00:00",
+              "updatedBy": null
+            },
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/projects/2",
+            "@type": "Project",
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Mustafa Davis",
+            "status": {
+              "@id": "/project_statuses/2",
+              "@type": "ProjectStatus",
+              "createdAt": "2018-06-17T09:17:39+00:00",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "name": "In Progress",
+              "updatedAt": "2018-06-17T09:17:39+00:00",
+              "updatedBy": null
+            },
+            "type": {
+              "@id": "/project_types/3",
+              "@type": "ProjectType",
+              "createdAt": "2018-07-19T20:31:09+00:00",
+              "createdBy": "admin",
+              "id": 3,
+              "isActive": true,
+              "name": "Other",
+              "updatedAt": "2018-07-19T20:31:12+00:00",
+              "updatedBy": null
+            },
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "createdAt": "2026-01-15T12:00:01+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Hope Pagac",
+            "status": {
+              "@id": "/project_statuses/3",
+              "@type": "ProjectStatus",
+              "createdAt": "2018-06-17T10:26:45+00:00",
+              "createdBy": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Closed",
+              "updatedAt": "2018-06-17T10:27:48+00:00",
+              "updatedBy": null
+            },
+            "type": {
+              "@id": "/project_types/2",
+              "@type": "ProjectType",
+              "createdAt": "2018-07-19T20:31:09+00:00",
+              "createdBy": "admin",
+              "id": 2,
+              "isActive": true,
+              "name": "External",
+              "updatedAt": "2018-07-19T20:31:12+00:00",
+              "updatedBy": null
+            },
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          }
+        ],
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1",
+        "username": "mara82@kautzer.biz"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    },
+    "stored": [
+      {
+        "created_day": "2026-01-06",
+        "id": 1,
+        "moved_on": true
+      }
+    ]
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:58:06.153Z",
+  "milliseconds": 561
+}

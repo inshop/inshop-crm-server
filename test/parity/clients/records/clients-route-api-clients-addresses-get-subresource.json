@@ -1,0 +1,362 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/Address",
+      "@id": "/clients/1/addresses",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/addresses/49",
+          "@type": "Address",
+          "apartment": "71",
+          "building": "152",
+          "city": "Baileyborough",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "comment": "Grace Little",
+          "country": {
+            "@id": "/countries/1",
+            "@type": "Country",
+            "createdAt": "2026-01-15T12:00:00+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Liechtenstein",
+            "updatedAt": "2026-01-15T12:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "district": "928 Bartoletti Trail Suite 067\nHaleyberg, NE 97383-0614",
+          "id": 49,
+          "isActive": true,
+          "postCode": "59502-3664",
+          "region": "30638 Prohaska Springs Apt. 396\nStanport, FL 94436",
+          "street": "184 Yundt Oval",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/41",
+          "@type": "Address",
+          "apartment": "147",
+          "building": "140",
+          "city": "East Frances",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "comment": "Prof. Charlene McDermott III",
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2026-01-15T12:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Mayotte",
+            "updatedAt": "2026-01-15T12:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "district": "373 Rodriguez Radial Suite 706\nNorth Maverickstad, VA 80707-4853",
+          "id": 41,
+          "isActive": true,
+          "postCode": "90559-2093",
+          "region": "5460 Sallie Divide\nBlockville, SD 03525",
+          "street": "358 Alessia Station Suite 296",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/31",
+          "@type": "Address",
+          "apartment": "105",
+          "building": "125",
+          "city": "Pfannerstilltown",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "comment": "Maurine Thompson",
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2026-01-15T12:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Mayotte",
+            "updatedAt": "2026-01-15T12:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "district": "21018 Kamron Gardens Suite 496\nPort Ivy, UT 31646",
+          "id": 31,
+          "isActive": true,
+          "postCode": "91459-0274",
+          "region": "51559 Hermann Forest\nRueckerland, ID 20964-1850",
+          "street": "3429 Kozey Isle",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/14",
+          "@type": "Address",
+          "apartment": "81",
+          "building": "84",
+          "city": "New Cordell",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "comment": "Lloyd Wehner Sr.",
+          "country": {
+            "@id": "/countries/4",
+            "@type": "Country",
+            "createdAt": "2026-01-15T12:00:00+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Kazakhstan",
+            "updatedAt": "2026-01-15T12:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "district": "254 Monahan Lakes Suite 771\nKertzmannview, OK 75226",
+          "id": 14,
+          "isActive": true,
+          "postCode": "87432-3578",
+          "region": "5881 Pearlie Views Apt. 510\nJalonberg, IL 82833-4049",
+          "street": "872 Torphy Rapids Suite 552",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "postCode",
+            "required": false,
+            "variable": "postCode"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "country.name",
+            "required": false,
+            "variable": "country.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "region",
+            "required": false,
+            "variable": "region"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "district",
+            "required": false,
+            "variable": "district"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "street",
+            "required": false,
+            "variable": "street"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "building",
+            "required": false,
+            "variable": "building"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "apartment",
+            "required": false,
+            "variable": "apartment"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "comment",
+            "required": false,
+            "variable": "comment"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "postCode",
+            "required": false,
+            "variable": "order[postCode]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "country.name",
+            "required": false,
+            "variable": "order[country.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "region",
+            "required": false,
+            "variable": "order[region]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "district",
+            "required": false,
+            "variable": "order[district]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "street",
+            "required": false,
+            "variable": "order[street]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "building",
+            "required": false,
+            "variable": "order[building]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "apartment",
+            "required": false,
+            "variable": "order[apartment]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "comment",
+            "required": false,
+            "variable": "order[comment]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/clients/1/addresses{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],postCode,country.name,region,district,street,building,apartment,comment,order[id],order[postCode],order[country.name],order[region],order[district],order[street],order[building],order[apartment],order[comment],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 4
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:14:38.029Z",
+  "milliseconds": 123
+}

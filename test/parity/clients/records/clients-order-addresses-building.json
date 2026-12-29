@@ -1,0 +1,274 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "building": "1",
+          "id": 2
+        },
+        {
+          "building": "101",
+          "id": 8
+        },
+        {
+          "building": "104",
+          "id": 50
+        },
+        {
+          "building": "105",
+          "id": 40
+        },
+        {
+          "building": "125",
+          "id": 31
+        },
+        {
+          "building": "13",
+          "id": 44
+        },
+        {
+          "building": "132",
+          "id": 43
+        },
+        {
+          "building": "133",
+          "id": 13
+        },
+        {
+          "building": "135",
+          "id": 36
+        },
+        {
+          "building": "140",
+          "id": 1
+        },
+        {
+          "building": "140",
+          "id": 30
+        },
+        {
+          "building": "140",
+          "id": 41
+        },
+        {
+          "building": "142",
+          "id": 19
+        },
+        {
+          "building": "145",
+          "id": 20
+        },
+        {
+          "building": "150",
+          "id": 4
+        },
+        {
+          "building": "152",
+          "id": 49
+        },
+        {
+          "building": "152",
+          "id": 46
+        },
+        {
+          "building": "153",
+          "id": 21
+        },
+        {
+          "building": "158",
+          "id": 48
+        },
+        {
+          "building": "167",
+          "id": 25
+        },
+        {
+          "building": "172",
+          "id": 11
+        },
+        {
+          "building": "177",
+          "id": 17
+        },
+        {
+          "building": "179",
+          "id": 3
+        },
+        {
+          "building": "184",
+          "id": 5
+        },
+        {
+          "building": "186",
+          "id": 18
+        },
+        {
+          "building": "19",
+          "id": 6
+        },
+        {
+          "building": "192",
+          "id": 23
+        },
+        {
+          "building": "192",
+          "id": 37
+        },
+        {
+          "building": "22",
+          "id": 42
+        },
+        {
+          "building": "26",
+          "id": 16
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bbuilding%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bbuilding%5D=asc&page=1",
+        "hydra:last": "/addresses?order%5Bbuilding%5D=asc&page=2",
+        "hydra:next": "/addresses?order%5Bbuilding%5D=asc&page=2"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "building": "96",
+          "id": 15
+        },
+        {
+          "building": "96",
+          "id": 24
+        },
+        {
+          "building": "95",
+          "id": 38
+        },
+        {
+          "building": "94",
+          "id": 7
+        },
+        {
+          "building": "84",
+          "id": 14
+        },
+        {
+          "building": "83",
+          "id": 35
+        },
+        {
+          "building": "81",
+          "id": 26
+        },
+        {
+          "building": "77",
+          "id": 33
+        },
+        {
+          "building": "76",
+          "id": 32
+        },
+        {
+          "building": "72",
+          "id": 47
+        },
+        {
+          "building": "71",
+          "id": 39
+        },
+        {
+          "building": "67",
+          "id": 10
+        },
+        {
+          "building": "63",
+          "id": 29
+        },
+        {
+          "building": "48",
+          "id": 34
+        },
+        {
+          "building": "48",
+          "id": 12
+        },
+        {
+          "building": "48",
+          "id": 45
+        },
+        {
+          "building": "47",
+          "id": 28
+        },
+        {
+          "building": "45",
+          "id": 22
+        },
+        {
+          "building": "38",
+          "id": 9
+        },
+        {
+          "building": "28",
+          "id": 27
+        },
+        {
+          "building": "26",
+          "id": 16
+        },
+        {
+          "building": "22",
+          "id": 42
+        },
+        {
+          "building": "192",
+          "id": 37
+        },
+        {
+          "building": "192",
+          "id": 23
+        },
+        {
+          "building": "19",
+          "id": 6
+        },
+        {
+          "building": "186",
+          "id": 18
+        },
+        {
+          "building": "184",
+          "id": 5
+        },
+        {
+          "building": "179",
+          "id": 3
+        },
+        {
+          "building": "177",
+          "id": 17
+        },
+        {
+          "building": "172",
+          "id": 11
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bbuilding%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bbuilding%5D=desc&page=1",
+        "hydra:last": "/addresses?order%5Bbuilding%5D=desc&page=2",
+        "hydra:next": "/addresses?order%5Bbuilding%5D=desc&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:18:10.941Z",
+  "milliseconds": 123
+}

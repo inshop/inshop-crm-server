@@ -1,0 +1,274 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "apartment": "101",
+          "id": 1
+        },
+        {
+          "apartment": "105",
+          "id": 40
+        },
+        {
+          "apartment": "105",
+          "id": 31
+        },
+        {
+          "apartment": "105",
+          "id": 37
+        },
+        {
+          "apartment": "118",
+          "id": 47
+        },
+        {
+          "apartment": "126",
+          "id": 18
+        },
+        {
+          "apartment": "13",
+          "id": 21
+        },
+        {
+          "apartment": "135",
+          "id": 46
+        },
+        {
+          "apartment": "135",
+          "id": 28
+        },
+        {
+          "apartment": "140",
+          "id": 10
+        },
+        {
+          "apartment": "140",
+          "id": 12
+        },
+        {
+          "apartment": "144",
+          "id": 13
+        },
+        {
+          "apartment": "147",
+          "id": 41
+        },
+        {
+          "apartment": "149",
+          "id": 27
+        },
+        {
+          "apartment": "151",
+          "id": 38
+        },
+        {
+          "apartment": "152",
+          "id": 11
+        },
+        {
+          "apartment": "164",
+          "id": 23
+        },
+        {
+          "apartment": "165",
+          "id": 32
+        },
+        {
+          "apartment": "166",
+          "id": 33
+        },
+        {
+          "apartment": "168",
+          "id": 5
+        },
+        {
+          "apartment": "17",
+          "id": 15
+        },
+        {
+          "apartment": "173",
+          "id": 35
+        },
+        {
+          "apartment": "174",
+          "id": 25
+        },
+        {
+          "apartment": "177",
+          "id": 24
+        },
+        {
+          "apartment": "18",
+          "id": 19
+        },
+        {
+          "apartment": "18",
+          "id": 30
+        },
+        {
+          "apartment": "185",
+          "id": 44
+        },
+        {
+          "apartment": "185",
+          "id": 36
+        },
+        {
+          "apartment": "193",
+          "id": 22
+        },
+        {
+          "apartment": "3",
+          "id": 4
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bapartment%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bapartment%5D=asc&page=1",
+        "hydra:last": "/addresses?order%5Bapartment%5D=asc&page=2",
+        "hydra:next": "/addresses?order%5Bapartment%5D=asc&page=2"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "apartment": "97",
+          "id": 6
+        },
+        {
+          "apartment": "88",
+          "id": 50
+        },
+        {
+          "apartment": "81",
+          "id": 14
+        },
+        {
+          "apartment": "76",
+          "id": 26
+        },
+        {
+          "apartment": "73",
+          "id": 8
+        },
+        {
+          "apartment": "71",
+          "id": 49
+        },
+        {
+          "apartment": "68",
+          "id": 2
+        },
+        {
+          "apartment": "67",
+          "id": 29
+        },
+        {
+          "apartment": "65",
+          "id": 3
+        },
+        {
+          "apartment": "64",
+          "id": 17
+        },
+        {
+          "apartment": "6",
+          "id": 34
+        },
+        {
+          "apartment": "6",
+          "id": 39
+        },
+        {
+          "apartment": "53",
+          "id": 16
+        },
+        {
+          "apartment": "53",
+          "id": 7
+        },
+        {
+          "apartment": "53",
+          "id": 20
+        },
+        {
+          "apartment": "50",
+          "id": 9
+        },
+        {
+          "apartment": "39",
+          "id": 45
+        },
+        {
+          "apartment": "37",
+          "id": 42
+        },
+        {
+          "apartment": "34",
+          "id": 48
+        },
+        {
+          "apartment": "33",
+          "id": 43
+        },
+        {
+          "apartment": "3",
+          "id": 4
+        },
+        {
+          "apartment": "193",
+          "id": 22
+        },
+        {
+          "apartment": "185",
+          "id": 44
+        },
+        {
+          "apartment": "185",
+          "id": 36
+        },
+        {
+          "apartment": "18",
+          "id": 30
+        },
+        {
+          "apartment": "18",
+          "id": 19
+        },
+        {
+          "apartment": "177",
+          "id": 24
+        },
+        {
+          "apartment": "174",
+          "id": 25
+        },
+        {
+          "apartment": "173",
+          "id": 35
+        },
+        {
+          "apartment": "17",
+          "id": 15
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bapartment%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bapartment%5D=desc&page=1",
+        "hydra:last": "/addresses?order%5Bapartment%5D=desc&page=2",
+        "hydra:next": "/addresses?order%5Bapartment%5D=desc&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:18:13.878Z",
+  "milliseconds": 418
+}

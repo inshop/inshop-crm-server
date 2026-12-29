@@ -1,0 +1,20 @@
+{
+  "value": {
+    "page past end": {
+      "members": [],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?itemsPerPage=2&page=999",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/clients?itemsPerPage=2&page=1",
+        "hydra:last": "/clients?itemsPerPage=2&page=5",
+        "hydra:previous": "/clients?itemsPerPage=2&page=998"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:20:26.616Z",
+  "milliseconds": 129
+}

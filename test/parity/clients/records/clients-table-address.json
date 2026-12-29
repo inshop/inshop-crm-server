@@ -1,0 +1,458 @@
+{
+  "value": [
+    {
+      "building": "140",
+      "city": "West Ricky",
+      "client_id": 2,
+      "country_id": 2,
+      "id": 1,
+      "is_active": true,
+      "street": "779 Bernhard Haven Suite 660"
+    },
+    {
+      "building": "1",
+      "city": "Hartmannchester",
+      "client_id": 8,
+      "country_id": 4,
+      "id": 2,
+      "is_active": true,
+      "street": "7454 Lueilwitz Keys Apt. 197"
+    },
+    {
+      "building": "179",
+      "city": "Sophiastad",
+      "client_id": 8,
+      "country_id": 4,
+      "id": 3,
+      "is_active": true,
+      "street": "296 August Lodge Suite 415"
+    },
+    {
+      "building": "150",
+      "city": "Kristystad",
+      "client_id": 4,
+      "country_id": 3,
+      "id": 4,
+      "is_active": true,
+      "street": "90382 Kelsie Ferry Apt. 140"
+    },
+    {
+      "building": "184",
+      "city": "North Rose",
+      "client_id": 7,
+      "country_id": 1,
+      "id": 5,
+      "is_active": true,
+      "street": "72508 Cara Tunnel Suite 365"
+    },
+    {
+      "building": "19",
+      "city": "Eulafort",
+      "client_id": 10,
+      "country_id": 2,
+      "id": 6,
+      "is_active": true,
+      "street": "17212 Rempel Burgs Suite 197"
+    },
+    {
+      "building": "94",
+      "city": "Ondrickatown",
+      "client_id": 2,
+      "country_id": 1,
+      "id": 7,
+      "is_active": true,
+      "street": "45371 Aniya Forges"
+    },
+    {
+      "building": "101",
+      "city": "Pacochabury",
+      "client_id": 7,
+      "country_id": 3,
+      "id": 8,
+      "is_active": true,
+      "street": "479 Palma Views Suite 353"
+    },
+    {
+      "building": "38",
+      "city": "Candidaville",
+      "client_id": 10,
+      "country_id": 3,
+      "id": 9,
+      "is_active": true,
+      "street": "57775 Yoshiko Mills Suite 208"
+    },
+    {
+      "building": "67",
+      "city": "Lincolntown",
+      "client_id": 5,
+      "country_id": 5,
+      "id": 10,
+      "is_active": true,
+      "street": "240 Ethan Fall"
+    },
+    {
+      "building": "172",
+      "city": "Marcofurt",
+      "client_id": 5,
+      "country_id": 5,
+      "id": 11,
+      "is_active": true,
+      "street": "2980 Orval Pine Suite 056"
+    },
+    {
+      "building": "48",
+      "city": "Osinskiside",
+      "client_id": 6,
+      "country_id": 3,
+      "id": 12,
+      "is_active": true,
+      "street": "165 Elda Road"
+    },
+    {
+      "building": "133",
+      "city": "Vicenteburgh",
+      "client_id": 6,
+      "country_id": 1,
+      "id": 13,
+      "is_active": true,
+      "street": "607 Strosin Mews Apt. 575"
+    },
+    {
+      "building": "84",
+      "city": "New Cordell",
+      "client_id": 1,
+      "country_id": 4,
+      "id": 14,
+      "is_active": true,
+      "street": "872 Torphy Rapids Suite 552"
+    },
+    {
+      "building": "96",
+      "city": "Jadaside",
+      "client_id": 2,
+      "country_id": 5,
+      "id": 15,
+      "is_active": true,
+      "street": "83068 Marlon Harbors"
+    },
+    {
+      "building": "26",
+      "city": "Savionport",
+      "client_id": 3,
+      "country_id": 1,
+      "id": 16,
+      "is_active": true,
+      "street": "25759 Christiansen Drive"
+    },
+    {
+      "building": "177",
+      "city": "Hudsonshire",
+      "client_id": 2,
+      "country_id": 1,
+      "id": 17,
+      "is_active": true,
+      "street": "339 Olin Dam"
+    },
+    {
+      "building": "186",
+      "city": "Petershire",
+      "client_id": 6,
+      "country_id": 3,
+      "id": 18,
+      "is_active": true,
+      "street": "2161 Emilie Creek Suite 558"
+    },
+    {
+      "building": "142",
+      "city": "Tillmanburgh",
+      "client_id": 5,
+      "country_id": 5,
+      "id": 19,
+      "is_active": true,
+      "street": "98666 Elody Views"
+    },
+    {
+      "building": "145",
+      "city": "Lake Aryannaburgh",
+      "client_id": 7,
+      "country_id": 5,
+      "id": 20,
+      "is_active": true,
+      "street": "6280 Kenton Gardens Apt. 540"
+    },
+    {
+      "building": "153",
+      "city": "Port Noreneshire",
+      "client_id": 10,
+      "country_id": 3,
+      "id": 21,
+      "is_active": true,
+      "street": "6653 Tillman Cliffs Apt. 086"
+    },
+    {
+      "building": "45",
+      "city": "Agnesville",
+      "client_id": 8,
+      "country_id": 3,
+      "id": 22,
+      "is_active": true,
+      "street": "12009 Isidro Neck Suite 483"
+    },
+    {
+      "building": "192",
+      "city": "South Libbie",
+      "client_id": 2,
+      "country_id": 3,
+      "id": 23,
+      "is_active": true,
+      "street": "4377 Mustafa Glen"
+    },
+    {
+      "building": "96",
+      "city": "West Kiera",
+      "client_id": 10,
+      "country_id": 3,
+      "id": 24,
+      "is_active": true,
+      "street": "763 Bogisich Overpass Suite 865"
+    },
+    {
+      "building": "167",
+      "city": "New Hadley",
+      "client_id": 2,
+      "country_id": 1,
+      "id": 25,
+      "is_active": true,
+      "street": "98365 Lizzie Villages Apt. 620"
+    },
+    {
+      "building": "81",
+      "city": "Lake Bell",
+      "client_id": 7,
+      "country_id": 4,
+      "id": 26,
+      "is_active": true,
+      "street": "8394 Lacey Heights Suite 801"
+    },
+    {
+      "building": "28",
+      "city": "New Edytheborough",
+      "client_id": 8,
+      "country_id": 1,
+      "id": 27,
+      "is_active": true,
+      "street": "1075 Harley Station"
+    },
+    {
+      "building": "47",
+      "city": "Brownberg",
+      "client_id": 2,
+      "country_id": 5,
+      "id": 28,
+      "is_active": true,
+      "street": "6408 Ritchie Fall"
+    },
+    {
+      "building": "63",
+      "city": "South Angelitatown",
+      "client_id": 9,
+      "country_id": 3,
+      "id": 29,
+      "is_active": true,
+      "street": "20345 Reichel Circle Apt. 683"
+    },
+    {
+      "building": "140",
+      "city": "Freidaberg",
+      "client_id": 3,
+      "country_id": 4,
+      "id": 30,
+      "is_active": true,
+      "street": "203 Towne Ramp Suite 556"
+    },
+    {
+      "building": "125",
+      "city": "Pfannerstilltown",
+      "client_id": 1,
+      "country_id": 3,
+      "id": 31,
+      "is_active": true,
+      "street": "3429 Kozey Isle"
+    },
+    {
+      "building": "76",
+      "city": "Clemensstad",
+      "client_id": 6,
+      "country_id": 2,
+      "id": 32,
+      "is_active": true,
+      "street": "9426 Keenan Track Apt. 683"
+    },
+    {
+      "building": "77",
+      "city": "New Cassandreshire",
+      "client_id": 2,
+      "country_id": 4,
+      "id": 33,
+      "is_active": true,
+      "street": "16748 Runolfsdottir Oval"
+    },
+    {
+      "building": "48",
+      "city": "Jakubowskiview",
+      "client_id": 10,
+      "country_id": 4,
+      "id": 34,
+      "is_active": true,
+      "street": "8693 Mante Greens"
+    },
+    {
+      "building": "83",
+      "city": "East Lilyanstad",
+      "client_id": 10,
+      "country_id": 4,
+      "id": 35,
+      "is_active": true,
+      "street": "62648 Kayla Street"
+    },
+    {
+      "building": "135",
+      "city": "Haagburgh",
+      "client_id": 4,
+      "country_id": 5,
+      "id": 36,
+      "is_active": true,
+      "street": "19400 Kerluke Square"
+    },
+    {
+      "building": "192",
+      "city": "East Wilfred",
+      "client_id": 3,
+      "country_id": 1,
+      "id": 37,
+      "is_active": true,
+      "street": "107 Arjun Falls"
+    },
+    {
+      "building": "95",
+      "city": "Domenickchester",
+      "client_id": 10,
+      "country_id": 2,
+      "id": 38,
+      "is_active": true,
+      "street": "1779 Turner Causeway"
+    },
+    {
+      "building": "71",
+      "city": "Florineton",
+      "client_id": 8,
+      "country_id": 5,
+      "id": 39,
+      "is_active": true,
+      "street": "6125 Bell Isle Apt. 110"
+    },
+    {
+      "building": "105",
+      "city": "Maceybury",
+      "client_id": 8,
+      "country_id": 1,
+      "id": 40,
+      "is_active": true,
+      "street": "29899 Salvatore Valleys Apt. 029"
+    },
+    {
+      "building": "140",
+      "city": "East Frances",
+      "client_id": 1,
+      "country_id": 3,
+      "id": 41,
+      "is_active": true,
+      "street": "358 Alessia Station Suite 296"
+    },
+    {
+      "building": "22",
+      "city": "Adamhaven",
+      "client_id": 9,
+      "country_id": 3,
+      "id": 42,
+      "is_active": true,
+      "street": "13636 Zackery Greens"
+    },
+    {
+      "building": "132",
+      "city": "Betteside",
+      "client_id": 2,
+      "country_id": 5,
+      "id": 43,
+      "is_active": true,
+      "street": "8262 Trantow Springs Suite 443"
+    },
+    {
+      "building": "13",
+      "city": "Hansenchester",
+      "client_id": 8,
+      "country_id": 5,
+      "id": 44,
+      "is_active": true,
+      "street": "724 Barton Forges"
+    },
+    {
+      "building": "48",
+      "city": "Hildaborough",
+      "client_id": 5,
+      "country_id": 5,
+      "id": 45,
+      "is_active": true,
+      "street": "61398 Romaguera Valleys Apt. 646"
+    },
+    {
+      "building": "152",
+      "city": "Schustertown",
+      "client_id": 8,
+      "country_id": 4,
+      "id": 46,
+      "is_active": true,
+      "street": "99211 Amira Viaduct"
+    },
+    {
+      "building": "72",
+      "city": "North Emerald",
+      "client_id": 3,
+      "country_id": 1,
+      "id": 47,
+      "is_active": true,
+      "street": "38018 Metz Viaduct"
+    },
+    {
+      "building": "158",
+      "city": "South Glendafurt",
+      "client_id": 3,
+      "country_id": 2,
+      "id": 48,
+      "is_active": true,
+      "street": "49792 Mariela Well"
+    },
+    {
+      "building": "152",
+      "city": "Baileyborough",
+      "client_id": 1,
+      "country_id": 1,
+      "id": 49,
+      "is_active": true,
+      "street": "184 Yundt Oval"
+    },
+    {
+      "building": "104",
+      "city": "Bartolettiport",
+      "client_id": 4,
+      "country_id": 2,
+      "id": 50,
+      "is_active": true,
+      "street": "784 Bosco Lodge"
+    }
+  ],
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:22:02.217Z",
+  "milliseconds": 100
+}

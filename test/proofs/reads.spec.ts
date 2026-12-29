@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { execute, rows } from '../parity/harness/database.mjs';
+import { execute, rows, write } from '../parity/harness/database.mjs';
 import { mailsAfter } from '../parity/harness/mail.mjs';
 import { type Answer, type Exchange, type Fake, startFake } from '../support/legacy.js';
 
@@ -114,6 +114,15 @@ describe('rows', () => {
     await expect(rows('select 1')).rejects.toThrow('no database yet');
     expect(services.exchanges).toHaveLength(0);
   });
+
+  it('asks psql for bare tuples, so the answer parses as the JSON alone', async () => {
+    const services = await serve(() => reply('[]\n'));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    await rows('select 1');
+
+    expect(argsOf(services.exchanges[0])).toContain('-tA');
+  });
 });
 
 describe('execute', () => {
@@ -146,6 +155,34 @@ describe('execute', () => {
     process.env.PARITY_TARGET = 'new';
 
     await expect(execute('update days set cnt = 0')).rejects.toThrow('no database yet');
+    expect(services.exchanges).toHaveLength(0);
+  });
+});
+
+describe('write', () => {
+  it('sends the statement to legacy-db and returns what it prints', async () => {
+    const services = await serve(() => reply('12\n13\n'));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+    const statement = "insert into label (name) values ('a'), ('b') returning id";
+
+    expect(await write(statement)).toBe('12\n13');
+    expect(services.exchanges).toHaveLength(1);
+    expect(argsOf(services.exchanges[0]).at(-1)).toBe(statement);
+  });
+
+  it('throws with the error output of a failed statement', async () => {
+    const services = await serve(() => reply('', 3, 'duplicate key value'));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+
+    await expect(write('insert into label (id) values (1)')).rejects.toThrow('duplicate key value');
+  });
+
+  it('refuses the new target before any command, naming the missing database', async () => {
+    const services = await serve(() => reply(''));
+    process.env.SWARMLOOP_SERVICES_URL = services.url;
+    process.env.PARITY_TARGET = 'new';
+
+    await expect(write('insert into label (id) values (1)')).rejects.toThrow('no database yet');
     expect(services.exchanges).toHaveLength(0);
   });
 });

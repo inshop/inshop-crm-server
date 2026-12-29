@@ -1,0 +1,296 @@
+{
+  "value": {
+    "createdAt beside after": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/contacts?createdAt%5Bstrictly_after%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt beside before": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/contacts?createdAt%5Bstrictly_before%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt on after": {
+      "members": [
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 20
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 19
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 18
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 17
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 16
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 15
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 14
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 13
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 12
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 11
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 10
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 9
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 8
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 7
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 6
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 5
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 4
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 3
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 2
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 20,
+      "view": {
+        "@id": "/contacts?createdAt%5Bafter%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt on before": {
+      "members": [
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 20
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 19
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 18
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 17
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 16
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 15
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 14
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 13
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 12
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 11
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 10
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 9
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 8
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 7
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 6
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 5
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 4
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 3
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 2
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 20,
+      "view": {
+        "@id": "/contacts?createdAt%5Bbefore%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "invalid": {
+      "members": [
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 20
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 19
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 18
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 17
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 16
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 15
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 14
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 13
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 12
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 11
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 10
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 9
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 8
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 7
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 6
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 5
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 4
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 3
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 2
+        },
+        {
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 20,
+      "view": {
+        "@id": "/contacts?createdAt%5Bbefore%5D=not-a-date",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:16:20.536Z",
+  "milliseconds": 292
+}

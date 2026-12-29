@@ -1,0 +1,90 @@
+{
+  "value": {
+    "put": {
+      "body": {
+        "@context": "/contexts/Contact",
+        "@id": "/contacts/1",
+        "@type": "Contact",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdAt": "2026-01-06T01:59:46+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Vivienne Jerde",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "contactType": {
+          "@id": "/contact_types/1",
+          "@type": "ContactType",
+          "createdAt": "2018-06-16T11:56:28+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Phone",
+          "updatedAt": "2018-06-16T11:56:28+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "updatedAt": "2026-01-15",
+        "updatedBy": null,
+        "value": "(312) 617-9823"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    },
+    "read": {
+      "body": {
+        "@context": "/contexts/Contact",
+        "@id": "/contacts/1",
+        "@type": "Contact",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdAt": "2026-01-06T01:59:46+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Vivienne Jerde",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "contactType": {
+          "@id": "/contact_types/1",
+          "@type": "ContactType",
+          "createdAt": "2018-06-16T11:56:28+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Phone",
+          "updatedAt": "2018-06-16T11:56:28+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "updatedAt": "2026-01-15",
+        "updatedBy": null,
+        "value": "(312) 617-9823"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:19:34.763Z",
+  "milliseconds": 150
+}

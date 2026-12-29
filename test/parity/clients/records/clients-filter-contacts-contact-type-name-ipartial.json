@@ -1,0 +1,117 @@
+{
+  "value": {
+    "no match": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/contacts?contactType.name=zz-none",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "other case": {
+      "members": [
+        {
+          "contactType.name": "Mobile",
+          "id": 20
+        },
+        {
+          "contactType.name": "Mobile",
+          "id": 18
+        },
+        {
+          "contactType.name": "Mobile",
+          "id": 16
+        },
+        {
+          "contactType.name": "Mobile",
+          "id": 14
+        },
+        {
+          "contactType.name": "Mobile",
+          "id": 12
+        },
+        {
+          "contactType.name": "Mobile",
+          "id": 10
+        },
+        {
+          "contactType.name": "Mobile",
+          "id": 8
+        },
+        {
+          "contactType.name": "Mobile",
+          "id": 6
+        },
+        {
+          "contactType.name": "Mobile",
+          "id": 4
+        },
+        {
+          "contactType.name": "Mobile",
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/contacts?contactType.name=mobile",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "part": {
+      "members": [
+        {
+          "contactType.name": "Phone",
+          "id": 19
+        },
+        {
+          "contactType.name": "Phone",
+          "id": 17
+        },
+        {
+          "contactType.name": "Phone",
+          "id": 15
+        },
+        {
+          "contactType.name": "Phone",
+          "id": 13
+        },
+        {
+          "contactType.name": "Phone",
+          "id": 11
+        },
+        {
+          "contactType.name": "Phone",
+          "id": 9
+        },
+        {
+          "contactType.name": "Phone",
+          "id": 7
+        },
+        {
+          "contactType.name": "Phone",
+          "id": 5
+        },
+        {
+          "contactType.name": "Phone",
+          "id": 3
+        },
+        {
+          "contactType.name": "Phone",
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/contacts?contactType.name=Pho",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:16:18.907Z",
+  "milliseconds": 249
+}

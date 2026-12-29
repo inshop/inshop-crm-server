@@ -1,0 +1,502 @@
+{
+  "value": {
+    "apartment=71": {
+      "members": [
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/addresses?apartment=71",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "building=152": {
+      "members": [
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/addresses?building=152",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "comment=Grace": {
+      "members": [
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/addresses?comment=Grace",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "country.name=Liechtenstein": {
+      "members": [
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/addresses?country.name=Liechtenstein",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[after]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?createdAt%5Bafter%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[before]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?createdAt%5Bbefore%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[strictly_after]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/addresses?createdAt%5Bstrictly_after%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[strictly_before]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/addresses?createdAt%5Bstrictly_before%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "district=Haleyberg": {
+      "members": [
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/addresses?district=Haleyberg",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "id=49": {
+      "members": [
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/addresses?id=49",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "id[]=49&id[]=50": {
+      "members": [
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/addresses?id%5B%5D=49&id%5B%5D=50",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[apartment]=asc": {
+      "members": [
+        {
+          "id": 31
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 49
+        },
+        {
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5Bapartment%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[building]=asc": {
+      "members": [
+        {
+          "id": 31
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 49
+        },
+        {
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5Bbuilding%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[comment]=asc": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 14
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 41
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5Bcomment%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[country.name]=asc": {
+      "members": [
+        {
+          "id": 14
+        },
+        {
+          "id": 49
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 41
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5Bcountry.name%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[createdAt]=asc": {
+      "members": [
+        {
+          "id": 14
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5BcreatedAt%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[district]=asc": {
+      "members": [
+        {
+          "id": 31
+        },
+        {
+          "id": 14
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5Bdistrict%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[id]=desc": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5Bid%5D=desc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[postCode]=asc": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 14
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 31
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5BpostCode%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[region]=asc": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5Bregion%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[street]=asc": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5Bstreet%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[updatedAt]=asc": {
+      "members": [
+        {
+          "id": 14
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 49
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?order%5BupdatedAt%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "postCode=59": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 31
+        }
+      ],
+      "status": 200,
+      "total": 3,
+      "view": {
+        "@id": "/clients/1/addresses?postCode=59",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "region=Lake": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/addresses?region=Lake",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "street=Trail": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/addresses?street=Trail",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[after]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?updatedAt%5Bafter%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[before]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 49
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 14
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/clients/1/addresses?updatedAt%5Bbefore%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[strictly_after]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/addresses?updatedAt%5Bstrictly_after%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[strictly_before]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/addresses?updatedAt%5Bstrictly_before%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:14:54.889Z",
+  "milliseconds": 3052
+}

@@ -1,0 +1,48 @@
+{
+  "value": {
+    "post": {
+      "body": {
+        "@context": "/contexts/ConstraintViolationList",
+        "@type": "ConstraintViolationList",
+        "hydra:description": "username: This value is not a valid email address.",
+        "hydra:title": "An error occurred",
+        "violations": [
+          {
+            "code": "bd79c0ab-ddba-46cc-a703-a7a4b08de310",
+            "message": "This value is not a valid email address.",
+            "propertyPath": "username"
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 422
+    },
+    "put": {
+      "body": {
+        "@context": "/contexts/ConstraintViolationList",
+        "@type": "ConstraintViolationList",
+        "hydra:description": "username: This value is not a valid email address.",
+        "hydra:title": "An error occurred",
+        "violations": [
+          {
+            "code": "bd79c0ab-ddba-46cc-a703-a7a4b08de310",
+            "message": "This value is not a valid email address.",
+            "propertyPath": "username"
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 422
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:19:41.093Z",
+  "milliseconds": 109
+}

@@ -1,0 +1,105 @@
+{
+  "value": {
+    "post": {
+      "body": {
+        "@context": "/contexts/Address",
+        "@id": "/addresses/51",
+        "@type": "Address",
+        "apartment": null,
+        "building": "1",
+        "city": "Parity city",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdAt": "2026-01-06T01:59:46+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Vivienne Jerde",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "comment": null,
+        "country": {
+          "@id": "/countries/1",
+          "@type": "Country",
+          "createdAt": "2026-01-15T12:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Liechtenstein",
+          "updatedAt": "2026-01-15T12:00:00+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": "1",
+        "district": null,
+        "id": 51,
+        "isActive": true,
+        "postCode": null,
+        "region": null,
+        "street": "Parity street",
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/addresses/51"
+      },
+      "status": 201
+    },
+    "put": {
+      "body": {
+        "@context": "/contexts/Address",
+        "@id": "/addresses/1",
+        "@type": "Address",
+        "apartment": "101",
+        "building": "1",
+        "city": "Parity city",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdAt": "2026-01-06T01:59:46+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Vivienne Jerde",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "comment": "Kaci Eichmann",
+        "country": {
+          "@id": "/countries/1",
+          "@type": "Country",
+          "createdAt": "2026-01-15T12:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Liechtenstein",
+          "updatedAt": "2026-01-15T12:00:00+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": null,
+        "district": "24051 Carlee Junction Apt. 380\nNew Dominique, DC 02029-7104",
+        "id": 1,
+        "isActive": true,
+        "postCode": "39472",
+        "region": "42575 Powlowski Gardens\nCroninview, CT 47542",
+        "street": "Parity street",
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:21:35.205Z",
+  "milliseconds": 140
+}

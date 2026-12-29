@@ -1,0 +1,34 @@
+{
+  "value": {
+    "post": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Expected IRI or document for resource \"App\\Entity\\Country\", \"integer\" given.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 400
+    },
+    "put": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Expected IRI or document for resource \"App\\Entity\\Country\", \"integer\" given.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 400
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:21:39.190Z",
+  "milliseconds": 126
+}

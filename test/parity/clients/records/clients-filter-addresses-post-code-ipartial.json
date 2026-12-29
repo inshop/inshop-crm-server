@@ -1,0 +1,31 @@
+{
+  "value": {
+    "no match": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/addresses?postCode=zz-none",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "part": {
+      "members": [
+        {
+          "id": 1,
+          "postCode": "39472"
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/addresses?postCode=3947",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:16:24.916Z",
+  "milliseconds": 100
+}

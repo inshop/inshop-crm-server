@@ -1,0 +1,17 @@
+{
+  "value": {
+    "zero size": {
+      "members": [],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?itemsPerPage=0",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:20:18.146Z",
+  "milliseconds": 155
+}

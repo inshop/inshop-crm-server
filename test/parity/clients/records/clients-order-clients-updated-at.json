@@ -1,0 +1,108 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "id": 1,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 10,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 2,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 3,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 4,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 5,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 6,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 7,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 8,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 9,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?order%5BupdatedAt%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "id": 1,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 10,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 2,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 3,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 4,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 5,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 6,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 7,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 8,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 9,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?order%5BupdatedAt%5D=desc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:17:37.790Z",
+  "milliseconds": 295
+}

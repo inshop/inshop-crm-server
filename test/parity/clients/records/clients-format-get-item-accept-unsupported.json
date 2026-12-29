@@ -1,0 +1,18 @@
+{
+  "value": {
+    "body": {
+      "detail": "Requested format \"application/xml\" is not supported. Supported MIME types are \"application/ld+json\", \"application/json\", \"text/html\".",
+      "title": "An error occurred",
+      "type": "https://tools.ietf.org/html/rfc2616#section-10"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/problem+json; charset=utf-8"
+    },
+    "status": 406
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:12:55.082Z",
+  "milliseconds": 46
+}

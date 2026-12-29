@@ -1,0 +1,274 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "id": 27,
+          "street": "1075 Harley Station"
+        },
+        {
+          "id": 37,
+          "street": "107 Arjun Falls"
+        },
+        {
+          "id": 22,
+          "street": "12009 Isidro Neck Suite 483"
+        },
+        {
+          "id": 42,
+          "street": "13636 Zackery Greens"
+        },
+        {
+          "id": 12,
+          "street": "165 Elda Road"
+        },
+        {
+          "id": 33,
+          "street": "16748 Runolfsdottir Oval"
+        },
+        {
+          "id": 6,
+          "street": "17212 Rempel Burgs Suite 197"
+        },
+        {
+          "id": 38,
+          "street": "1779 Turner Causeway"
+        },
+        {
+          "id": 49,
+          "street": "184 Yundt Oval"
+        },
+        {
+          "id": 36,
+          "street": "19400 Kerluke Square"
+        },
+        {
+          "id": 29,
+          "street": "20345 Reichel Circle Apt. 683"
+        },
+        {
+          "id": 30,
+          "street": "203 Towne Ramp Suite 556"
+        },
+        {
+          "id": 18,
+          "street": "2161 Emilie Creek Suite 558"
+        },
+        {
+          "id": 10,
+          "street": "240 Ethan Fall"
+        },
+        {
+          "id": 16,
+          "street": "25759 Christiansen Drive"
+        },
+        {
+          "id": 3,
+          "street": "296 August Lodge Suite 415"
+        },
+        {
+          "id": 11,
+          "street": "2980 Orval Pine Suite 056"
+        },
+        {
+          "id": 40,
+          "street": "29899 Salvatore Valleys Apt. 029"
+        },
+        {
+          "id": 17,
+          "street": "339 Olin Dam"
+        },
+        {
+          "id": 31,
+          "street": "3429 Kozey Isle"
+        },
+        {
+          "id": 41,
+          "street": "358 Alessia Station Suite 296"
+        },
+        {
+          "id": 47,
+          "street": "38018 Metz Viaduct"
+        },
+        {
+          "id": 23,
+          "street": "4377 Mustafa Glen"
+        },
+        {
+          "id": 7,
+          "street": "45371 Aniya Forges"
+        },
+        {
+          "id": 8,
+          "street": "479 Palma Views Suite 353"
+        },
+        {
+          "id": 48,
+          "street": "49792 Mariela Well"
+        },
+        {
+          "id": 9,
+          "street": "57775 Yoshiko Mills Suite 208"
+        },
+        {
+          "id": 13,
+          "street": "607 Strosin Mews Apt. 575"
+        },
+        {
+          "id": 39,
+          "street": "6125 Bell Isle Apt. 110"
+        },
+        {
+          "id": 45,
+          "street": "61398 Romaguera Valleys Apt. 646"
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bstreet%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bstreet%5D=asc&page=1",
+        "hydra:last": "/addresses?order%5Bstreet%5D=asc&page=2",
+        "hydra:next": "/addresses?order%5Bstreet%5D=asc&page=2"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "id": 46,
+          "street": "99211 Amira Viaduct"
+        },
+        {
+          "id": 19,
+          "street": "98666 Elody Views"
+        },
+        {
+          "id": 25,
+          "street": "98365 Lizzie Villages Apt. 620"
+        },
+        {
+          "id": 32,
+          "street": "9426 Keenan Track Apt. 683"
+        },
+        {
+          "id": 4,
+          "street": "90382 Kelsie Ferry Apt. 140"
+        },
+        {
+          "id": 14,
+          "street": "872 Torphy Rapids Suite 552"
+        },
+        {
+          "id": 34,
+          "street": "8693 Mante Greens"
+        },
+        {
+          "id": 26,
+          "street": "8394 Lacey Heights Suite 801"
+        },
+        {
+          "id": 15,
+          "street": "83068 Marlon Harbors"
+        },
+        {
+          "id": 43,
+          "street": "8262 Trantow Springs Suite 443"
+        },
+        {
+          "id": 50,
+          "street": "784 Bosco Lodge"
+        },
+        {
+          "id": 1,
+          "street": "779 Bernhard Haven Suite 660"
+        },
+        {
+          "id": 24,
+          "street": "763 Bogisich Overpass Suite 865"
+        },
+        {
+          "id": 2,
+          "street": "7454 Lueilwitz Keys Apt. 197"
+        },
+        {
+          "id": 5,
+          "street": "72508 Cara Tunnel Suite 365"
+        },
+        {
+          "id": 44,
+          "street": "724 Barton Forges"
+        },
+        {
+          "id": 21,
+          "street": "6653 Tillman Cliffs Apt. 086"
+        },
+        {
+          "id": 28,
+          "street": "6408 Ritchie Fall"
+        },
+        {
+          "id": 20,
+          "street": "6280 Kenton Gardens Apt. 540"
+        },
+        {
+          "id": 35,
+          "street": "62648 Kayla Street"
+        },
+        {
+          "id": 45,
+          "street": "61398 Romaguera Valleys Apt. 646"
+        },
+        {
+          "id": 39,
+          "street": "6125 Bell Isle Apt. 110"
+        },
+        {
+          "id": 13,
+          "street": "607 Strosin Mews Apt. 575"
+        },
+        {
+          "id": 9,
+          "street": "57775 Yoshiko Mills Suite 208"
+        },
+        {
+          "id": 48,
+          "street": "49792 Mariela Well"
+        },
+        {
+          "id": 8,
+          "street": "479 Palma Views Suite 353"
+        },
+        {
+          "id": 7,
+          "street": "45371 Aniya Forges"
+        },
+        {
+          "id": 23,
+          "street": "4377 Mustafa Glen"
+        },
+        {
+          "id": 47,
+          "street": "38018 Metz Viaduct"
+        },
+        {
+          "id": 41,
+          "street": "358 Alessia Station Suite 296"
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bstreet%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bstreet%5D=desc&page=1",
+        "hydra:last": "/addresses?order%5Bstreet%5D=desc&page=2",
+        "hydra:next": "/addresses?order%5Bstreet%5D=desc&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:18:08.726Z",
+  "milliseconds": 125
+}

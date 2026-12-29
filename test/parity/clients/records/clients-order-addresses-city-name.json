@@ -1,0 +1,274 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "city": "Bartolettiport",
+          "id": 50
+        },
+        {
+          "city": "Baileyborough",
+          "id": 49
+        },
+        {
+          "city": "South Glendafurt",
+          "id": 48
+        },
+        {
+          "city": "North Emerald",
+          "id": 47
+        },
+        {
+          "city": "Schustertown",
+          "id": 46
+        },
+        {
+          "city": "Hildaborough",
+          "id": 45
+        },
+        {
+          "city": "Hansenchester",
+          "id": 44
+        },
+        {
+          "city": "Betteside",
+          "id": 43
+        },
+        {
+          "city": "Adamhaven",
+          "id": 42
+        },
+        {
+          "city": "East Frances",
+          "id": 41
+        },
+        {
+          "city": "Maceybury",
+          "id": 40
+        },
+        {
+          "city": "Florineton",
+          "id": 39
+        },
+        {
+          "city": "Domenickchester",
+          "id": 38
+        },
+        {
+          "city": "East Wilfred",
+          "id": 37
+        },
+        {
+          "city": "Haagburgh",
+          "id": 36
+        },
+        {
+          "city": "East Lilyanstad",
+          "id": 35
+        },
+        {
+          "city": "Jakubowskiview",
+          "id": 34
+        },
+        {
+          "city": "New Cassandreshire",
+          "id": 33
+        },
+        {
+          "city": "Clemensstad",
+          "id": 32
+        },
+        {
+          "city": "Pfannerstilltown",
+          "id": 31
+        },
+        {
+          "city": "Freidaberg",
+          "id": 30
+        },
+        {
+          "city": "South Angelitatown",
+          "id": 29
+        },
+        {
+          "city": "Brownberg",
+          "id": 28
+        },
+        {
+          "city": "New Edytheborough",
+          "id": 27
+        },
+        {
+          "city": "Lake Bell",
+          "id": 26
+        },
+        {
+          "city": "New Hadley",
+          "id": 25
+        },
+        {
+          "city": "West Kiera",
+          "id": 24
+        },
+        {
+          "city": "South Libbie",
+          "id": 23
+        },
+        {
+          "city": "Agnesville",
+          "id": 22
+        },
+        {
+          "city": "Port Noreneshire",
+          "id": 21
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bcity.name%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bcity.name%5D=asc&page=1",
+        "hydra:last": "/addresses?order%5Bcity.name%5D=asc&page=2",
+        "hydra:next": "/addresses?order%5Bcity.name%5D=asc&page=2"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "city": "Bartolettiport",
+          "id": 50
+        },
+        {
+          "city": "Baileyborough",
+          "id": 49
+        },
+        {
+          "city": "South Glendafurt",
+          "id": 48
+        },
+        {
+          "city": "North Emerald",
+          "id": 47
+        },
+        {
+          "city": "Schustertown",
+          "id": 46
+        },
+        {
+          "city": "Hildaborough",
+          "id": 45
+        },
+        {
+          "city": "Hansenchester",
+          "id": 44
+        },
+        {
+          "city": "Betteside",
+          "id": 43
+        },
+        {
+          "city": "Adamhaven",
+          "id": 42
+        },
+        {
+          "city": "East Frances",
+          "id": 41
+        },
+        {
+          "city": "Maceybury",
+          "id": 40
+        },
+        {
+          "city": "Florineton",
+          "id": 39
+        },
+        {
+          "city": "Domenickchester",
+          "id": 38
+        },
+        {
+          "city": "East Wilfred",
+          "id": 37
+        },
+        {
+          "city": "Haagburgh",
+          "id": 36
+        },
+        {
+          "city": "East Lilyanstad",
+          "id": 35
+        },
+        {
+          "city": "Jakubowskiview",
+          "id": 34
+        },
+        {
+          "city": "New Cassandreshire",
+          "id": 33
+        },
+        {
+          "city": "Clemensstad",
+          "id": 32
+        },
+        {
+          "city": "Pfannerstilltown",
+          "id": 31
+        },
+        {
+          "city": "Freidaberg",
+          "id": 30
+        },
+        {
+          "city": "South Angelitatown",
+          "id": 29
+        },
+        {
+          "city": "Brownberg",
+          "id": 28
+        },
+        {
+          "city": "New Edytheborough",
+          "id": 27
+        },
+        {
+          "city": "Lake Bell",
+          "id": 26
+        },
+        {
+          "city": "New Hadley",
+          "id": 25
+        },
+        {
+          "city": "West Kiera",
+          "id": 24
+        },
+        {
+          "city": "South Libbie",
+          "id": 23
+        },
+        {
+          "city": "Agnesville",
+          "id": 22
+        },
+        {
+          "city": "Port Noreneshire",
+          "id": 21
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bcity.name%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bcity.name%5D=desc&page=1",
+        "hydra:last": "/addresses?order%5Bcity.name%5D=desc&page=2",
+        "hydra:next": "/addresses?order%5Bcity.name%5D=desc&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:18:04.176Z",
+  "milliseconds": 139
+}

@@ -1,0 +1,111 @@
+{
+  "value": {
+    "default size": {
+      "members": [
+        {
+          "id": 50
+        },
+        {
+          "id": 49
+        },
+        {
+          "id": 48
+        },
+        {
+          "id": 47
+        },
+        {
+          "id": 46
+        },
+        {
+          "id": 45
+        },
+        {
+          "id": 44
+        },
+        {
+          "id": 43
+        },
+        {
+          "id": 42
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 40
+        },
+        {
+          "id": 39
+        },
+        {
+          "id": 38
+        },
+        {
+          "id": 37
+        },
+        {
+          "id": 36
+        },
+        {
+          "id": 35
+        },
+        {
+          "id": 34
+        },
+        {
+          "id": 33
+        },
+        {
+          "id": 32
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 30
+        },
+        {
+          "id": 29
+        },
+        {
+          "id": 28
+        },
+        {
+          "id": 27
+        },
+        {
+          "id": 26
+        },
+        {
+          "id": 25
+        },
+        {
+          "id": 24
+        },
+        {
+          "id": 23
+        },
+        {
+          "id": 22
+        },
+        {
+          "id": 21
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?page=1",
+        "hydra:last": "/addresses?page=2",
+        "hydra:next": "/addresses?page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:20:59.031Z",
+  "milliseconds": 65
+}

@@ -1,0 +1,420 @@
+{
+  "value": {
+    "client=1": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "[Semantical Error] line 0, col 353 near 'client LIKE CONCAT('%',': Error: Invalid PathExpression. Must be a StateFieldPathExpression.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 500
+    },
+    "client[]=1&client[]=2": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "[Semantical Error] line 0, col 354 near 'client LIKE CONCAT('%',': Error: Invalid PathExpression. Must be a StateFieldPathExpression.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 500
+    },
+    "createdAt[after]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 9
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 7
+        },
+        {
+          "id": 6
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 4
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/clients/1/documents?createdAt%5Bafter%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[before]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 9
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 7
+        },
+        {
+          "id": 6
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 4
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/clients/1/documents?createdAt%5Bbefore%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[strictly_after]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/documents?createdAt%5Bstrictly_after%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[strictly_before]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/documents?createdAt%5Bstrictly_before%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "id=1": {
+      "members": [
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/documents?id=1",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "id[]=1&id[]=2": {
+      "members": [
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/documents?id%5B%5D=1&id%5B%5D=2",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "name=a": {
+      "members": [
+        {
+          "id": 9
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 4
+        },
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 5,
+      "view": {
+        "@id": "/clients/1/documents?name=a",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[createdAt]=asc": {
+      "members": [
+        {
+          "id": 7
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 1
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 9
+        },
+        {
+          "id": 6
+        },
+        {
+          "id": 4
+        },
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/clients/1/documents?order%5BcreatedAt%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[id]=desc": {
+      "members": [
+        {
+          "id": 9
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 7
+        },
+        {
+          "id": 6
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 4
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/clients/1/documents?order%5Bid%5D=desc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[name]=asc": {
+      "members": [
+        {
+          "id": 7
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 4
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 2
+        },
+        {
+          "id": 6
+        },
+        {
+          "id": 9
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/clients/1/documents?order%5Bname%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[updatedAt]=asc": {
+      "members": [
+        {
+          "id": 7
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 1
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 9
+        },
+        {
+          "id": 6
+        },
+        {
+          "id": 4
+        },
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/clients/1/documents?order%5BupdatedAt%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[after]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 9
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 7
+        },
+        {
+          "id": 6
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 4
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/clients/1/documents?updatedAt%5Bafter%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[before]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 9
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 7
+        },
+        {
+          "id": 6
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 4
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/clients/1/documents?updatedAt%5Bbefore%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[strictly_after]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/documents?updatedAt%5Bstrictly_after%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[strictly_before]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/documents?updatedAt%5Bstrictly_before%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:15:40.439Z",
+  "milliseconds": 889
+}

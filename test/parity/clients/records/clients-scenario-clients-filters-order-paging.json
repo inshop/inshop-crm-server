@@ -1,0 +1,31 @@
+{
+  "value": {
+    "first page": {
+      "members": [
+        {
+          "id": 1,
+          "name": "Vivienne Jerde"
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients?name=e&contacts.value=gmail&labels.id=1&order%5Bname%5D=asc&itemsPerPage=1",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "second page": {
+      "members": [],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients?name=e&contacts.value=gmail&labels.id=1&order%5Bname%5D=asc&itemsPerPage=1",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:21:47.688Z",
+  "milliseconds": 102
+}

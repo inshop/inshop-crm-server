@@ -1,0 +1,91 @@
+{
+  "value": {
+    "post": {
+      "body": {
+        "@context": "/contexts/Contact",
+        "@id": "/contacts/21",
+        "@type": "Contact",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdAt": "2026-01-06T01:59:46+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Vivienne Jerde",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "contactType": {
+          "@id": "/contact_types/4",
+          "@type": "ContactType",
+          "createdAt": "2018-06-16T11:56:39+00:00",
+          "createdBy": null,
+          "id": 4,
+          "isActive": true,
+          "name": "Email",
+          "updatedAt": "2018-06-16T11:56:39+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": "1",
+        "id": 21,
+        "isActive": true,
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1",
+        "value": "relation@example.test"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/contacts/21"
+      },
+      "status": 201
+    },
+    "put": {
+      "body": {
+        "@context": "/contexts/Contact",
+        "@id": "/contacts/1",
+        "@type": "Contact",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdAt": "2026-01-06T01:59:46+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Vivienne Jerde",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "contactType": {
+          "@id": "/contact_types/4",
+          "@type": "ContactType",
+          "createdAt": "2018-06-16T11:56:39+00:00",
+          "createdBy": null,
+          "id": 4,
+          "isActive": true,
+          "name": "Email",
+          "updatedAt": "2018-06-16T11:56:39+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1",
+        "value": "relation@example.test"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:19:22.107Z",
+  "milliseconds": 139
+}

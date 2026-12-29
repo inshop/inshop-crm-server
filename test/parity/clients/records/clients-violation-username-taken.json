@@ -1,0 +1,48 @@
+{
+  "value": {
+    "post": {
+      "body": {
+        "@context": "/contexts/ConstraintViolationList",
+        "@type": "ConstraintViolationList",
+        "hydra:description": "username: User already exists",
+        "hydra:title": "An error occurred",
+        "violations": [
+          {
+            "code": "23bd9dbf-6b9b-41cd-a99e-4844bcf3077f",
+            "message": "User already exists",
+            "propertyPath": "username"
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 422
+    },
+    "put": {
+      "body": {
+        "@context": "/contexts/ConstraintViolationList",
+        "@type": "ConstraintViolationList",
+        "hydra:description": "username: User already exists",
+        "hydra:title": "An error occurred",
+        "violations": [
+          {
+            "code": "23bd9dbf-6b9b-41cd-a99e-4844bcf3077f",
+            "message": "User already exists",
+            "propertyPath": "username"
+          }
+        ]
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 422
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:19:42.324Z",
+  "milliseconds": 111
+}

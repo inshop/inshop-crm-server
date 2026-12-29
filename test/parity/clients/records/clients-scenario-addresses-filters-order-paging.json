@@ -1,0 +1,43 @@
+{
+  "value": {
+    "first page": {
+      "members": [
+        {
+          "id": 33,
+          "street": "16748 Runolfsdottir Oval"
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/addresses?country.name=Kazakh&street=a&order%5Bstreet%5D=asc&itemsPerPage=1&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?country.name=Kazakh&street=a&order%5Bstreet%5D=asc&itemsPerPage=1&page=1",
+        "hydra:last": "/addresses?country.name=Kazakh&street=a&order%5Bstreet%5D=asc&itemsPerPage=1&page=9",
+        "hydra:next": "/addresses?country.name=Kazakh&street=a&order%5Bstreet%5D=asc&itemsPerPage=1&page=2"
+      }
+    },
+    "second page": {
+      "members": [
+        {
+          "id": 30,
+          "street": "203 Towne Ramp Suite 556"
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/addresses?country.name=Kazakh&street=a&order%5Bstreet%5D=asc&itemsPerPage=1&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?country.name=Kazakh&street=a&order%5Bstreet%5D=asc&itemsPerPage=1&page=1",
+        "hydra:last": "/addresses?country.name=Kazakh&street=a&order%5Bstreet%5D=asc&itemsPerPage=1&page=9",
+        "hydra:next": "/addresses?country.name=Kazakh&street=a&order%5Bstreet%5D=asc&itemsPerPage=1&page=3",
+        "hydra:previous": "/addresses?country.name=Kazakh&street=a&order%5Bstreet%5D=asc&itemsPerPage=1&page=1"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:21:50.656Z",
+  "milliseconds": 91
+}

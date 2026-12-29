@@ -1,0 +1,108 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "id": 1,
+          "name": "Vivienne Jerde"
+        },
+        {
+          "id": 2,
+          "name": "Timmothy Labadie"
+        },
+        {
+          "id": 3,
+          "name": "Elmore Luettgen"
+        },
+        {
+          "id": 4,
+          "name": "Annabel Greenholt"
+        },
+        {
+          "id": 5,
+          "name": "Jameson Hirthe"
+        },
+        {
+          "id": 6,
+          "name": "Elliott Hahn"
+        },
+        {
+          "id": 7,
+          "name": "Marisol Schaden"
+        },
+        {
+          "id": 8,
+          "name": "D'angelo Lowe"
+        },
+        {
+          "id": 9,
+          "name": "Shanie Nolan"
+        },
+        {
+          "id": 10,
+          "name": "Anabel Lakin"
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?order%5Bid%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "id": 10,
+          "name": "Anabel Lakin"
+        },
+        {
+          "id": 9,
+          "name": "Shanie Nolan"
+        },
+        {
+          "id": 8,
+          "name": "D'angelo Lowe"
+        },
+        {
+          "id": 7,
+          "name": "Marisol Schaden"
+        },
+        {
+          "id": 6,
+          "name": "Elliott Hahn"
+        },
+        {
+          "id": 5,
+          "name": "Jameson Hirthe"
+        },
+        {
+          "id": 4,
+          "name": "Annabel Greenholt"
+        },
+        {
+          "id": 3,
+          "name": "Elmore Luettgen"
+        },
+        {
+          "id": 2,
+          "name": "Timmothy Labadie"
+        },
+        {
+          "id": 1,
+          "name": "Vivienne Jerde"
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?order%5Bid%5D=desc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:17:14.724Z",
+  "milliseconds": 710
+}

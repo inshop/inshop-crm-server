@@ -1,0 +1,43 @@
+{
+  "value": {
+    "created": {
+      "body": {
+        "@context": "/contexts/Client",
+        "@id": "/clients/11",
+        "@type": "Client",
+        "addresses": [],
+        "contacts": [],
+        "createdAt": "2026-01-15",
+        "createdBy": "1",
+        "description": "Logged",
+        "id": 11,
+        "isActive": true,
+        "labels": [],
+        "name": "Logged client",
+        "projects": [],
+        "updatedAt": "2026-01-15",
+        "updatedBy": "1",
+        "username": "logged@example.test"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8",
+        "location": "/clients/11"
+      },
+      "status": 201
+    },
+    "history": [
+      {
+        "action": "create",
+        "data": "a:4:{s:2:\"id\";s:2:\"11\";s:4:\"name\";s:13:\"Logged client\";s:11:\"description\";s:6:\"Logged\";s:8:\"isActive\";s:3:\"yes\";}",
+        "object_class": "App\\Entity\\Client",
+        "object_id": "11",
+        "username": "demo"
+      }
+    ]
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:57:57.777Z",
+  "milliseconds": 341
+}

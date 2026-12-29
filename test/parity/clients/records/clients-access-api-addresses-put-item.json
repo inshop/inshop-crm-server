@@ -1,0 +1,80 @@
+{
+  "value": {
+    "allButNeeded": {
+      "body": {
+        "@context": "/contexts/Error",
+        "@type": "hydra:Error",
+        "hydra:description": "Access Denied.",
+        "hydra:title": "An error occurred"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 403
+    },
+    "anonymous": {
+      "body": {
+        "code": 401,
+        "message": "JWT Token not found"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/json"
+      },
+      "status": 401
+    },
+    "onlyNeeded": {
+      "body": {
+        "@context": "/contexts/Address",
+        "@id": "/addresses/1",
+        "@type": "Address",
+        "apartment": "101",
+        "building": "1",
+        "city": "Rights city",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdAt": "2026-01-06T01:59:46+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Vivienne Jerde",
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        "comment": "Kaci Eichmann",
+        "country": {
+          "@id": "/countries/1",
+          "@type": "Country",
+          "createdAt": "2026-01-15T12:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Liechtenstein",
+          "updatedAt": "2026-01-15T12:00:00+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2026-01-15",
+        "createdBy": null,
+        "district": "24051 Carlee Junction Apt. 380\nNew Dominique, DC 02029-7104",
+        "id": 1,
+        "isActive": true,
+        "postCode": "39472",
+        "region": "42575 Powlowski Gardens\nCroninview, CT 47542",
+        "street": "Rights street",
+        "updatedAt": "2026-01-15",
+        "updatedBy": "3"
+      },
+      "headers": {
+        "cache-control": "no-cache, private",
+        "content-type": "application/ld+json; charset=utf-8"
+      },
+      "status": 200
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:13:52.358Z",
+  "milliseconds": 1321
+}

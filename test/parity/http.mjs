@@ -1,16 +1,18 @@
 import { baseUrl } from './settings.mjs';
 
 // Sends one request to the target's address and returns its status, headers and body. The body
-// is parsed as JSON when it is JSON, and is the text otherwise. A string body is sent as written,
-// the headers given are set over the defaults, and a redirect is returned as it is, not followed.
+// is parsed as JSON when it is JSON, and is the text otherwise. A string body, or `text`, is sent as
+// written; any other body is sent as JSON. The headers given are set over the defaults, and a
+// redirect is returned as it is, not followed.
 /**
  * @param {string} path
- * @param {{ method?: string, body?: unknown, token?: string, headers?: Record<string, string> }} [options]
+ * @param {{ method?: string, body?: unknown, text?: string, token?: string, headers?: Record<string, string> }} [options]
  * @returns {Promise<{ status: number, headers: Headers, body: unknown }>}
  */
-export async function send(path, { method = 'GET', body, token, headers = {} } = {}) {
+export async function send(path, { method = 'GET', body, text, token, headers = {} } = {}) {
   const sent = new Headers();
-  if (body !== undefined) {
+  const payload = text ?? body;
+  if (payload !== undefined) {
     sent.set('content-type', 'application/json');
   }
   if (token !== undefined) {
@@ -22,7 +24,7 @@ export async function send(path, { method = 'GET', body, token, headers = {} } =
   const response = await fetch(`${baseUrl()}${path}`, {
     method,
     headers: sent,
-    body: body === undefined ? undefined : bodyText(body),
+    body: payload === undefined ? undefined : bodyText(payload),
     redirect: 'manual',
   });
   return {

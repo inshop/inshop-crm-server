@@ -1,0 +1,50 @@
+{
+  "value": {
+    "first page": {
+      "members": [
+        {
+          "id": 10,
+          "value": "wvon@gmail.com"
+        },
+        {
+          "id": 18,
+          "value": "kallie.okon@gmail.com"
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/contacts?value=gmail&contactType.name=Mobile&order%5Bvalue%5D=desc&itemsPerPage=2&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contacts?value=gmail&contactType.name=Mobile&order%5Bvalue%5D=desc&itemsPerPage=2&page=1",
+        "hydra:last": "/contacts?value=gmail&contactType.name=Mobile&order%5Bvalue%5D=desc&itemsPerPage=2&page=2",
+        "hydra:next": "/contacts?value=gmail&contactType.name=Mobile&order%5Bvalue%5D=desc&itemsPerPage=2&page=2"
+      }
+    },
+    "second page": {
+      "members": [
+        {
+          "id": 2,
+          "value": "gerda23@gmail.com"
+        },
+        {
+          "id": 6,
+          "value": "cesar15@gmail.com"
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/contacts?value=gmail&contactType.name=Mobile&order%5Bvalue%5D=desc&itemsPerPage=2&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contacts?value=gmail&contactType.name=Mobile&order%5Bvalue%5D=desc&itemsPerPage=2&page=1",
+        "hydra:last": "/contacts?value=gmail&contactType.name=Mobile&order%5Bvalue%5D=desc&itemsPerPage=2&page=2",
+        "hydra:previous": "/contacts?value=gmail&contactType.name=Mobile&order%5Bvalue%5D=desc&itemsPerPage=2&page=1"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:21:49.210Z",
+  "milliseconds": 87
+}

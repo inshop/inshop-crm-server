@@ -1,0 +1,274 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "district": "103 Marjory Groves Apt. 747\nRutherfordview, OK 99058-1575",
+          "id": 30
+        },
+        {
+          "district": "167 Bart Curve\nPort Loisborough, AZ 10113-8213",
+          "id": 8
+        },
+        {
+          "district": "195 Hand Mountain Suite 853\nNorth Price, ID 81071-6308",
+          "id": 9
+        },
+        {
+          "district": "21018 Kamron Gardens Suite 496\nPort Ivy, UT 31646",
+          "id": 31
+        },
+        {
+          "district": "2276 Lilyan Crest Apt. 612\nRempelburgh, MT 42262",
+          "id": 7
+        },
+        {
+          "district": "2296 Dorothea Crest\nLake Maximilliaborough, MD 53002-8555",
+          "id": 12
+        },
+        {
+          "district": "229 Davonte Roads Apt. 487\nNorth Angelica, NM 99575",
+          "id": 48
+        },
+        {
+          "district": "236 Becker Station Apt. 007\nNew Otisberg, CA 76307",
+          "id": 23
+        },
+        {
+          "district": "24051 Carlee Junction Apt. 380\nNew Dominique, DC 02029-7104",
+          "id": 1
+        },
+        {
+          "district": "250 Grady Locks\nPort Brittanybury, AL 18387",
+          "id": 11
+        },
+        {
+          "district": "25461 Macejkovic Land\nLake Carlee, ID 25139-8068",
+          "id": 44
+        },
+        {
+          "district": "254 Monahan Lakes Suite 771\nKertzmannview, OK 75226",
+          "id": 14
+        },
+        {
+          "district": "2723 Twila Stravenue\nSouth Orion, ND 25898",
+          "id": 10
+        },
+        {
+          "district": "272 Marjorie Streets\nNorth Julia, NM 69251",
+          "id": 38
+        },
+        {
+          "district": "27885 O'Keefe Flats\nRodriguezside, WA 65997",
+          "id": 4
+        },
+        {
+          "district": "335 Alfredo Mountain\nMarquesburgh, CA 75974-0618",
+          "id": 2
+        },
+        {
+          "district": "373 Glennie Fort\nNew Rosie, MS 70847-5221",
+          "id": 35
+        },
+        {
+          "district": "373 Rodriguez Radial Suite 706\nNorth Maverickstad, VA 80707-4853",
+          "id": 41
+        },
+        {
+          "district": "41241 Marcelo Junctions\nPort Calebtown, GA 20199-5377",
+          "id": 26
+        },
+        {
+          "district": "4358 Klocko Walk\nMeaganville, NY 30500-4445",
+          "id": 18
+        },
+        {
+          "district": "455 Bins Squares\nLake Litzy, OR 90013",
+          "id": 39
+        },
+        {
+          "district": "4640 Emiliano Mission Suite 837\nWest Simone, IL 56577",
+          "id": 33
+        },
+        {
+          "district": "470 Grady Ramp\nAracelishire, ME 20566-9503",
+          "id": 3
+        },
+        {
+          "district": "4981 Rocky Viaduct Apt. 508\nNew Santos, OK 86610-0231",
+          "id": 25
+        },
+        {
+          "district": "524 Cornelius Spring\nNew Janicestad, VT 32851-0018",
+          "id": 28
+        },
+        {
+          "district": "525 Mortimer View Suite 951\nNorth Keegan, AL 39275",
+          "id": 22
+        },
+        {
+          "district": "526 Conroy Pass\nSwiftburgh, IL 84284-9380",
+          "id": 37
+        },
+        {
+          "district": "54463 Elmore Wells Suite 821\nEast Aliyahborough, NH 82968-1214",
+          "id": 45
+        },
+        {
+          "district": "558 Leonora Cliffs\nEast Henribury, MD 64598",
+          "id": 16
+        },
+        {
+          "district": "559 Richie Green\nOndrickaland, KY 99133",
+          "id": 40
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bdistrict%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bdistrict%5D=asc&page=1",
+        "hydra:last": "/addresses?order%5Bdistrict%5D=asc&page=2",
+        "hydra:next": "/addresses?order%5Bdistrict%5D=asc&page=2"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "district": "97694 Brown Corners Apt. 303\nRustyside, CO 75291",
+          "id": 19
+        },
+        {
+          "district": "9675 Bradtke Streets\nKirkport, WI 88356-4557",
+          "id": 5
+        },
+        {
+          "district": "939 Anibal Shoals\nSouth Rylee, DC 12227",
+          "id": 36
+        },
+        {
+          "district": "928 Bartoletti Trail Suite 067\nHaleyberg, NE 97383-0614",
+          "id": 49
+        },
+        {
+          "district": "92578 Moises Mall\nBeahantown, WV 74264-6718",
+          "id": 24
+        },
+        {
+          "district": "9192 Halvorson Divide Apt. 586\nConnburgh, NY 92058",
+          "id": 34
+        },
+        {
+          "district": "9079 Hayes Keys Suite 253\nSouth Hestermouth, AZ 61646",
+          "id": 6
+        },
+        {
+          "district": "89714 Lubowitz Passage\nManuelland, WI 03993",
+          "id": 47
+        },
+        {
+          "district": "8612 Janie Harbor Suite 813\nNew Loyce, MO 00913",
+          "id": 50
+        },
+        {
+          "district": "85374 Sienna Ports Apt. 588\nTrompside, HI 62562-0374",
+          "id": 15
+        },
+        {
+          "district": "80459 Towne Cove\nIsmaelchester, OK 26070",
+          "id": 42
+        },
+        {
+          "district": "759 DuBuque Wells\nLake Mozellechester, IL 90946-6034",
+          "id": 29
+        },
+        {
+          "district": "7314 Pauline Route Suite 732\nEast Kirstenville, TN 36304",
+          "id": 46
+        },
+        {
+          "district": "7174 Bruen Islands Suite 299\nWest Alice, OK 70579",
+          "id": 21
+        },
+        {
+          "district": "71505 Beulah Mews\nMacychester, NH 00808-9586",
+          "id": 27
+        },
+        {
+          "district": "7096 Crona Curve Suite 310\nLake Reinholdburgh, NH 28507-7617",
+          "id": 43
+        },
+        {
+          "district": "66843 Bradtke Field Suite 583\nWest Shanny, AR 74659",
+          "id": 17
+        },
+        {
+          "district": "656 Bechtelar Hills\nO'Konland, NM 06493-7741",
+          "id": 13
+        },
+        {
+          "district": "6115 Damian Inlet\nWest Valliemouth, SD 38980",
+          "id": 20
+        },
+        {
+          "district": "60363 Gottlieb Hill\nUptonfort, DE 70759",
+          "id": 32
+        },
+        {
+          "district": "559 Richie Green\nOndrickaland, KY 99133",
+          "id": 40
+        },
+        {
+          "district": "558 Leonora Cliffs\nEast Henribury, MD 64598",
+          "id": 16
+        },
+        {
+          "district": "54463 Elmore Wells Suite 821\nEast Aliyahborough, NH 82968-1214",
+          "id": 45
+        },
+        {
+          "district": "526 Conroy Pass\nSwiftburgh, IL 84284-9380",
+          "id": 37
+        },
+        {
+          "district": "525 Mortimer View Suite 951\nNorth Keegan, AL 39275",
+          "id": 22
+        },
+        {
+          "district": "524 Cornelius Spring\nNew Janicestad, VT 32851-0018",
+          "id": 28
+        },
+        {
+          "district": "4981 Rocky Viaduct Apt. 508\nNew Santos, OK 86610-0231",
+          "id": 25
+        },
+        {
+          "district": "470 Grady Ramp\nAracelishire, ME 20566-9503",
+          "id": 3
+        },
+        {
+          "district": "4640 Emiliano Mission Suite 837\nWest Simone, IL 56577",
+          "id": 33
+        },
+        {
+          "district": "455 Bins Squares\nLake Litzy, OR 90013",
+          "id": 39
+        }
+      ],
+      "status": 200,
+      "total": 50,
+      "view": {
+        "@id": "/addresses?order%5Bdistrict%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?order%5Bdistrict%5D=desc&page=1",
+        "hydra:last": "/addresses?order%5Bdistrict%5D=desc&page=2",
+        "hydra:next": "/addresses?order%5Bdistrict%5D=desc&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:18:07.270Z",
+  "milliseconds": 131
+}

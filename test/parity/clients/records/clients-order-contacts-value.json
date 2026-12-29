@@ -1,0 +1,188 @@
+{
+  "value": {
+    "ascending": {
+      "members": [
+        {
+          "id": 13,
+          "value": "+1-425-679-7465"
+        },
+        {
+          "id": 19,
+          "value": "+1-513-540-9843"
+        },
+        {
+          "id": 3,
+          "value": "+15517016613"
+        },
+        {
+          "id": 5,
+          "value": "+1-559-419-1285"
+        },
+        {
+          "id": 15,
+          "value": "+1.820.384.1015"
+        },
+        {
+          "id": 17,
+          "value": "1-913-990-2227"
+        },
+        {
+          "id": 9,
+          "value": "1-971-629-2309"
+        },
+        {
+          "id": 1,
+          "value": "(312) 617-9823"
+        },
+        {
+          "id": 11,
+          "value": "(434) 252-8646"
+        },
+        {
+          "id": 7,
+          "value": "845.683.3009"
+        },
+        {
+          "id": 14,
+          "value": "arianna.dickens@smith.com"
+        },
+        {
+          "id": 6,
+          "value": "cesar15@gmail.com"
+        },
+        {
+          "id": 8,
+          "value": "eino53@koelpin.org"
+        },
+        {
+          "id": 2,
+          "value": "gerda23@gmail.com"
+        },
+        {
+          "id": 18,
+          "value": "kallie.okon@gmail.com"
+        },
+        {
+          "id": 16,
+          "value": "lowe.abigail@collins.info"
+        },
+        {
+          "id": 20,
+          "value": "marjory.harber@homenick.com"
+        },
+        {
+          "id": 12,
+          "value": "rhiannon90@rowe.biz"
+        },
+        {
+          "id": 4,
+          "value": "velda87@yahoo.com"
+        },
+        {
+          "id": 10,
+          "value": "wvon@gmail.com"
+        }
+      ],
+      "status": 200,
+      "total": 20,
+      "view": {
+        "@id": "/contacts?order%5Bvalue%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "descending": {
+      "members": [
+        {
+          "id": 10,
+          "value": "wvon@gmail.com"
+        },
+        {
+          "id": 4,
+          "value": "velda87@yahoo.com"
+        },
+        {
+          "id": 12,
+          "value": "rhiannon90@rowe.biz"
+        },
+        {
+          "id": 20,
+          "value": "marjory.harber@homenick.com"
+        },
+        {
+          "id": 16,
+          "value": "lowe.abigail@collins.info"
+        },
+        {
+          "id": 18,
+          "value": "kallie.okon@gmail.com"
+        },
+        {
+          "id": 2,
+          "value": "gerda23@gmail.com"
+        },
+        {
+          "id": 8,
+          "value": "eino53@koelpin.org"
+        },
+        {
+          "id": 6,
+          "value": "cesar15@gmail.com"
+        },
+        {
+          "id": 14,
+          "value": "arianna.dickens@smith.com"
+        },
+        {
+          "id": 7,
+          "value": "845.683.3009"
+        },
+        {
+          "id": 11,
+          "value": "(434) 252-8646"
+        },
+        {
+          "id": 1,
+          "value": "(312) 617-9823"
+        },
+        {
+          "id": 9,
+          "value": "1-971-629-2309"
+        },
+        {
+          "id": 17,
+          "value": "1-913-990-2227"
+        },
+        {
+          "id": 15,
+          "value": "+1.820.384.1015"
+        },
+        {
+          "id": 5,
+          "value": "+1-559-419-1285"
+        },
+        {
+          "id": 3,
+          "value": "+15517016613"
+        },
+        {
+          "id": 19,
+          "value": "+1-513-540-9843"
+        },
+        {
+          "id": 13,
+          "value": "+1-425-679-7465"
+        }
+      ],
+      "status": 200,
+      "total": 20,
+      "view": {
+        "@id": "/contacts?order%5Bvalue%5D=desc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:17:44.488Z",
+  "milliseconds": 292
+}

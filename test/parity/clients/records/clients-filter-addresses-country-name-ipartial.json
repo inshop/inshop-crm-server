@@ -1,0 +1,109 @@
+{
+  "value": {
+    "no match": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/addresses?country.name=zz-none",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "other case": {
+      "members": [
+        {
+          "country.name": "Kazakhstan",
+          "id": 46
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 35
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 34
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 33
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 30
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 26
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 14
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 3
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/addresses?country.name=kazakh",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "part": {
+      "members": [
+        {
+          "country.name": "Kazakhstan",
+          "id": 46
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 35
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 34
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 33
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 30
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 26
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 14
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 3
+        },
+        {
+          "country.name": "Kazakhstan",
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/addresses?country.name=Kazakh",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:16:27.356Z",
+  "milliseconds": 269
+}

@@ -1,0 +1,81 @@
+{
+  "value": {
+    "invalid": {
+      "members": [
+        {
+          "id": 10,
+          "name": "Anabel Lakin"
+        },
+        {
+          "id": 9,
+          "name": "Shanie Nolan"
+        },
+        {
+          "id": 8,
+          "name": "D'angelo Lowe"
+        },
+        {
+          "id": 7,
+          "name": "Marisol Schaden"
+        },
+        {
+          "id": 6,
+          "name": "Elliott Hahn"
+        },
+        {
+          "id": 5,
+          "name": "Jameson Hirthe"
+        },
+        {
+          "id": 4,
+          "name": "Annabel Greenholt"
+        },
+        {
+          "id": 3,
+          "name": "Elmore Luettgen"
+        },
+        {
+          "id": 2,
+          "name": "Timmothy Labadie"
+        },
+        {
+          "id": 1,
+          "name": "Vivienne Jerde"
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?id=abc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "matching": {
+      "members": [
+        {
+          "id": 2,
+          "name": "Timmothy Labadie"
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients?id=2",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "no match": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients?id=999999",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:15:55.472Z",
+  "milliseconds": 1011
+}

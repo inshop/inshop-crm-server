@@ -1,0 +1,47 @@
+{
+  "value": {
+    "no match": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/addresses?building=zz-none",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "part": {
+      "members": [
+        {
+          "building": "140",
+          "id": 41
+        },
+        {
+          "building": "140",
+          "id": 30
+        },
+        {
+          "building": "145",
+          "id": 20
+        },
+        {
+          "building": "142",
+          "id": 19
+        },
+        {
+          "building": "140",
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 5,
+      "view": {
+        "@id": "/addresses?building=14",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:16:51.699Z",
+  "milliseconds": 156
+}

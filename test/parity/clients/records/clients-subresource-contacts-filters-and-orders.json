@@ -1,0 +1,243 @@
+{
+  "value": {
+    "contactType.name=mob": {
+      "members": [
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/contacts?contactType.name=mob",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[after]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?createdAt%5Bafter%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[before]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?createdAt%5Bbefore%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[strictly_after]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/contacts?createdAt%5Bstrictly_after%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "createdAt[strictly_before]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/contacts?createdAt%5Bstrictly_before%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "id=2": {
+      "members": [
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/contacts?id=2",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "id[]=1&id[]=2": {
+      "members": [
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?id%5B%5D=1&id%5B%5D=2",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[contactType.name]=desc": {
+      "members": [
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?order%5BcontactType.name%5D=desc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[createdAt]=asc": {
+      "members": [
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?order%5BcreatedAt%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[id]=desc": {
+      "members": [
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?order%5Bid%5D=desc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[updatedAt]=asc": {
+      "members": [
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?order%5BupdatedAt%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "order[value]=asc": {
+      "members": [
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?order%5Bvalue%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[after]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?updatedAt%5Bafter%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[before]=2026-01-15T12:00:01": {
+      "members": [
+        {
+          "id": 2
+        },
+        {
+          "id": 1
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients/1/contacts?updatedAt%5Bbefore%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[strictly_after]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/contacts?updatedAt%5Bstrictly_after%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt[strictly_before]=2026-01-15T12:00:01": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients/1/contacts?updatedAt%5Bstrictly_before%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "value=gerda": {
+      "members": [
+        {
+          "id": 2
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients/1/contacts?value=gerda",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:15:07.922Z",
+  "milliseconds": 775
+}

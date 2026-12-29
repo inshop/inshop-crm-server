@@ -1,0 +1,64 @@
+{
+  "value": {
+    "addresses": {
+      "members": [
+        {
+          "id": 35
+        }
+      ],
+      "status": 200,
+      "total": 9,
+      "view": {
+        "@id": "/addresses?country.name=Kazakh&itemsPerPage=1&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?country.name=Kazakh&itemsPerPage=1&page=1",
+        "hydra:last": "/addresses?country.name=Kazakh&itemsPerPage=1&page=9",
+        "hydra:next": "/addresses?country.name=Kazakh&itemsPerPage=1&page=3",
+        "hydra:previous": "/addresses?country.name=Kazakh&itemsPerPage=1&page=1"
+      }
+    },
+    "clients": {
+      "members": [
+        {
+          "id": 8
+        },
+        {
+          "id": 7
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?name=e&itemsPerPage=2&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/clients?name=e&itemsPerPage=2&page=1",
+        "hydra:last": "/clients?name=e&itemsPerPage=2&page=5",
+        "hydra:next": "/clients?name=e&itemsPerPage=2&page=3",
+        "hydra:previous": "/clients?name=e&itemsPerPage=2&page=1"
+      }
+    },
+    "contacts": {
+      "members": [
+        {
+          "id": 18
+        },
+        {
+          "id": 10
+        }
+      ],
+      "status": 200,
+      "total": 4,
+      "view": {
+        "@id": "/contacts?value=gmail&itemsPerPage=2&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contacts?value=gmail&itemsPerPage=2&page=1",
+        "hydra:last": "/contacts?value=gmail&itemsPerPage=2&page=2",
+        "hydra:next": "/contacts?value=gmail&itemsPerPage=2&page=2"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:21:09.049Z",
+  "milliseconds": 205
+}

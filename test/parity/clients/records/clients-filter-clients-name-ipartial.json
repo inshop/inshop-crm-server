@@ -1,0 +1,45 @@
+{
+  "value": {
+    "no match": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients?name=zz-none",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "other case": {
+      "members": [
+        {
+          "id": 1,
+          "name": "Vivienne Jerde"
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients?name=JERDE",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "part": {
+      "members": [
+        {
+          "id": 1,
+          "name": "Vivienne Jerde"
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients?name=Viv",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:16:00.251Z",
+  "milliseconds": 295
+}

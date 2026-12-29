@@ -1,0 +1,67 @@
+{
+  "value": {
+    "invalid": {
+      "members": [
+        {
+          "id": 2,
+          "name": "Timmothy Labadie"
+        },
+        {
+          "id": 1,
+          "name": "Vivienne Jerde"
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients?labels.id=abc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "label on one client": {
+      "members": [
+        {
+          "id": 2,
+          "name": "Timmothy Labadie"
+        }
+      ],
+      "status": 200,
+      "total": 1,
+      "view": {
+        "@id": "/clients?labels.id=2",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "label on two clients": {
+      "members": [
+        {
+          "id": 2,
+          "name": "Timmothy Labadie"
+        },
+        {
+          "id": 1,
+          "name": "Vivienne Jerde"
+        }
+      ],
+      "status": 200,
+      "total": 2,
+      "view": {
+        "@id": "/clients?labels.id=1",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "no match": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients?labels.id=999999",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:16:07.936Z",
+  "milliseconds": 297
+}

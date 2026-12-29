@@ -1,0 +1,176 @@
+{
+  "value": {
+    "invalid": {
+      "members": [
+        {
+          "id": 10,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 9,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 8,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 7,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 6,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 5,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 4,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 3,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 2,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 1,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?updatedAt%5Bbefore%5D=not-a-date",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt beside after": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients?updatedAt%5Bstrictly_after%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt beside before": {
+      "members": [],
+      "status": 200,
+      "total": 0,
+      "view": {
+        "@id": "/clients?updatedAt%5Bstrictly_before%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt on after": {
+      "members": [
+        {
+          "id": 10,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 9,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 8,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 7,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 6,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 5,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 4,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 3,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 2,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 1,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?updatedAt%5Bafter%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "updatedAt on before": {
+      "members": [
+        {
+          "id": 10,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 9,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 8,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 7,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 6,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 5,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 4,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 3,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 2,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        },
+        {
+          "id": 1,
+          "updatedAt": "2026-01-15T12:00:01+00:00"
+        }
+      ],
+      "status": 200,
+      "total": 10,
+      "view": {
+        "@id": "/clients?updatedAt%5Bbefore%5D=2026-01-15T12%3A00%3A01",
+        "@type": "hydra:PartialCollectionView"
+      }
+    }
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:16:14.380Z",
+  "milliseconds": 286
+}

@@ -1,0 +1,643 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/Project",
+      "@id": "/clients/1/projects",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/projects/3",
+          "@type": "Project",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "description": null,
+          "documents": [],
+          "id": 3,
+          "isActive": true,
+          "name": "Delores Miller",
+          "status": {
+            "@id": "/project_statuses/3",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T10:26:45+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Closed",
+            "updatedAt": "2018-06-17T10:27:48+00:00",
+            "updatedBy": null
+          },
+          "tasks": [
+            {
+              "@id": "/tasks/9",
+              "@type": "Task",
+              "assignee": {
+                "@id": "/users/1",
+                "@type": "User",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "London Renner",
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2026-01-15T12:00:01+00:00",
+              "createdBy": null,
+              "deadline": "2026-01-10T00:00:00+00:00",
+              "description": null,
+              "id": 9,
+              "isActive": true,
+              "name": "Megane Kshlerin",
+              "status": {
+                "@id": "/task_statuses/2",
+                "@type": "TaskStatus",
+                "createdAt": "2018-06-17T09:03:09+00:00",
+                "createdBy": "admin",
+                "id": 2,
+                "isActive": true,
+                "name": "In progress",
+                "updatedAt": "2018-06-17T09:03:09+00:00",
+                "updatedBy": "admin"
+              },
+              "timeEstimated": 28,
+              "timeSpent": 23,
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            {
+              "@id": "/tasks/8",
+              "@type": "Task",
+              "assignee": {
+                "@id": "/users/1",
+                "@type": "User",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "London Renner",
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2026-01-15T12:00:01+00:00",
+              "createdBy": null,
+              "deadline": "2026-02-03T00:00:00+00:00",
+              "description": null,
+              "id": 8,
+              "isActive": true,
+              "name": "Miss Annalise Murray II",
+              "status": {
+                "@id": "/task_statuses/1",
+                "@type": "TaskStatus",
+                "createdAt": "2018-06-17T09:06:06+00:00",
+                "createdBy": "admin",
+                "id": 1,
+                "isActive": true,
+                "name": "To do",
+                "updatedAt": "2018-06-17T09:06:06+00:00",
+                "updatedBy": "admin"
+              },
+              "timeEstimated": 19,
+              "timeSpent": 17,
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            {
+              "@id": "/tasks/7",
+              "@type": "Task",
+              "assignee": {
+                "@id": "/users/1",
+                "@type": "User",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "London Renner",
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2026-01-15T12:00:01+00:00",
+              "createdBy": null,
+              "deadline": "2026-02-04T00:00:00+00:00",
+              "description": null,
+              "id": 7,
+              "isActive": true,
+              "name": "Mrs. Lesly Connelly MD",
+              "status": {
+                "@id": "/task_statuses/1",
+                "@type": "TaskStatus",
+                "createdAt": "2018-06-17T09:06:06+00:00",
+                "createdBy": "admin",
+                "id": 1,
+                "isActive": true,
+                "name": "To do",
+                "updatedAt": "2018-06-17T09:06:06+00:00",
+                "updatedBy": "admin"
+              },
+              "timeEstimated": 16,
+              "timeSpent": 30,
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            }
+          ],
+          "type": {
+            "@id": "/project_types/3",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 3,
+            "isActive": true,
+            "name": "Other",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/projects/2",
+          "@type": "Project",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "description": null,
+          "documents": [],
+          "id": 2,
+          "isActive": true,
+          "name": "Mustafa Davis",
+          "status": {
+            "@id": "/project_statuses/2",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T09:17:39+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "In Progress",
+            "updatedAt": "2018-06-17T09:17:39+00:00",
+            "updatedBy": null
+          },
+          "tasks": [
+            {
+              "@id": "/tasks/6",
+              "@type": "Task",
+              "assignee": {
+                "@id": "/users/1",
+                "@type": "User",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "London Renner",
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2026-01-15T12:00:01+00:00",
+              "createdBy": null,
+              "deadline": "2026-01-20T00:00:00+00:00",
+              "description": null,
+              "id": 6,
+              "isActive": true,
+              "name": "Orrin Sawayn",
+              "status": {
+                "@id": "/task_statuses/2",
+                "@type": "TaskStatus",
+                "createdAt": "2018-06-17T09:03:09+00:00",
+                "createdBy": "admin",
+                "id": 2,
+                "isActive": true,
+                "name": "In progress",
+                "updatedAt": "2018-06-17T09:03:09+00:00",
+                "updatedBy": "admin"
+              },
+              "timeEstimated": 17,
+              "timeSpent": 26,
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            {
+              "@id": "/tasks/5",
+              "@type": "Task",
+              "assignee": {
+                "@id": "/users/1",
+                "@type": "User",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "London Renner",
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2026-01-15T12:00:01+00:00",
+              "createdBy": null,
+              "deadline": "2025-12-25T00:00:00+00:00",
+              "description": null,
+              "id": 5,
+              "isActive": true,
+              "name": "Nick Jacobson DVM",
+              "status": {
+                "@id": "/task_statuses/1",
+                "@type": "TaskStatus",
+                "createdAt": "2018-06-17T09:06:06+00:00",
+                "createdBy": "admin",
+                "id": 1,
+                "isActive": true,
+                "name": "To do",
+                "updatedAt": "2018-06-17T09:06:06+00:00",
+                "updatedBy": "admin"
+              },
+              "timeEstimated": 29,
+              "timeSpent": 27,
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            {
+              "@id": "/tasks/4",
+              "@type": "Task",
+              "assignee": {
+                "@id": "/users/1",
+                "@type": "User",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "London Renner",
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2026-01-15T12:00:01+00:00",
+              "createdBy": null,
+              "deadline": "2026-01-15T00:00:00+00:00",
+              "description": null,
+              "id": 4,
+              "isActive": true,
+              "name": "Jaylon Gottlieb",
+              "status": {
+                "@id": "/task_statuses/3",
+                "@type": "TaskStatus",
+                "createdAt": "2018-06-17T09:02:45+00:00",
+                "createdBy": "admin",
+                "id": 3,
+                "isActive": true,
+                "name": "Done",
+                "updatedAt": "2018-06-17T09:02:45+00:00",
+                "updatedBy": "admin"
+              },
+              "timeEstimated": 18,
+              "timeSpent": 28,
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            }
+          ],
+          "type": {
+            "@id": "/project_types/3",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 3,
+            "isActive": true,
+            "name": "Other",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/projects/1",
+          "@type": "Project",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2026-01-06T01:59:46+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Vivienne Jerde",
+            "updatedAt": "2026-01-15T12:00:01+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2026-01-15T12:00:01+00:00",
+          "createdBy": null,
+          "description": null,
+          "documents": [],
+          "id": 1,
+          "isActive": true,
+          "name": "Hope Pagac",
+          "status": {
+            "@id": "/project_statuses/3",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T10:26:45+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Closed",
+            "updatedAt": "2018-06-17T10:27:48+00:00",
+            "updatedBy": null
+          },
+          "tasks": [
+            {
+              "@id": "/tasks/3",
+              "@type": "Task",
+              "assignee": {
+                "@id": "/users/1",
+                "@type": "User",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "London Renner",
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2026-01-15T12:00:01+00:00",
+              "createdBy": null,
+              "deadline": "2025-12-25T00:00:00+00:00",
+              "description": null,
+              "id": 3,
+              "isActive": true,
+              "name": "Newton Wolf",
+              "status": {
+                "@id": "/task_statuses/1",
+                "@type": "TaskStatus",
+                "createdAt": "2018-06-17T09:06:06+00:00",
+                "createdBy": "admin",
+                "id": 1,
+                "isActive": true,
+                "name": "To do",
+                "updatedAt": "2018-06-17T09:06:06+00:00",
+                "updatedBy": "admin"
+              },
+              "timeEstimated": 28,
+              "timeSpent": 28,
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            {
+              "@id": "/tasks/2",
+              "@type": "Task",
+              "assignee": {
+                "@id": "/users/1",
+                "@type": "User",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "London Renner",
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2026-01-15T12:00:01+00:00",
+              "createdBy": null,
+              "deadline": "2026-01-15T00:00:00+00:00",
+              "description": null,
+              "id": 2,
+              "isActive": true,
+              "name": "Osvaldo Ward",
+              "status": {
+                "@id": "/task_statuses/3",
+                "@type": "TaskStatus",
+                "createdAt": "2018-06-17T09:02:45+00:00",
+                "createdBy": "admin",
+                "id": 3,
+                "isActive": true,
+                "name": "Done",
+                "updatedAt": "2018-06-17T09:02:45+00:00",
+                "updatedBy": "admin"
+              },
+              "timeEstimated": 22,
+              "timeSpent": 16,
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            },
+            {
+              "@id": "/tasks/1",
+              "@type": "Task",
+              "assignee": {
+                "@id": "/users/1",
+                "@type": "User",
+                "createdAt": "2026-01-15T12:00:01+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "London Renner",
+                "updatedAt": "2026-01-15T12:00:01+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2026-01-15T12:00:01+00:00",
+              "createdBy": null,
+              "deadline": "2026-01-29T00:00:00+00:00",
+              "description": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Miracle Greenfelder V",
+              "status": {
+                "@id": "/task_statuses/2",
+                "@type": "TaskStatus",
+                "createdAt": "2018-06-17T09:03:09+00:00",
+                "createdBy": "admin",
+                "id": 2,
+                "isActive": true,
+                "name": "In progress",
+                "updatedAt": "2018-06-17T09:03:09+00:00",
+                "updatedBy": "admin"
+              },
+              "timeEstimated": 18,
+              "timeSpent": 17,
+              "updatedAt": "2026-01-15T12:00:01+00:00",
+              "updatedBy": null
+            }
+          ],
+          "type": {
+            "@id": "/project_types/2",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 2,
+            "isActive": true,
+            "name": "External",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "2026-01-15T12:00:01+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "type.id",
+            "required": false,
+            "variable": "type.id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "type.id",
+            "required": false,
+            "variable": "type.id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client.name",
+            "required": false,
+            "variable": "client.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "order[status.id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "type.id",
+            "required": false,
+            "variable": "order[type.id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client.name",
+            "required": false,
+            "variable": "order[client.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/clients/1/projects{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,status.id,status.id[],type.id,type.id[],client.name,order[id],order[name],order[status.id],order[type.id],order[client.name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 3
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:15:09.066Z",
+  "milliseconds": 54
+}

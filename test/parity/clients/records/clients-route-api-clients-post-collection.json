@@ -1,0 +1,32 @@
+{
+  "value": {
+    "body": {
+      "@context": "/contexts/Client",
+      "@id": "/clients/11",
+      "@type": "Client",
+      "addresses": [],
+      "contacts": [],
+      "createdAt": "2026-01-15",
+      "createdBy": "1",
+      "description": "Kept",
+      "id": 11,
+      "isActive": true,
+      "labels": [],
+      "name": "Parity client",
+      "projects": [],
+      "updatedAt": "2026-01-15",
+      "updatedBy": "1",
+      "username": "parity@example.test"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "location": "/clients/11"
+    },
+    "status": 201
+  },
+  "replaced": {},
+  "commit": "052966f5f2fdb89024fcdb857c9e3ed46d5cab68",
+  "recordedAt": "2026-12-29T03:12:40.648Z",
+  "milliseconds": 45
+}
